@@ -36,11 +36,11 @@ Bevor Ihr System an die produktive Umgebung der CWA-App angeschlossen wird, kön
 
 ## Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner? 
 
-Nutzen Sie dafür die E-Mail-Adresse [cwa-schnelltest-onboarding@t-systems.com](mailto: cwa-schnelltest-onboarding@t-systems.com)
+Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 
 ## Wohin wende ich mich bei technischen Problemen während der Testphase? 
 
-Nutzen Sie dafür die E-Mail-Adresse [cwa-schnelltest-onboarding@t-systems.com](mailto: cwa-schnelltest-onboarding@t-systems.com)
+Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 
 ## Wohin wende ich mich bei technischen Problemen nach Go Live? 
 
