@@ -57,6 +57,8 @@ Oder für das Beispiel:
 
 Anschließend erstellen sie einen QR-Code aus dieser URL. Die base64url-kodierte Daten kommen nach dem Hashtag und gelangen dadurch nicht ins Netzwerk.
 
+[[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-1.png|alt=qrcode_eins]]
+
 ## Variante ohne persönliche Daten
 Den Hashwert fürs JSON-Objekt erstellen Sie, wie oben beschrieben. Das zu übermittelnde JSON-Objekt erhält danach nicht alle Daten:
 
@@ -73,6 +75,8 @@ Link für CWA-App:
 `https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9DQoNCg`
 
 QR-Code für CWA-App:
+
+[[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-2.png|alt=qrcode_zwei]]
 
 # Zugang zu dem Test-Result-Server
 
