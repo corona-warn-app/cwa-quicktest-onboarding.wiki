@@ -1,0 +1,113 @@
+# Erstellung von QR-Codes für Corona-Warn-App
+
+Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zu Weitergabe der persönlichen Daten an die CWA-App gegeben hat. Für die Variante ohne eine solche Einwilligung sehen Sie unten.
+
+Für die Weitergabe der Daten zu einem Schnelltest an die CWA-App müssen Sie zuerst ein JSON-Objekt erstellen. Die Struktur des JSON-Objects setzt sich aus den folgenden Attributen zusammen:
+
+| Name | Wert |
+|---|----------------------------------------------------|
+| **fn** | Vorname |
+| **ln** | Nachname |
+| **dob** | Geburtsdatum im Format YYYY-MM-DD mit fester Länge von 10 Zeichen (Beispiel: 2000-01-01) |
+| **testid** | generierte UUID Typ 4 oder eine eigene ID* |
+| **timestamp** | Test-Datum/Uhrzeit im Unix Epoch Timestamp Format (Sekunden) |
+| **salt** | Generierte 128-Bit Zufallszahl in Hexadezimal-Darstellung, nur mit Großbuchstaben und fester Breite von 32 Stellen** |
+| **hash** | SHA256-Hashwert für alle anderen Attribute des Objekts |
+
+\* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. 
+
+\** Das Attribut **salt** muss durch einen kryptografisch sicheren Zufallsgenerator erzeugt werden (dafür gibt es in jeder Programmiersprache Bibliotheken).
+
+Beispiel:
+
+
+    {
+        "fn": "Erika",
+        "ln": "Mustermann",
+        "dob": "1990-12-23",
+        "timestamp": 1618386548,
+        "testid": "52cddd8e-ff32-4478-af64-cb867cea1db5",
+        "salt": "759F8FF3554F0E1BBF6EFF8DE298D9E9",
+        "hash": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960"
+    }
+
+Für die Erzeugung des SHA256-Hashwerts nutzen Sie eine Zeichenkette, die nach dem folgenden Muster aufgebaut ist:
+
+    [dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]
+
+Oder für das obige JSON-Objekt:
+
+    1990-12-23#Erika#Mustermann#1618386548#52cddd8e-ff32-4478-af64-cb867cea1db5#759F8FF3554F0E1BBF6EFF8DE298D9E9
+
+Daraus resultiert sich ein SHA256-Haschwert:
+
+    67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960
+
+Dieser Hashwert soll Ihre Software, zusammen mit den persönlichen Daten solange speichern, bis das Testergebnis bekannt ist und an den Test-Result-Server übermittelt ist.  Der Test-Result-Server identifiziert ein Testergebnis über diesen Hashwert, speichert jedoch keine persönlichen Daten. 
+Zunächst erstellen Sie ein Link für die Übergabe des JSON-Objekts an die CWA-App erstellen. Nutzer, die CWA-App nicht auf Ihrem Mobilgerät installiert haben, werden durch diesen Link auf Google Play / App Store weitergeleitet. Nutzer, die die App bereits haben, bekommen die Daten zum Schnelltest direkt in die CWA-App übergeben.
+
+Zuerst muss das JSON-Objekt in base64url-Form umgewandelt und nach dem Hashtag-Zeichen platziert werden.
+Aufbau des Links:
+
+    https://s.coronawarn.app?v=1#[base64url-coded JSON-Object]
+
+Oder für das Beispiel:
+
+`https://s.coronawarn.app?v=1#eyAiZm4iOiAiRXJpa2EiLCAibG4iOiAiTXVzdGVybWFubiIsICJkb2IiOiAiMTk5MC0xMi0yMyIsICJ0aW1lc3RhbXAiOiAxNjE4Mzg2NTQ4LCAidGVzdGlkIjogIjUyY2RkZDhlLWZmMzItNDQ3OC1hZjY0LWNiODY3Y2VhMWRiNSIsICJzYWx0IjogIjc1OUY4RkYzNTU0RjBFMUJCRjZFRkY4REUyOThEOUU5IiwgImhhc2giOiAiOTVkN2ZmY2I4MzcxMmFmMWU1YWJhMjg1Y2UxYmNmY2U4YmZmMmU1M2JiYjIzMDIzNjY3NDgzYWFjMTA5MDVjMyIgfQ0K`
+
+Anschließend erstellen sie einen QR-Code aus dieser URL. Die base64url-kodierte Daten kommen nach dem Hashtag und gelangen dadurch nicht ins Netzwerk.
+
+## Variante ohne persönliche Daten
+Den Hashwert fürs JSON-Objekt erstellen Sie, wie oben beschrieben. Das zu übermittelnde JSON-Objekt erhält danach nicht alle Daten:
+
+    {
+        "timestamp": 1618386548,
+        "salt": "759F8FF3554F0E1BBF6EFF8DE298D9E9",
+        "hash": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960"
+    }
+
+Mit diesem Objekt erstellen Sie eine base64url-kodierte Zeichenkette für die URL sowie den QR-Code.
+
+Link für CWA-App:
+
+`https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9DQoNCg`
+
+QR-Code für CWA-App:
+
+# Zugang zu dem Test-Result-Server
+
+Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Test an den Test-Result-Server als POST übermitteln. Ein solches Ergebnis setzt sich aus zwei Attributen zusammen:
+id	SHA256-Hashwert für den Test
+result	Testergebnis: Werte 5 bis 8 (5: pending, 6: negative,7: positive, 8: invalid)
+
+Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
+Oder als JSON-Objekt:
+
+    {
+        "testResults":
+        [
+            {
+                "id": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960",
+                "result": 6
+            }
+        ]
+    }
+
+Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in der Datei quicktest-openapi.json.
+
+## Authentifizierung auf dem Server
+
+Um nach dem Vertragsabschluss einen Zugang zu dem Testserver zu bekommen, folgen Sie bitte 
+* Zuerst generieren Sie einen oder benutzen Sie einen bestehenden Privatschlüssel
+
+Beispiel:
+    `openssl genrsa -des3 -out client.key 2048`
+
+* Generieren Sie eine Signing-Request an uns (CSR)
+
+Beispiel:
+    `openssl req -new -key client.key -out client.csr`
+
+* Senden Sie Ihre CSR an andreas.scheibal@t-systems.com
+
+* Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für die Requests an die API benutzen.  
