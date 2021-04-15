@@ -101,7 +101,8 @@ Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in d
 
 ## Authentifizierung auf dem Server
 
-Um nach dem Vertragsabschluss einen Zugang zu dem Testserver zu bekommen, folgen Sie bitte 
+Um nach dem Vertragsabschluss einen Zugang zu dem Testserver zu bekommen, folgen Sie bitte dieser Anleitung:
+
 * Zuerst generieren Sie einen oder benutzen Sie einen bestehenden Privatschlüssel
 
 Beispiel:
