@@ -97,7 +97,7 @@ Oder als JSON-Objekt:
         ]
     }
 
-Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in der Datei quicktest-openapi.json.
+Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
 
 ## Authentifizierung auf dem Server
 
