@@ -115,6 +115,6 @@ Beispiel:
 Beispiel:
     `openssl req -new -key client.key -out client.csr`
 
-* Senden Sie Ihre CSR an andreas.scheibal@t-systems.com
+* Senden Sie Ihre CSR an cwa-schnelltest-onboarding@t-systems.com
 
 * Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für die Requests an die API benutzen.  
