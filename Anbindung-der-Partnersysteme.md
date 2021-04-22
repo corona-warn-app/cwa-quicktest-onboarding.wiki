@@ -12,11 +12,13 @@ Für die Weitergabe der Daten zu einem Schnelltest an die CWA-App müssen Sie zu
 | **testid** | generierte UUID Typ 4 oder eine eigene ID* |
 | **timestamp** | Test-Datum/Uhrzeit im Unix Epoch Timestamp Format (Sekunden) |
 | **salt** | Generierte 128-Bit Zufallszahl in Hexadezimal-Darstellung, nur mit Großbuchstaben und fester Breite von 32 Stellen** |
-| **hash** | SHA256-Hashwert für alle anderen Attribute des Objekts |
+| **hash** | SHA256-Hashwert für alle anderen Attribute des Objekts*** |
 
 \* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. Maximale Länge des Attributs beträgt 35 Zeichen.
 
 \** Das Attribut **salt** muss durch einen kryptografisch sicheren Zufallsgenerator erzeugt werden (dafür gibt es in jeder Programmiersprache Bibliotheken).
+
+\*** In den Präsentationen als _CWA Test ID_ bezeichnet.
 
 Beispiel:
 
