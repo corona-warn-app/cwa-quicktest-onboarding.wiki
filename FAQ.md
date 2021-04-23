@@ -19,13 +19,13 @@ Eine formelle Schnittstellenbeschreibung gemäß der Open API-Spezifikation kön
 ## Wie erfolgt der Zugang zu der Backend API und wie kommen wir an die Zugangsdaten?
 
 Eine Anleitung dazu finden Sie auf dieser Seite.
-[URL zu Wiki]
+[Beantragung Zugang](Anbindung-der-Partnersysteme#beantragung-zugang)
 
 ## Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?
 
 Eine Anleitung dazu finden Sie auf dieser Seite:
 
-[Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-für-corona-warn-app)
+[Erstellung von QR-Codes für Corona-Warn-App](Anbindung-der-Partnersysteme#erstellung-von-qr-codes-für-corona-warn-app)
 
 ## Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen? 
 
