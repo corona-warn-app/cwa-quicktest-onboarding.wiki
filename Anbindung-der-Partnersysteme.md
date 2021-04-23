@@ -8,7 +8,7 @@
   * [Backend-Integration](#backend-integration)
 - [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
   * [IOS](#ios)
-- [**Abnahmetest und​ Freischaltung**](#abnahmetest-und--freischaltung)
+- [**Abnahmetest und​ Freischaltung**](#abnahmetest-und-freischaltung)
 
 # Onboarding-Prozess
 
