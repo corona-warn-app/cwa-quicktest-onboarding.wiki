@@ -15,7 +15,9 @@ Ein Standardvertrag für die Schnelltest-Partner-Anbindung wird in Kürze bereit
  
 ## Beantragung Zugang
 
-Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server, der Zertifikat-basierte Authentifizierung nutzt. Um Einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen - einen für Test- und ein für produktive Umgebung - und diese an uns übermitteln.
+**Nach dem Eingang des unterschiebenen Vertrags** können Sie einen Zugang zu dem Test-Result-Server beantragen. Beachten Sie, dass es aufgrund von hohen Zahl der Anfragen zur zeitlichen Verzögerungen kommen kann.
+
+Der Test-Result-Server nutzt Zertifikat-basierte Authentifizierung. Um Einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen - einen für Test- und ein für produktive Umgebung - und diese an uns übermitteln.
 
 Dabei gehen Sie wie folgt vor:
 
