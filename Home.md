@@ -4,7 +4,7 @@ vielen Dank, dass Sie mit der Anbindung Ihres Schnelltestzentrums an die Corona 
 
 Damit sich unsere Partner jederzeit über die Anbindungsvarianten, den Onboarding-Prozess und die technischen Spezifikationen informieren können, haben wir die wichtigsten Informationen in Github zusammengestellt. 
 
-Bei der Anbindung der Schnellteststellen an die Corona Warn App stehen grundsätzlich 2 Optionen zur Verfügung. 
+Bei der Anbindung der Schnellteststellen an die Corona Warn App stehen grundsätzlich zwei Optionen zur Verfügung. 
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/options.png|alt=Optionen]]
 
