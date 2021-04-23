@@ -1,3 +1,21 @@
+## Zugangszertifikate für Aktualisierung der Testergebnisse
+
+Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server. Der Server nutzt Zertifikat-basierte Authentifizierung
+* Zuerst generieren Sie einen oder benutzen Sie einen bestehenden Privatschlüssel
+
+Beispiel:
+    `openssl genrsa -des3 -out client.key 2048`
+
+* Generieren Sie eine Signing-Request an uns (CSR)
+
+Beispiel:
+    `openssl req -new -key client.key -out client.csr`
+
+* Senden Sie Ihre CSR an cwa-schnelltest-onboarding@t-systems.com
+
+* Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für die Requests an die API benutzen.  
+
+
 # Erstellung von QR-Codes für Corona-Warn-App
 
 Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zu Weitergabe der persönlichen Daten an die CWA-App gegeben hat. Für die Variante ohne eine solche Einwilligung sehen Sie unten.
@@ -62,7 +80,20 @@ Anschließend erstellen sie einen QR-Code aus dieser URL. Die base64url-kodierte
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-1.png|alt=qrcode_eins]]
 
 ## Variante ohne persönliche Daten
-Den Hashwert fürs JSON-Objekt erstellen Sie, wie oben beschrieben. Das zu übermittelnde JSON-Objekt erhält danach nicht alle Daten:
+
+Für die Erzeugung des SHA256-Hashwerts nutzen Sie die gleiche Zeichenkette, wie oben beschrieben:
+
+    [dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]
+
+Oder für das obige JSON-Objekt:
+
+    1990-12-23#Erika#Mustermann#1618386548#52cddd8e-ff32-4478-af64-cb867cea1db5#759F8FF3554F0E1BBF6EFF8DE298D9E9
+
+Daraus resultiert sich ein SHA256-Haschwert:
+
+    67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960
+
+*Das zu übermittelnde JSON-Objekt soll angepasst werden*, sodass persönliche Daten nicht mehr enthalten sind:
 
     {
         "timestamp": 1618386548,
@@ -74,17 +105,29 @@ Mit diesem Objekt erstellen Sie eine base64url-kodierte Zeichenkette für die UR
 
 Link für CWA-App:
 
-`https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9DQoNCg`
+`https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9`
 
-QR-Code für CWA-App:
+Erstellen sie aus dieser URL einen QR-Code für CWA-App:
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-2.png|alt=qrcode_zwei]]
 
-# Zugang zu dem Test-Result-Server
+# Schnelltestergebnis zum Test-Result-Server senden
 
-Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Test an den Test-Result-Server als POST übermitteln. Ein solches Ergebnis setzt sich aus zwei Attributen zusammen:
-id	SHA256-Hashwert für den Test
-result	Testergebnis: Werte 5 bis 8 (5: pending, 6: negative,7: positive, 8: invalid)
+Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Test an den Test-Result-Server per POST-Aufruf übermitteln. Ein solches Ergebnis setzt sich aus zwei Attributen zusammen:
+
+| Name | Wert |
+|---|----------------------------------------------------|
+| **id** | SHA256-Hashwert |
+| **result** | Testergebnis: Wertebereich 5 bis 8 |
+
+Wertetabelle für Testergebnisse
+
+| Name | Wert |
+|---|----------------------------------------------------|
+| **5** | pending |
+| **6** | negativ |
+| **7** | positiv |
+| **8** | ungültig |
 
 Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
 Oder als JSON-Objekt:
@@ -100,21 +143,3 @@ Oder als JSON-Objekt:
     }
 
 Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
-
-## Authentifizierung auf dem Server
-
-Um nach dem Vertragsabschluss einen Zugang zu dem Testserver zu bekommen, folgen Sie bitte dieser Anleitung:
-
-* Zuerst generieren Sie einen oder benutzen Sie einen bestehenden Privatschlüssel
-
-Beispiel:
-    `openssl genrsa -des3 -out client.key 2048`
-
-* Generieren Sie eine Signing-Request an uns (CSR)
-
-Beispiel:
-    `openssl req -new -key client.key -out client.csr`
-
-* Senden Sie Ihre CSR an cwa-schnelltest-onboarding@t-systems.com
-
-* Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für die Requests an die API benutzen.  
