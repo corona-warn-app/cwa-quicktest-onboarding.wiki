@@ -1,10 +1,3 @@
-- [**Onboarding-Prozess**](#onboarding-prozess)
-  * [Zugangszertifikate für Aktualisierung der Testergebnisse](#zugangszertifikate-f-r-aktualisierung-der-testergebnisse)
-- [**Erstellung von QR-Codes für Corona-Warn-App**](#erstellung-von-qr-codes-f-r-corona-warn-app)
-  * [Variante mit persönlichen Daten](#variante-mit-pers-nlichen-daten)
-  * [Variante ohne persönliche Daten](#variante-ohne-pers-nliche-daten)
-- [**Schnelltestergebnis zum Test-Result-Server senden**](#schnelltestergebnis-zum-test-result-server-senden)
-
 # Onboarding-Prozess
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/onboarding_process.png|alt=Onboarding-Prozess]]
@@ -24,11 +17,13 @@ Dabei gehen Sie wie folgt vor:
 * Generieren Sie einen neuen oder benutzen Sie einen bestehenden Privatschlüssel
 
     `openssl genrsa -des3 -out client_wru.key 2048`
+
     `openssl genrsa -des3 -out client_prod.key 2048`
 
 * Generieren Sie ein Signing-Request an uns (CSR)
 
     `openssl req -new -key client_wru.key -out client_wru.csr`
+
     `openssl req -new -key client_prod.key -out client_prod.csr`
 
 * Senden Sie die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
