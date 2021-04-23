@@ -14,11 +14,13 @@ Sobald ein Schnelltestergebnis vorliegt, kann dieser an den Test-Result-Server �
 ## Wie ist die Backend API aufgebaut? 
 
 Eine formelle Schnittstellenbeschreibung gemäß der Open API-Spezifikation können Sie der folgenden Adresse entnehmen:
-[URL zu quicktest-openapi.json in Wiki]
+
+[quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json)
 
 ## Wie erfolgt der Zugang zu der Backend API und wie kommen wir an die Zugangsdaten?
 
-Eine Anleitung dazu finden Sie auf dieser Seite.
+Eine Anleitung dazu finden Sie auf dieser Seite:
+
 [Beantragung Zugang](Anbindung-der-Partnersysteme#beantragung-zugang)
 
 ## Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?
