@@ -1,6 +1,7 @@
 - [Onboarding-Prozess](#onboarding-prozess)
   * [Zugangszertifikate für Aktualisierung der Testergebnisse](#zugangszertifikate-f-r-aktualisierung-der-testergebnisse)
 - [Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-f-r-corona-warn-app)
+  * [Variante mit persönlichen Daten](#variante-mit-pers-nlichen-daten)
   * [Variante ohne persönliche Daten](#variante-ohne-pers-nliche-daten)
 - [Schnelltestergebnis zum Test-Result-Server senden](#schnelltestergebnis-zum-test-result-server-senden)
 
@@ -25,8 +26,8 @@ Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Ser
 * Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für Aufrufe der API benutzen.  
 
 # Erstellung von QR-Codes für Corona-Warn-App
-
-Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zu Weitergabe der persönlichen Daten an die CWA-App gegeben hat. Für die Variante ohne eine solche Einwilligung sehen Sie unten.
+## Variante mit persönlichen Daten
+Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zu Weitergabe der persönlichen Daten an die CWA-App gegeben hat. Für die Variante ohne eine solche Einwilligung sehen Sie unten. Beachten Sie, dass die Einwilligungen des zu Testenden zur Nutzung der Corona Warn App sowie zur Weitergabe der persönlichen Daten an die CWA in Ihrer Software gespeichert werden müssen.
 
 Für die Weitergabe der Daten zu einem Schnelltest an die CWA-App müssen Sie zuerst ein JSON-Objekt erstellen. Die Struktur des JSON-Objects setzt sich aus den folgenden Attributen zusammen:
 
