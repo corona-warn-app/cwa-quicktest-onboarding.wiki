@@ -1,9 +1,9 @@
-- [*Onboarding-Prozess*](#onboarding-prozess)
+- [**Onboarding-Prozess**](#onboarding-prozess)
   * [Zugangszertifikate für Aktualisierung der Testergebnisse](#zugangszertifikate-f-r-aktualisierung-der-testergebnisse)
-- [Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-f-r-corona-warn-app)
+- [**Erstellung von QR-Codes für Corona-Warn-App**](#erstellung-von-qr-codes-f-r-corona-warn-app)
   * [Variante mit persönlichen Daten](#variante-mit-pers-nlichen-daten)
   * [Variante ohne persönliche Daten](#variante-ohne-pers-nliche-daten)
-- [Schnelltestergebnis zum Test-Result-Server senden](#schnelltestergebnis-zum-test-result-server-senden)
+- [**Schnelltestergebnis zum Test-Result-Server senden**](#schnelltestergebnis-zum-test-result-server-senden)
 
 # Onboarding-Prozess
 
@@ -138,7 +138,7 @@ Wertetabelle für Testergebnisse:
 | **7** | positiv |
 | **8** | ungültig |
 
-Der Status *pending* ist optional und kann gesetzt werden, solange ein Schnelltest angelegt wurde, jedoch noch kein Testergebnis bekannt ist. Der Status *ungültig* kann auf *positiv/negativ* geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
+Der Status **pending** ist optional und kann gesetzt werden, solange ein Schnelltest angelegt wurde, jedoch noch kein Testergebnis bekannt ist. Der Status **ungültig** kann auf **positiv/negativ** geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
 Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
 Oder als JSON-Objekt:
 
