@@ -13,10 +13,10 @@
 
 # Vorbereitung
 
-Voraussetzung für die Integration der Corona Warn App sind:
+Voraussetzung für die Integration der Corona-Warn-App sind:
 
-- Implementierung eines CWA QR-Codes (3 Varianten möglich) im Testprozess
-- Implementierung einer Backend-Schnittstelle
+- eine Implementierung eines Corona-Warn-App QR-Codes (3 Varianten möglich) im Testprozess und
+- eine Implementierung einer Backend-Schnittstelle
 
 Weiterführende Informationen dazu entnehmen Sie bitte der Präsentation.
 
@@ -30,9 +30,9 @@ Ein Standardvertrag für die Schnelltest-Partner-Anbindung wird in Kürze bereit
  
 ## Beantragung Zugang
 
-**Nach dem Eingang des unterschiebenen Vertrags** können Sie einen Zugang zu dem Test-Result-Server beantragen. Beachten Sie, dass es aufgrund von hohen Zahl der Anfragen zur zeitlichen Verzögerungen kommen kann.
+**Nach dem Eingang des unterschiebenen Vertrags** können Sie einen Zugang zu dem Test-Result-Server beantragen. Beachten Sie, dass es aufgrund von der hohen Zahl an Anfragen zu zeitlichen Verzögerungen kommen kann.
 
-Der Test-Result-Server nutzt Zertifikat-basierte Authentifizierung. Um einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen, jeweils einen für die Test- und Produktivumgebung und diese an uns übermitteln.
+Der Test-Result-Server nutzt eine zertifikat-basierte Authentifizierung. Um einen Zugang zu dem Server zu beantragen, müssen Sie zwei Certificate Signing Requests erstellen, jeweils einen für die Test- und Produktivumgebung, und diese an uns übermitteln.
 
 Dabei gehen Sie wie folgt vor:
 
@@ -50,17 +50,17 @@ Dabei gehen Sie wie folgt vor:
 
 * Senden Sie die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
 
-* Wir signieren die CSRs mit unserer CA und senden Ihnen die signierten Client-Zertifikate. Nun können Sie das WRU-Client-Zertifikat, zusammen mit Ihrem WRU-Privatschlüssel für Aufrufe der API benutzen.
-Der Zugang zu PROD-Umgebung wird nach einem erfolgreichen Abnahmetest freigeschaltet.  
+* Wir signieren die CSRs mit unserer CA und senden Ihnen die signierten Client-Zertifikate. Nun können Sie das WRU-Client-Zertifikat zusammen mit Ihrem WRU-Privatschlüssel für Aufrufe der API benutzen.
+Der Zugang zur Produktivumgebung wird nach einem erfolgreichen Abnahmetest freigeschaltet.  
 
 # Entwicklung QR-Code & Backend-Integration
 
 ## Erstellung von QR-Codes für Corona-Warn-App
 
 ### Variante mit persönlichen Daten
-Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zu Weitergabe der persönlichen Daten an die CWA-App gegeben hat. Für die Variante ohne eine solche Einwilligung sehen Sie unten. Beachten Sie, dass die Einwilligungen des zu Testenden zur Nutzung der Corona Warn App sowie zur Weitergabe der persönlichen Daten an die CWA in Ihrer Software gespeichert werden müssen.
+Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zur Weitergabe der persönlichen Daten an die Corona-Warn-App gegeben hat. Für die Variante ohne der Einwilligung finden Sie unten. Beachten Sie, dass die Einwilligungen des zu Testenden zur Nutzung der Corona-Warn-App sowie zur Weitergabe der persönlichen Daten an die Corona-Warn-App in Ihrer Software gespeichert werden müssen.
 
-Für die Weitergabe der Daten zu einem Schnelltest an die CWA-App müssen Sie zuerst ein JSON-Objekt erstellen. Die Struktur des JSON-Objects setzt sich aus den folgenden Attributen zusammen:
+Für die Weitergabe der Daten zu einem Schnelltest an die Corona-Warn-App müssen Sie zuerst ein JSON-Objekt erstellen. Die Struktur des JSON-Objekts setzt sich aus den folgenden Attributen zusammen:
 
 | Name | Wert |
 |---|----------------------------------------------------|
@@ -72,7 +72,7 @@ Für die Weitergabe der Daten zu einem Schnelltest an die CWA-App müssen Sie zu
 | **salt** | Generierte 128-Bit Zufallszahl in Hexadezimal-Darstellung, nur mit Großbuchstaben und fester Breite von 32 Stellen** |
 | **hash** | SHA256-Hashwert für alle anderen Attribute des Objekts*** |
 
-\* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. Maximale Länge des Attributs beträgt 35 Zeichen.
+\* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. Die maximale Länge des Attributs beträgt 35 Zeichen.
 
 \** Das Attribut **salt** muss durch einen kryptografisch sicheren Zufallsgenerator erzeugt werden (dafür gibt es in jeder Programmiersprache Bibliotheken).
 
@@ -99,12 +99,12 @@ Oder für das obige JSON-Objekt:
 
     1990-12-23#Erika#Mustermann#1618386548#52cddd8e-ff32-4478-af64-cb867cea1db5#759F8FF3554F0E1BBF6EFF8DE298D9E9
 
-Daraus resultiert sich ein SHA256-Haschwert:
+Daraus resultiert sich ein SHA256-Hashwert:
 
     67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960
 
-Dieser Hashwert soll Ihre Software, zusammen mit den persönlichen Daten solange speichern, bis das Testergebnis bekannt ist und an den Test-Result-Server übermittelt ist.  Der Test-Result-Server identifiziert ein Testergebnis über diesen Hashwert, speichert jedoch keine persönlichen Daten. 
-Zunächst erstellen Sie ein Link für die Übergabe des JSON-Objekts an die CWA-App erstellen. Nutzer, die CWA-App nicht auf Ihrem Mobilgerät installiert haben, werden durch diesen Link auf Google Play / App Store weitergeleitet. Nutzer, die die App bereits haben, bekommen die Daten zum Schnelltest direkt in die CWA-App übergeben.
+Dieser Hashwert soll Ihre Software zusammen mit den persönlichen Daten so lange speichern, bis das Testergebnis bekannt ist und an den Test-Result-Server übermittelt ist.  Der Test-Result-Server identifiziert ein Testergebnis über diesen Hashwert, speichert jedoch keine persönlichen Daten. 
+Zunächst erstellen Sie einen Link für die Übergabe des JSON-Objekts an die Corona-Warn-App. Nutzer, die die Corona-Warn-App nicht auf Ihrem Mobilgerät installiert haben, werden durch diesen Link auf Google Play / App Store weitergeleitet. Nutzer, die die App bereits haben, bekommen die Daten zum Schnelltest direkt in die Corona-Warn-App übergeben.
 
 Zuerst muss das JSON-Objekt in base64url-Form umgewandelt und nach dem Hashtag-Zeichen platziert werden.
 Aufbau des Links:
@@ -115,7 +115,7 @@ Oder für das Beispiel:
 
 `https://s.coronawarn.app?v=1#eyAiZm4iOiAiRXJpa2EiLCAibG4iOiAiTXVzdGVybWFubiIsICJkb2IiOiAiMTk5MC0xMi0yMyIsICJ0aW1lc3RhbXAiOiAxNjE4Mzg2NTQ4LCAidGVzdGlkIjogIjUyY2RkZDhlLWZmMzItNDQ3OC1hZjY0LWNiODY3Y2VhMWRiNSIsICJzYWx0IjogIjc1OUY4RkYzNTU0RjBFMUJCRjZFRkY4REUyOThEOUU5IiwgImhhc2giOiAiNjdhNTBjYmE1OTUyYmY0ZjZjN2VjYTg5NmMwMDMwNTE2YWIyZjIyOGYxNTcyMzc3MTJlNTJkNjY0ODlkOTk2MCIgfQ`
 
-Anschließend erstellen sie einen QR-Code aus dieser URL. Die base64url-kodierte Daten kommen nach dem Hashtag und gelangen dadurch nicht ins Netzwerk.
+Anschließend erstellen Sie einen QR-Code aus dieser URL. Die base64url-kodierte Daten kommen nach dem Hashtag und gelangen dadurch nicht ins Netzwerk.
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-1.png|alt=qrcode_eins]]
 
@@ -129,7 +129,7 @@ Oder für das obige JSON-Objekt:
 
     1990-12-23#Erika#Mustermann#1618386548#52cddd8e-ff32-4478-af64-cb867cea1db5#759F8FF3554F0E1BBF6EFF8DE298D9E9
 
-Daraus resultiert sich ein SHA256-Haschwert:
+Daraus resultiert sich ein SHA256-Hashwert:
 
     67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960
 
@@ -143,7 +143,7 @@ Daraus resultiert sich ein SHA256-Haschwert:
 
 Mit diesem Objekt erstellen Sie eine base64url-kodierte Zeichenkette für die URL sowie den QR-Code.
 
-Link für CWA-App:
+Link für Corona-Warn-App:
 
 `https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9`
 
