@@ -14,13 +14,13 @@ Der Test-Result-Server nutzt Zertifikat-basierte Authentifizierung. Um Einen Zug
 
 Dabei gehen Sie wie folgt vor:
 
-* Generieren Sie einen neuen oder benutzen Sie einen bestehenden Privatschlüssel
+* Generieren Sie zwei neue oder benutzen Sie bestehende Privatschlüssel
 
     `openssl genrsa -des3 -out client_wru.key 2048`
 
     `openssl genrsa -des3 -out client_prod.key 2048`
 
-* Generieren Sie ein Signing-Request an uns (CSR)
+* Generieren Sie zwei Signing-Requests an uns (CSR)
 
     `openssl req -new -key client_wru.key -out client_wru.csr`
 
