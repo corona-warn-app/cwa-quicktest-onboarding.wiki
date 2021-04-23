@@ -22,7 +22,7 @@ Ein Standardvertrag für die Schnelltest-Partner-Anbindung wird in Kürze bereit
 
 **Nach dem Eingang des unterschiebenen Vertrags** können Sie einen Zugang zu dem Test-Result-Server beantragen. Beachten Sie, dass es aufgrund von hohen Zahl der Anfragen zur zeitlichen Verzögerungen kommen kann.
 
-Der Test-Result-Server nutzt Zertifikat-basierte Authentifizierung. Um Einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen - einen für Test- und ein für produktive Umgebung - und diese an uns übermitteln.
+Der Test-Result-Server nutzt Zertifikat-basierte Authentifizierung. Um einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen, jeweils einen für die Test- und Produktivumgebung und diese an uns übermitteln.
 
 Dabei gehen Sie wie folgt vor:
 
