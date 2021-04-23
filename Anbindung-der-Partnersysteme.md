@@ -1,3 +1,4 @@
+- [**Vorbereitung**](#vorbereitung)
 - [**Onboarding-Prozess**](#onboarding-prozess)
   * [Vertragsabschluss](#vertragsabschluss)
   * [Beantragung Zugang](#beantragung-zugang)
@@ -9,6 +10,15 @@
 - [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
   * [IOS](#ios)
 - [**Abnahmetest und​ Freischaltung**](#abnahmetest-und-freischaltung)
+
+# Vorbereitung
+
+Voraussetzung für die Integration der Corona Warn App sind:
+
+- Implementierung eines CWA QR-Codes (3 Varianten möglich) im Testprozess
+- Implementierung einer Backend-Schnittstelle
+
+Weiterführende Informationen dazu entnehmen Sie bitte der Präsentation.
 
 # Onboarding-Prozess
 
