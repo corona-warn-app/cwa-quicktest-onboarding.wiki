@@ -15,19 +15,24 @@ Ein Standardvertrag für die Schnelltest-Partner-Anbindung wird in Kürze bereit
  
 ## Beantragung Zugang
 
-Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server, der Zertifikat-basierte Authentifizierung nutzt. Um Einen Zugang zu dem Server zu beantragen, müssen Sie einen Certificate Signing Request erstellen und es an uns übermitteln.
+Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server, der Zertifikat-basierte Authentifizierung nutzt. Um Einen Zugang zu dem Server zu beantragen, müssen Sie uns zwei Certificate Signing Requests erstellen - einen für Test- und ein für produktive Umgebung - und diese an uns übermitteln.
+
+Dabei gehen Sie wie folgt vor:
 
 * Generieren Sie einen neuen oder benutzen Sie einen bestehenden Privatschlüssel
 
-    `openssl genrsa -des3 -out client.key 2048`
+    `openssl genrsa -des3 -out client_wru.key 2048`
+    `openssl genrsa -des3 -out client_prod.key 2048`
 
 * Generieren Sie ein Signing-Request an uns (CSR)
 
-    `openssl req -new -key client.key -out client.csr`
+    `openssl req -new -key client_wru.key -out client_wru.csr`
+    `openssl req -new -key client_prod.key -out client_prod.csr`
 
-* Senden Sie Ihren CSR an cwa-schnelltest-onboarding@t-systems.com
+* Senden Sie die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
 
-* Wir signieren den CSR mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für Aufrufe der API benutzen.  
+* Wir signieren die CSRs mit unserer CA und senden Ihnen die signierten Client-Zertifikate. Nun können Sie das WRU-Client-Zertifikat, zusammen mit Ihrem WRU-Privatschlüssel für Aufrufe der API benutzen.
+Der Zugang zu PROD-Umgebung wird nach einem erfolgreichen Abnahmetest freigeschaltet.  
 
 # Entwicklung QR-Code & Backend-Integration
 
@@ -160,3 +165,16 @@ Oder als JSON-Objekt:
     }
 
 Aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
+
+# Ende zu Ende Test mit App
+
+**Wichtiger Hinweis:**
+Nutzen Sie keine realen personenbezogenen und Gesundheits-Daten, sondern fiktive Daten.
+
+## IOS
+
+Sie erhalten den Zugang zu einer Testversion der CWA über IOS-App Testflight. Hierzu benötigen wir die Apple-IDs der Tester. Bitte senden Sie die Apple-IDs an das Postfach cwa-schnelltest-onboarding@t-systems.com. Sobald Sie eingerichtet sind, erhalten Sie eine Einladung über Testflight. Bitte beachten Sie, dass die über die Testumgebung hinterlegten Testergebnisse ausschließlich über diese Testversion der App abgerufen werden können. 
+
+# Abnahmetest und​ Freischaltung
+
+Sobald Ihre eigenen Ende zu Ende Tests erfolgreich sind, kontaktieren Sie uns über cwa-schnelltest-onboarding@t-systems.com für einen Abnahmetest-Termin. Nach einem erfolgreichen Abnahmetest erhalten Sie den Zugang zum produktiven System. ​
