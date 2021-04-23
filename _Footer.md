@@ -1,1 +1,0 @@
-[[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/telekom_sap_logo.png|alt=Logo]]
