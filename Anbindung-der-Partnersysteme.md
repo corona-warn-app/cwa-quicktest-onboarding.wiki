@@ -13,10 +13,10 @@
 
 # Vorbereitung
 
-Voraussetzung für die Integration der Corona-Warn-App sind:
+Voraussetzung für die Integration der Corona-Warn-App sind
 
 - eine Implementierung eines Corona-Warn-App QR-Codes (3 Varianten möglich) im Testprozess und
-- eine Implementierung einer Backend-Schnittstelle
+- eine Implementierung einer Backend-Schnittstelle.
 
 Weiterführende Informationen dazu entnehmen Sie bitte der Präsentation.
 
@@ -147,7 +147,7 @@ Link für Corona-Warn-App:
 
 `https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9`
 
-Erstellen sie aus dieser URL einen QR-Code für CWA-App:
+Erstellen sie aus dieser URL einen QR-Code für die Corona-Warn-App:
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-2.png|alt=qrcode_zwei]]
 
@@ -183,17 +183,17 @@ Oder als JSON-Objekt:
         ]
     }
 
-Aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
+Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
 
 # Ende zu Ende Test mit App
 
 **Wichtiger Hinweis:**
-Nutzen Sie keine realen personenbezogenen und Gesundheits-Daten, sondern fiktive Daten.
+Nutzen Sie keine realen personenbezogenen Daten und Gesundheitsdaten, sondern fiktive Daten.
 
 ## IOS
 
-Sie erhalten den Zugang zu einer Testversion der CWA über IOS-App Testflight. Hierzu benötigen wir die Apple-IDs der Tester. Bitte senden Sie die Apple-IDs an das Postfach cwa-schnelltest-onboarding@t-systems.com. Sobald Sie eingerichtet sind, erhalten Sie eine Einladung über Testflight. Bitte beachten Sie, dass die über die Testumgebung hinterlegten Testergebnisse ausschließlich über diese Testversion der App abgerufen werden können. 
+Sie erhalten den Zugang zu einer Testversion der Corona-Warn-App über IOS-App Testflight. Hierzu benötigen wir die Apple-IDs der Tester. Bitte senden Sie die Apple-IDs an das Postfach cwa-schnelltest-onboarding@t-systems.com. Sobald Sie eingerichtet sind, erhalten Sie eine Einladung über Testflight. Bitte beachten Sie, dass die über die Testumgebung hinterlegten Testergebnisse ausschließlich über diese Testversion der App abgerufen werden können. 
 
 # Abnahmetest und​ Freischaltung
 
-Sobald Ihre eigenen Ende zu Ende Tests erfolgreich sind, kontaktieren Sie uns über cwa-schnelltest-onboarding@t-systems.com für einen Abnahmetest-Termin. Nach einem erfolgreichen Abnahmetest erhalten Sie den Zugang zum produktiven System. ​
+Sobald Ihre eigenen Ende zu Ende Tests erfolgreich sind, kontaktieren Sie uns für einen Abnahmetest-Termin über cwa-schnelltest-onboarding@t-systems.com. Nach einem erfolgreichen Abnahmetest erhalten Sie den Zugang zum Produktivsystem. ​
