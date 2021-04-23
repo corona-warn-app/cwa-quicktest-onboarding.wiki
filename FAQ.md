@@ -23,8 +23,9 @@ Eine Anleitung dazu finden Sie auf dieser Seite.
 
 ## Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?
 
-Eine Anleitung dazu finden Sie auf dieser Seite.
-[URL zu Wiki]
+Eine Anleitung dazu finden Sie auf dieser Seite:
+
+[Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-für-corona-warn-app)
 
 ## Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen? 
 
