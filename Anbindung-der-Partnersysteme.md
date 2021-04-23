@@ -58,7 +58,7 @@ Der Zugang zur Produktivumgebung wird nach einem erfolgreichen Abnahmetest freig
 ## Erstellung von QR-Codes für Corona-Warn-App
 
 ### Variante mit persönlichen Daten
-Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zur Weitergabe der persönlichen Daten an die Corona-Warn-App gegeben hat. Für die Variante ohne der Einwilligung finden Sie unten. Beachten Sie, dass die Einwilligungen des zu Testenden zur Nutzung der Corona-Warn-App sowie zur Weitergabe der persönlichen Daten an die Corona-Warn-App in Ihrer Software gespeichert werden müssen.
+Diese Beschreibung gilt für den Fall, dass die zu testende Person eine Einwilligung zur Weitergabe der persönlichen Daten an die Corona-Warn-App gegeben hat. Die Variante ohne Einwilligung wird unten beschrieben. Beachten Sie, dass die Einwilligungen des zu Testenden zur Nutzung der Corona-Warn-App sowie zur Weitergabe der persönlichen Daten an die Corona-Warn-App in Ihrer Software gespeichert werden müssen.
 
 Für die Weitergabe der Daten zu einem Schnelltest an die Corona-Warn-App müssen Sie zuerst ein JSON-Objekt erstellen. Die Struktur des JSON-Objekts setzt sich aus den folgenden Attributen zusammen:
 
