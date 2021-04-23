@@ -8,7 +8,7 @@ Bei der Anbindung der Schnellteststellen an die Corona Warn App stehen grundsät
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/options.png|alt=Optionen]]
 
-Für Schnelltest-Partner, die noch keine eigene Software-Lösung für die Testabwicklung im Einsatz haben, bieten wir ein CWA Schnelltestportal mit grundlegenden Funktionalitäten an, um Ihre Schnelltestergebnisse an die Corona Warn App übermitteln zu können. 
+Für Schnelltest-Partner, die noch keine eigene Software-Lösung für die Testabwicklung im Einsatz haben, bieten wir ein [CWA Schnelltestportal](CWA-Schnelltest-Portal) mit grundlegenden Funktionalitäten an, um Ihre Schnelltestergebnisse an die Corona Warn App übermitteln zu können. 
 
 Für Partner, die bereits eine eigene Softwarelösung entwickelt haben oder eine Softwarelösung Dritter einsetzen, bieten wir eine Schnittstelle für die [Anbindung der Partnersysteme](Anbindung-der-Partnersysteme) an die Corona Warn App an. 
 
