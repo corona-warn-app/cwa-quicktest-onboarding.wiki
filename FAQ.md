@@ -30,10 +30,6 @@ Eine Anleitung dazu finden Sie auf dieser Seite.
 
 Bevor Ihr System an die produktive Umgebung der CWA-App angeschlossen wird, können Sie die Anbindung in einer Integrationsumgebung testen. Dazu bekommen Sie alle notwendigen Zugangsdaten nach Vertragsabschluss.
 
-## Wie erfolgt ein Ende zu Ende Test mit der App vor dem 26.04.2021? 
-
-[TODO]
-
 ## Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner? 
 
 Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
@@ -41,7 +37,3 @@ Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 ## Wohin wende ich mich bei technischen Problemen während der Testphase? 
 
 Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
-
-## Wohin wende ich mich bei technischen Problemen nach Go Live? 
-
-[TODO]
