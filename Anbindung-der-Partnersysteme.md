@@ -7,7 +7,7 @@
 
 # Onboarding-Prozess
 
-TODO
+[[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/onboarding_process.png|alt=Onboarding-Prozess]]
 
 ## Zugangszertifikate für Aktualisierung der Testergebnisse
 
