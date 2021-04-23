@@ -1,20 +1,22 @@
+# Onboarding-Prozess
+
+TODO
+
 ## Zugangszertifikate für Aktualisierung der Testergebnisse
 
-Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server. Der Server nutzt Zertifikat-basierte Authentifizierung
+Als Partner der Corona Warn App bekommen Sie einen Zugang zu dem Test-Result-Server, der Zertifikat-basierte Authentifizierung nutzt. Um Einen Zugang zu dem Server zu beantragen, müssen Sie einen Certificate Signing Request erstellen und es an uns übermitteln.
+
 * Zuerst generieren Sie einen oder benutzen Sie einen bestehenden Privatschlüssel
 
-Beispiel:
     `openssl genrsa -des3 -out client.key 2048`
 
 * Generieren Sie eine Signing-Request an uns (CSR)
 
-Beispiel:
     `openssl req -new -key client.key -out client.csr`
 
 * Senden Sie Ihre CSR an cwa-schnelltest-onboarding@t-systems.com
 
-* Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für die Requests an die API benutzen.  
-
+* Wir signieren sie mit unserer CA und senden Ihnen das signierte Client-Zertifikat. Nun können Sie Ihr Client-Zertifikat, zusammen mit Ihrem Privatschlüssel für Aufrufe der API benutzen.  
 
 # Erstellung von QR-Codes für Corona-Warn-App
 
@@ -73,7 +75,7 @@ Aufbau des Links:
 
 Oder für das Beispiel:
 
-`https://s.coronawarn.app?v=1#eyAiZm4iOiAiRXJpa2EiLCAibG4iOiAiTXVzdGVybWFubiIsICJkb2IiOiAiMTk5MC0xMi0yMyIsICJ0aW1lc3RhbXAiOiAxNjE4Mzg2NTQ4LCAidGVzdGlkIjogIjUyY2RkZDhlLWZmMzItNDQ3OC1hZjY0LWNiODY3Y2VhMWRiNSIsICJzYWx0IjogIjc1OUY4RkYzNTU0RjBFMUJCRjZFRkY4REUyOThEOUU5IiwgImhhc2giOiAiOTVkN2ZmY2I4MzcxMmFmMWU1YWJhMjg1Y2UxYmNmY2U4YmZmMmU1M2JiYjIzMDIzNjY3NDgzYWFjMTA5MDVjMyIgfQ0K`
+`https://s.coronawarn.app?v=1#eyAiZm4iOiAiRXJpa2EiLCAibG4iOiAiTXVzdGVybWFubiIsICJkb2IiOiAiMTk5MC0xMi0yMyIsICJ0aW1lc3RhbXAiOiAxNjE4Mzg2NTQ4LCAidGVzdGlkIjogIjUyY2RkZDhlLWZmMzItNDQ3OC1hZjY0LWNiODY3Y2VhMWRiNSIsICJzYWx0IjogIjc1OUY4RkYzNTU0RjBFMUJCRjZFRkY4REUyOThEOUU5IiwgImhhc2giOiAiNjdhNTBjYmE1OTUyYmY0ZjZjN2VjYTg5NmMwMDMwNTE2YWIyZjIyOGYxNTcyMzc3MTJlNTJkNjY0ODlkOTk2MCIgfQ`
 
 Anschließend erstellen sie einen QR-Code aus dieser URL. Die base64url-kodierte Daten kommen nach dem Hashtag und gelangen dadurch nicht ins Netzwerk.
 
@@ -120,7 +122,7 @@ Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Te
 | **id** | SHA256-Hashwert |
 | **result** | Testergebnis: Wertebereich 5 bis 8 |
 
-Wertetabelle für Testergebnisse
+Wertetabelle für Testergebnisse:
 
 | Name | Wert |
 |---|----------------------------------------------------|
@@ -129,6 +131,7 @@ Wertetabelle für Testergebnisse
 | **7** | positiv |
 | **8** | ungültig |
 
+Der Status *pending* ist optional und kann gesetzt werden, solange ein Schnelltest angelegt wurde, jedoch noch kein Testergebnis bekannt ist. Der Status *ungültig* kann auf *positiv/negativ* geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
 Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
 Oder als JSON-Objekt:
 
@@ -142,4 +145,4 @@ Oder als JSON-Objekt:
         ]
     }
 
-Aktuelle Open-API-Beschreibung des Test-Result-Servers erhalten Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
+Aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
