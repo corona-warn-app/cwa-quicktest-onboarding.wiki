@@ -1,14 +1,14 @@
-- [Onboarding-Prozess](#onboarding-prozess)
+- [**Onboarding-Prozess**](#onboarding-prozess)
   * [Vertragsabschluss](#vertragsabschluss)
   * [Beantragung Zugang](#beantragung-zugang)
-- [Entwicklung QR-Code & Backend-Integration](#entwicklung-qr-code---backend-integration)
+- [**Entwicklung QR-Code & Backend-Integration**](#entwicklung-qr-code---backend-integration)
   * [Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-f-r-corona-warn-app)
     + [Variante mit persönlichen Daten](#variante-mit-pers-nlichen-daten)
     + [Variante ohne persönliche Daten](#variante-ohne-pers-nliche-daten)
   * [Backend-Integration](#backend-integration)
-- [Ende zu Ende Test mit App](#ende-zu-ende-test-mit-app)
+- [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
   * [IOS](#ios)
-- [Abnahmetest und​ Freischaltung](#abnahmetest-und--freischaltung)
+- [**Abnahmetest und​ Freischaltung**](#abnahmetest-und--freischaltung)
 
 # Onboarding-Prozess
 
