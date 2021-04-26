@@ -57,7 +57,7 @@ Für die Nutzung des Schnelltestportals sind je nach Testaufkommen eine oder meh
 
 ### CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen? 
 
-Auch Schnelltests mit Probanden, die die Corona Warn App nicht nutzen, können über das CWA Schnelltestportal abgewickelt werden. In diesem Fall kann ein Testnachweis ausgedruckt und dem Probanden ausgehändigt werden. In einer späteren Version ist auch der Versand des Testnachweises per Email vorgesehen. 
+Auch Schnelltests mit Probanden, die die Corona Warn App nicht nutzen, können über das CWA Schnelltestportal abgewickelt werden. In diesem Fall kann ein Testnachweis ausgedruckt und dem Probanden ausgehändigt werden. In einer späteren Version ist auch der Versand des Testnachweises per E-Mail vorgesehen. 
 
 ## Technische Fragen
 
