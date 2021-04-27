@@ -121,31 +121,31 @@ Anschließend erstellen Sie einen QR-Code aus dieser URL. Die base64url-kodierte
 
 ### Variante ohne persönliche Daten
 
-Für die Erzeugung des SHA256-Hashwerts nutzen Sie die gleiche Zeichenkette, wie oben beschrieben:
+Für die Erzeugung des SHA256-Hashwerts nutzen Sie folgende Zeichenkette:
 
-    [dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]
+    [timestamp]#[salt]
 
 Oder für das obige JSON-Objekt:
 
-    1990-12-23#Erika#Mustermann#1618386548#52cddd8e-ff32-4478-af64-cb867cea1db5#759F8FF3554F0E1BBF6EFF8DE298D9E9
+    1618386548#759F8FF3554F0E1BBF6EFF8DE298D9E9
 
 Daraus resultiert sich ein SHA256-Hashwert:
 
-    67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960
+    80232838046d2a65ab1b7a1be3dd1250ba9c91c969476c093bc34001ef460af8
 
-*Das zu übermittelnde JSON-Objekt soll angepasst werden*, sodass persönliche Daten nicht mehr enthalten sind:
+Im zu übermittelnden JSON-Objekt sind nicht alle Daten präsent: persönliche Daten (Vorname, Nachname, Geburtsdatum, Test-ID) werden nicht inkludiert:
 
     {
         "timestamp": 1618386548,
         "salt": "759F8FF3554F0E1BBF6EFF8DE298D9E9",
-        "hash": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960"
+        "hash": "80232838046d2a65ab1b7a1be3dd1250ba9c91c969476c093bc34001ef460af8"
     }
 
 Mit diesem Objekt erstellen Sie eine base64url-kodierte Zeichenkette für die URL sowie den QR-Code.
 
 Link für Corona-Warn-App:
 
-`https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI2N2E1MGNiYTU5NTJiZjRmNmM3ZWNhODk2YzAwMzA1MTZhYjJmMjI4ZjE1NzIzNzcxMmU1MmQ2NjQ4OWQ5OTYwIiB9`
+`https://s.coronawarn.app?v=1#eyAidGltZXN0YW1wIjogMTYxODM4NjU0OCwgInNhbHQiOiAiNzU5RjhGRjM1NTRGMEUxQkJGNkVGRjhERTI5OEQ5RTkiLCAiaGFzaCI6ICI4MDIzMjgzODA0NmQyYTY1YWIxYjdhMWJlM2RkMTI1MGJhOWM5MWM5Njk0NzZjMDkzYmMzNDAwMWVmNDYwYWY4IiB9`
 
 Erstellen sie aus dieser URL einen QR-Code für die Corona-Warn-App:
 
