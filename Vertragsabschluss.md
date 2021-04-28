@@ -13,7 +13,4 @@ Um den unterschiedlichen Konstellationen gerecht zu werden, bieten wir aktuell d
 
 Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Anlage 5 mit einer **Liste der Betreiber, für die Sie Leistungen erbringen, erforderlich ist**. Diese hängen Sie bitte dem unterschriebenen Vertrag an. 
 
-Bitte senden Sie die unterschriebenen Verträge an das Postfach 
- 
-
  
