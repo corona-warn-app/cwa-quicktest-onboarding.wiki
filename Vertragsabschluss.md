@@ -4,15 +4,15 @@ Um den unterschiedlichen Konstellationen gerecht zu werden, bieten wir aktuell d
 
 * Sie sind selbst Betreiber eines oder mehrerer Testzentren und wünschen eine Anbindung über eine Schnittstelle an die Corona Warn Warn App
 
-Vertrag Schnittstelle 
+[Vertrag Schnittstelle](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Antigentestpartnervertrag_Schnittstelle_S5.pdf) 
 
 * Sie sind Anbieter für Testmanagement-Software für einen Betreiber von Teststellen und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden
 
-Vertrag Softwarepartner 
+[Vertrag Softwarepartner](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Antigentestpartnervertrag_Softwarepartner_Liste_S1.pdf)
 
 * Sie sind ein Anbieter für Testmanagement-Software für mehrere Betreiber und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden Link
 
-Vertrag Softwarepartner Liste. 
+[Vertrag Softwarepartner Liste](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Antigentestpartnervertrag_Softwarepartner_Liste_S1.pdf)
 
 Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Anlage 5 mit einer **Liste der Betreiber, für die Sie Leistungen erbringen, erforderlich ist**. Diese hängen Sie bitte dem unterschriebenen Vertrag an. 
 
