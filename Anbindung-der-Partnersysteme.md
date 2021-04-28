@@ -26,7 +26,7 @@ Weiterführende Informationen dazu entnehmen Sie bitte der Präsentation.
 
 ## Vertragsabschluss
 
-Ein Standardvertrag für die Schnelltest-Partner-Anbindung wird in Kürze bereitgestellt. Dieser muss unterschrieben vorliegen, damit der Onboarding-Prozess fortgesetzt werden kann.
+Sie finden eine passende Vertragsvorlage auf der Seite [Vertragsabschluss](Vertragsabschluss). Dieser muss unterschrieben vorliegen, damit der Onboarding-Prozess fortgesetzt werden kann.
  
 ## Beantragung Zugang
 
