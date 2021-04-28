@@ -18,13 +18,13 @@ Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Anlage 5 mit einer 
 
 Für alle Verträge gleichermaßen gelten die Anlagen 1-4 
 
-* Anlage 1 Leistungsbeschreibung 
+* [Anlage 1 Leistungsbeschreibung](https://github.com/corona-warn-app/cwa-quicktest-onboarding/master/docs/contracts/Anlage-1-Leistungsbeschreibung-Schnittstelle-Antigen.pdf) 
 
-* Anlage 2 Technische Beschreibung 
+* [Anlage 2 Technische Beschreibung](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Anlage-2-Technische_Beschreibung_Schnittstelle-Antigen.pdf) 
 
-* Anlage 3 Datenschutz-Hinweis 
+* [Anlage 3 Datenschutz-Hinweis](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Anlage-3-Datenschutz-Hinweis-Schnittstelle-Antigen.pdf) 
 
-* Anlage 4 Partnerinformation 
+* [Anlage 4 Partnerinformation](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/contracts/Anlage-4-Partnerinformation_Schnittstelle-Antigen.pdf)
 
 Bitte senden Sie die unterschriebenen Verträge an das Postfach cwa-schnelltest-onboarding@t-systems.com
  
