@@ -157,7 +157,7 @@ Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Te
 
 | Name | Wert |
 |---|----------------------------------------------------|
-| **id** | SHA256-Hashwert aus dem QR-Code |
+| **id** | SHA256-Hashwert aus dem JSON-Objekt des QR-Codes |
 | **result** | Testergebnis: Wertebereich 5 bis 8 |
 
 Wertetabelle für Testergebnisse:
