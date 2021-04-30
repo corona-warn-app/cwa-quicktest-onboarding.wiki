@@ -157,19 +157,18 @@ Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Te
 
 | Name | Wert |
 |---|----------------------------------------------------|
-| **id** | SHA256-Hashwert |
+| **id** | SHA256-Hashwert aus dem QR-Code |
 | **result** | Testergebnis: Wertebereich 5 bis 8 |
 
 Wertetabelle für Testergebnisse:
 
 | Name | Wert |
 |---|----------------------------------------------------|
-| **5** | pending |
 | **6** | negativ |
 | **7** | positiv |
 | **8** | ungültig |
 
-Der Status **pending** ist optional und kann gesetzt werden, solange ein Schnelltest angelegt wurde, jedoch noch kein Testergebnis bekannt ist. Der Status **ungültig** kann auf **positiv/negativ** geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
+Der Status **ungültig** kann auf **positiv/negativ** geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
 Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
 Oder als JSON-Objekt:
 
