@@ -188,10 +188,11 @@ Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in
 
 **Wichtiger Hinweis:**
 Nutzen Sie keine realen personenbezogenen Daten und Gesundheitsdaten, sondern fiktive Daten.
+Momentan sind Tests mit einer Beta-Version der Corona Warn App nur in iOS möglich.
 
-## IOS
+## iOS
 
-Sie erhalten den Zugang zu einer Testversion der Corona-Warn-App über IOS-App Testflight. Hierzu benötigen wir die Apple-IDs der Tester. Bitte senden Sie die Apple-IDs an das Postfach cwa-schnelltest-onboarding@t-systems.com. Sobald Sie eingerichtet sind, erhalten Sie eine Einladung über Testflight. Bitte beachten Sie, dass die über die Testumgebung hinterlegten Testergebnisse ausschließlich über diese Testversion der App abgerufen werden können. 
+Sie erhalten den Zugang zu einer Testversion der Corona-Warn-App über iOS-App Testflight. Hierzu benötigen wir die Apple-IDs der Tester. Bitte senden Sie die Apple-IDs an das Postfach cwa-schnelltest-onboarding@t-systems.com. Sobald Sie eingerichtet sind, erhalten Sie eine Einladung über Testflight. Bitte beachten Sie, dass die über die Testumgebung hinterlegten Testergebnisse ausschließlich über diese Testversion der App abgerufen werden können. 
 
 # Abnahmetest und​ Freischaltung
 
