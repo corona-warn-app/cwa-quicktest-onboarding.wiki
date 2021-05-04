@@ -36,9 +36,7 @@ Der Test-Result-Server nutzt eine zertifikat-basierte Authentifizierung. Um eine
 
 Dabei gehen Sie wie folgt vor:
 
-* Laden Sie das Skript **create-client-csr.sh** unter 
-     `https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/CSR_generator`
-herunter.
+* Laden Sie das Skript **create-client-csr.sh** unter [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/CSR_generator]] herunter.
 
 * Führen Sie das Skript mit einem Parameter aus. Als Parameter benutzen Sie den Namen Ihrer Organisation in Kurzfom. 
 
