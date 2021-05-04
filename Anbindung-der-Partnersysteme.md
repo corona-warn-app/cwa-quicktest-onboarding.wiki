@@ -8,7 +8,7 @@
     + [Variante ohne persönliche Daten](#variante-ohne-persönliche-daten)
   * [Backend-Integration](#backend-integration)
 - [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
-  * [IOS](#ios)
+  * [iOS](#ios)
 - [**Abnahmetest und​ Freischaltung**](#abnahmetest-und-freischaltung)
 
 # Vorbereitung
