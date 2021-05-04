@@ -40,7 +40,7 @@ Dabei gehen Sie wie folgt vor:
 
 * Führen Sie das Skript mit einem Parameter aus. Als Parameter benutzen Sie den Namen Ihrer Organisation in Kurzfom. 
 
-    `create-client-csr.sh [name]`
+    `./create-client-csr.sh [name]`
 
 * Nach der Ausführung entstehen zwei Keys sowie zwei Signing Requests (CSR). Senden Sie uns die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
 
