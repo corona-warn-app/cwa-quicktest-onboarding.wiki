@@ -36,19 +36,15 @@ Der Test-Result-Server nutzt eine zertifikat-basierte Authentifizierung. Um eine
 
 Dabei gehen Sie wie folgt vor:
 
-* Generieren Sie zwei neue oder benutzen Sie bestehende Privatschlüssel
+* Laden Sie das Skript **create-client-csr.sh** unter 
+     `https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/CSR_generator`
+herunter.
 
-    `openssl genrsa -des3 -out client_wru.key 2048`
+* Führen Sie das Skript mit einem Parameter aus. Als Parameter benutzen Sie den Namen Ihrer Organisation in Kurzfom. 
 
-    `openssl genrsa -des3 -out client_prod.key 2048`
+    `create-client-csr.sh [name]`
 
-* Generieren Sie zwei Signing-Requests an uns (CSR)
-
-    `openssl req -new -key client_wru.key -out client_wru.csr`
-
-    `openssl req -new -key client_prod.key -out client_prod.csr`
-
-* Senden Sie die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
+* Nach der Ausführung entstehen zwei Keys sowie zwei Signing Requests (CSR). Senden Sie uns die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
 
 * Wir signieren die CSRs mit unserer CA und senden Ihnen die signierten Client-Zertifikate. Nun können Sie das WRU-Client-Zertifikat zusammen mit Ihrem WRU-Privatschlüssel für Aufrufe der API benutzen.
 Der Zugang zur Produktivumgebung wird nach einem erfolgreichen Abnahmetest freigeschaltet.  
