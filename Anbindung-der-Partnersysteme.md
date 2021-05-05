@@ -16,8 +16,9 @@
 
 Voraussetzung für die Integration der Corona-Warn-App sind
 
-- eine Implementierung eines Corona-Warn-App QR-Codes (3 Varianten möglich) im Testprozess und
-- eine Implementierung einer Backend-Schnittstelle.
+- Implementierung eines Corona-Warn-App QR-Codes (3 Varianten möglich) im Testprozess
+- Implementierung einer Backend-Schnittstelle
+- Bitte, beachten Sie unsere [Datenschutzhinweise](#datenschutzhinweise)
 
 Weiterführende Informationen dazu entnehmen Sie bitte der [Präsentation](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/CWA%20Schnelltest_3rd_Party_Info_1.1.pdf).
 
