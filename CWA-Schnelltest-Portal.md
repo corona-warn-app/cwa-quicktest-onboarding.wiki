@@ -1,1 +1,41 @@
-Weitere Informationen folgen in Kürze.
+- [**Einführung**](#einführung)
+- [**Onboarding-Prozess**](#onboarding-prozess)
+  * [Vertragsabschluss](#vertragsabschluss)
+  * [Nutzerverwaltung](#nutzerverwaltung)
+  * [Testzugang](#testzugang)
+  * [Go Live](#go-live)
+# Einführung
+
+Das CWA Schnelltestportal ermöglicht eine einfache Anbindung Ihrer Schnelltests in die Corona Warn App, wenn Sie noch keine Software für das Testmanagement im Einsatz haben. 
+
+Die Lösung besitzt grundlegende Funktionalitäten wie die digitale Erfassung der persönlichen Daten des Probanden sowie der Testergebnisse und übermittelt Befunde automatisch auch an die Corona Warn App, wenn der Proband dem zugestimmt hat.  
+
+Dazu muss ein QR-Code, der vom Portal generiert wird, mit der Corona Warn App in der Teststelle vom Probanden eingelesen werden.
+
+![Schnelltestportal](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/screens_schnelltestportal.png)
+
+Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit internetfähiger Endgeräte und eines Internet-Anschlusses in der Teststelle. Der Zugang erfolgt über einen Web-Browser (z.B. Firefox, Internet Explorer, Microsoft Edge, Safari, etc.) 
+
+Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona Warn App.
+
+# Onboarding-Prozess
+
+![onboarding](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/onboarding_schnelltestportal.png)
+
+## Vertragsabschluss
+
+Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die notwendigen Formulare für den Vertragsabschluss sind in aktuell noch in Erstellung und können in Kürze angefragt werden. 
+
+## Nutzerverwaltung
+
+Liegt ein unterschriebener Vertrag vor, wird Ihr Testzentrum von T-Systems als Mandant in der CWA Schnelltestportal Nutzerverwaltung eingerichtet. Ein von Ihnen zu bestimmender Administrator (Super User) erhält Zugang zur Nutzerverwaltung (ebenfalls webbasiert) und kann dann Teststellen und Nutzer einrichten. 
+
+## Testzugang 
+
+Zu Schulungs- und Testzwecken vor einem Go Live kann Ihnen ein Zugang zu einer Testumgebung zur Verfügung gestellt werden. Hier haben Sie dann die Möglichkeit, den Prozess Ende zu Ende, u.a. für Schulungszwecke, zu testen 
+
+**Wichtiger Hinweis:** In der Testumgebung dürfen keine realen personenbezogenen Daten und Gesundheitsdaten benutzt werden. Ende zu Ende Tests mit einer Beta-Version der Corona Warn App sind aktuell nur unter iOS möglich. 
+
+## Go Live
+
+Nach einem erfolgreichen Ende-zu-Ende-Test auf dem Testsystem werden Ihnen die Zugangsdaten für Produktivumgebung zur Verfügung gestellt. Hierzu erhalten Sie auch ein Handbuch für die Schulung Ihrer Mitarbeiter. 
