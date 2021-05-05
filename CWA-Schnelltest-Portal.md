@@ -14,7 +14,7 @@ Dazu muss ein QR-Code, der vom Portal generiert wird, mit der Corona Warn App in
 
 ![Schnelltestportal](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/screens_schnelltestportal.png)
 
-Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit internetfähiger Endgeräte und eines Internet-Anschlusses in der Teststelle. Der Zugang erfolgt über einen Web-Browser (z.B. Firefox, Internet Explorer, Microsoft Edge, Safari, etc.) 
+Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit internetfähiger Endgeräte und eines Internetanschlusses in der Teststelle. Der Zugang erfolgt über einen Webbrowser (z.B. Firefox, Internet Explorer, Microsoft Edge, Safari, etc.) 
 
 Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona Warn App.
 
