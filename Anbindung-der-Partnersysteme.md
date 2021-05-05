@@ -7,6 +7,7 @@
     + [Variante mit persönlichen Daten](#variante-mit-persönlichen-daten)
     + [Variante ohne persönliche Daten](#variante-ohne-persönliche-daten)
   * [Backend-Integration](#backend-integration)
+- [**Datenschutzhinweise**](#datenschutzhinweise)
 - [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
   * [iOS](#ios)
 - [**Abnahmetest und​ Freischaltung**](#abnahmetest-und-freischaltung)
@@ -177,6 +178,12 @@ Oder als JSON-Objekt:
     }
 
 Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json).
+
+# Datenschutzhinweise
+
+Damit die Testergebnisse Ihrer Probanden an die Corona Warn App übertragen werden dürfen, sind vom Partner Datenschutzhinweise und entsprechende Einwilligungen des Probanden im Prozess zu integrieren. Entsprechende Texte erhalten Sie mit der Anlage 3 ([Anlage 3 herunterladen](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Anlage-3-Datenschutz-Hinweis-Schnittstelle.pdf)) zum Vertrag. 
+
+Dabei sind sowohl für die pseudonymisierten als auch die personalisierte Übermittlung eine Einwilligung zu integrieren. Bitte beachten Sie dabei, dass die Einwilligungstexte 1:1 so übernommen werden müssen wie der Anlage 3 ([Anlage 3 herunterladen](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Anlage-3-Datenschutz-Hinweis-Schnittstelle.pdf)) beschrieben.
 
 # Ende zu Ende Test mit App
 
