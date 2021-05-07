@@ -72,7 +72,7 @@ Für die Weitergabe der Daten zu einem Schnelltest an die Corona-Warn-App müsse
 
 \** Das Attribut **salt** muss durch einen kryptografisch sicheren Zufallsgenerator erzeugt werden (dafür gibt es in jeder Programmiersprache Bibliotheken). Dieser Wert muss bei jedem Testvorgang neu generiert werden.
 
-\*** In den Präsentationen als _CWA Test ID_ bezeichnet.
+\*** In den Präsentationen als _CWA Test ID_ bezeichnet. Nutzen Sie bitte für den Hash-Wert nur den Lower-Case.
 
 Beispiel:
 
@@ -154,7 +154,7 @@ Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Te
 | Name | Wert |
 |---|----------------------------------------------------|
 | **id** | SHA256-Hashwert aus dem JSON-Objekt des QR-Codes |
-| **result** | Testergebnis: Wertebereich 5 bis 8 |
+| **result** | Testergebnis: Wertebereich 6 bis 8 |
 
 Wertetabelle für Testergebnisse:
 
