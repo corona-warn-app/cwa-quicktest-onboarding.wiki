@@ -108,7 +108,7 @@ Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 ### Warum kann ich einen QR-Code nicht mehrmals scannen?
 
 Nachdem ein QR-Code in der CWA registriert wurde, kann dieser Code nicht noch ein mal eingescannt werden, wenn der Schnelltest z.B. aus Versehen gelöscht wurde.
-Wir planen die CWA so zu erweitern, dass ein QR-code in der gleichen Instanz der CWa mehrmals eingescannt werden kann.
+Wir planen die CWA so zu erweitern, dass ein QR-code in der gleichen Instanz der CWA mehrmals eingescannt werden kann.
 
 ### Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play
 
