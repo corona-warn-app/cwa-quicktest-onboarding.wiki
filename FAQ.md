@@ -19,7 +19,7 @@
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
   - [Während der Testphase](#während-der-testphase)
-    * [Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-wird-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser-app-store-google-play)
+    * [Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser--app-store--google-play)
     * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
 
 ## Allgemeine Fragen zur Integration 
@@ -110,11 +110,14 @@ Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 Nachdem ein QR-Code in der CWA registriert wurde, kann dieser Code nicht noch ein mal eingescannt werden, wenn der Schnelltest z.B. aus Versehen gelöscht wurde.
 Wir planen die CWA so zu erweitern, dass ein QR-code in der gleichen Instanz der CWa mehrmals eingescannt werden kann.
 
-### Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play
+### Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play
 
 Wenn Sie neben der Übertragung per QR-Code auch ein App-Link nutzen, kann es vorkommen, dass der Proband beim Klick auf einen App-Link nicht zur CWA kommt, sondern aud die Seite https://s.coronawarn.app oder zum App-Store oder Google Play.
 Der Grund für diese Weiterleitung ist eine Sicherheits-relevante Einstellung bei einigen mobilen Webbrowser.
 Die Einstellung heißt in Firefox _Links in Apps öffnen_ oder im Samsung-Webbrowser _Links in anderen Apps öffnen_.
+
+![](https://raw.githubusercontent.com/corona-warn-app/cwa-quicktest-onboarding/master/docs/images/faq_browser_setting.png)
+
 In Firefox ist die Einstellung Standard-mäßig deaktiviert, was dazu führt, dass ein CWA-Link im Browser statt in der CWA geöffnet wird.
 Es gibt mehrere möglich Lösungen für das Problem, die Sie den Probanden empfehlen können: 
 
@@ -122,6 +125,7 @@ Es gibt mehrere möglich Lösungen für das Problem, die Sie den Probanden empfe
 - Aktivieren Sie die Einstellung _Links in Apps öffnen_
 - Benutzen Sie langen Druck auf CWA-Link und wählen Sie in dem danach erscheinenden Pop-Up-Menü _Corona Warn App_ oder _Link in externer App öffnen_
 
+![](https://raw.githubusercontent.com/corona-warn-app/cwa-quicktest-onboarding/master/docs/images/faq_open_link.png)
 
 ### Wohin wende ich mich bei weiteren technischen Problemen während der Testphase? 
 
