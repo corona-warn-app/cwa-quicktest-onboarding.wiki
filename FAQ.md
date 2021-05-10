@@ -1,23 +1,26 @@
 # FAQ Integration Schnelltests unter Aufsicht in die Corona-Warn-App
 
-* [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
-    + [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
-    + [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
-    + [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
-    + [Wo finde ich Kommunikationsmaterialien wie z.B. Logos, die ich verwenden kann?](#wo-finde-ich-kommunikationsmaterialien-wie-zb-logos-die-ich-verwenden-kann)
-    + [Fallen für die Betreiber Kosten für die Anbindung an die Corona Warn App an?](#fallen-für-die-betreiber-kosten-für-die-anbindung-an-die-corona-warn-app-an)
-* [CWA Schnelltestportal](#cwa-schnelltestportal)
-    + [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
-    + [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
-* [Technische Fragen](#technische-fragen)
-    + [Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren?](#welche-schnittstellen-sind-seitens-der-software-betreiber-zu-implementieren)
-    + [Welche Daten müssen über die Schnittstellen übertragen werden?](#welche-daten-müssen-über-die-schnittstellen-übertragen-werden)
-    + [Wie ist die Backend API aufgebaut?](#wie-ist-die-backend-api-aufgebaut)
-    + [Wie erfolgt der Zugang zu der Backend API und wie kommen wir an die Zugangsdaten?](#wie-erfolgt-der-zugang-zu-der-backend-api-und-wie-kommen-wir-an-die-zugangsdaten)
-    + [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
-    + [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
-    + [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
-    + [Wohin wende ich mich bei technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-technischen-problemen-während-der-testphase)
+- [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
+    * [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
+    * [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
+    * [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
+    * [Wo finde ich Kommunikationsmaterialien wie z.B. Logos, die ich verwenden kann?](#wo-finde-ich-kommunikationsmaterialien-wie-zb-logos-die-ich-verwenden-kann)
+    * [Fallen für die Betreiber Kosten für die Anbindung an die Corona Warn App an?](#fallen-für-die-betreiber-kosten-für-die-anbindung-an-die-corona-warn-app-an)
+- [CWA Schnelltestportal](#cwa-schnelltestportal)
+    * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
+    * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
+- [Technische Fragen](#technische-fragen)
+  - [Allgemein](#allgemein)
+    * [Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren?](#welche-schnittstellen-sind-seitens-der-software-betreiber-zu-implementieren)
+    * [Welche Daten müssen über die Schnittstellen übertragen werden?](#welche-daten-müssen-über-die-schnittstellen-übertragen-werden)
+    * [Wie ist die Backend API aufgebaut?](#wie-ist-die-backend-api-aufgebaut)
+    * [Wie erfolgt der Zugang zu der Backend API und wie kommen wir an die Zugangsdaten?](#wie-erfolgt-der-zugang-zu-der-backend-api-und-wie-kommen-wir-an-die-zugangsdaten)
+    * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
+    * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
+    * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
+  - [Während der Testphase](#während-der-tastphase)
+    * [Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-wird-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser-app-store-google-play)
+    * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
 
 ## Allgemeine Fragen zur Integration 
 
@@ -100,9 +103,25 @@ Bevor Ihr System an die produktive Umgebung der CWA-App angeschlossen wird, kön
 
 Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 
-## In der Testphase
+## Während der Testphase
 
-### Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser
+### Warum kann ich einen QR-Code nicht mehrmals scannen?
+
+Nachdem ein QR-Code in der CWA registriert wurde, kann dieser Code nicht noch ein mal eingescannt werden, wenn der Schnelltest z.B. aus Versehen gelöscht wurde.
+Wir planen die CWA so zu erweitern, dass ein QR-code in der gleichen Instanz der CWa mehrmals eingescannt werden kann.
+
+### Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play
+
+Wenn Sie neben der Übertragung per QR-Code auch ein App-Link nutzen, kann es vorkommen, dass der Proband beim Klick auf einen App-Link nicht zur CWA kommt, sondern aud die Seite https://s.coronawarn.app oder zum App-Store oder Google Play.
+Der Grund für diese Weiterleitung ist eine Sicherheits-relevante Einstellung bei einigen mobilen Webbrowser.
+Die Einstellung heißt in Firefox _Links in Apps öffnen_ oder im Samsung-Webbrowser _Links in anderen Apps öffnen_.
+In Firefox ist die Einstellung Standard-mäßig deaktiviert, was dazu führt, dass ein CWA-Link im Browser statt in der CWA geöffnet wird.
+Es gibt mehrere möglich Lösungen für das Problem, die Sie den Probanden empfehlen können: 
+
+- Benutzen Sie Google Chrome
+- Aktivieren Sie die Einstellung _Links in Apps öffnen_
+- Benutzen Sie langen Druck auf CWA-Link und wählen Sie in dem danach erscheinenden Pop-Up-Menü _Corona Warn App_ oder _Link in externer App öffnen_
+
 
 ### Wohin wende ich mich bei weiteren technischen Problemen während der Testphase? 
 
