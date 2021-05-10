@@ -18,7 +18,7 @@
     * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
-  - [Während der Testphase](#während-der-tastphase)
+  - [Während der Testphase](#während-der-testphase)
     * [Warum wird führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-wird-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser-app-store-google-play)
     * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
 
