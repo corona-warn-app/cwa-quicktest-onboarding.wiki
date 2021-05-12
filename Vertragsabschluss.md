@@ -21,4 +21,4 @@ Bitte nennen Sie uns Ihren Wunschvertrag entsprechend der drei nachfolgenden Aus
  
 Die Verträge erhalten Sie auf Anfrage beim Postfach registrierung.labore.pandemietest@t-systems.com
 
-**Aufgrund der hohen Anzahl an Anfragen kann es bei der Beantwortung aktuell zu zeitlichen Verzögerungen kommen**
+**Aufgrund der hohen Anzahl an Anfragen kann es bei der Beantwortung aktuell zu zeitlichen Verzögerungen kommen.**
