@@ -1,16 +1,24 @@
 **Voraussetzung für die Anbindung an die Corona Warn App ist ein unterschriebener Vertrag.**
 
-**Die Verträge erhalten Sie auf Anfrage beim Postfach cwa-schnelltest-onboarding@t-systems.com
-Aufgrund der hohen Anzahl an Anfragen kann es bei der Beantwortung aktuell zu zeitlichen Verzögerungen kommen.**
+Zur Vertragsabwicklung werden folgende Informationen benötigt:
 
-Um den unterschiedlichen Konstellationen gerecht zu werden, bieten wir aktuell drei Verträge an, aus denen Sie den auf Sie zutreffenden Vertrag auswählen müssen:
-
-1. Sie sind selbst Betreiber eines oder mehrerer Testzentren und wünschen eine Anbindung über eine Schnittstelle an die Corona Warn Warn App
-
-2. Sie sind Anbieter für Testmanagement-Software für einen Betreiber von Teststellen und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden
-
-3. Sie sind ein Anbieter für Testmanagement-Software für mehrere Betreiber und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden Link \*
-
-\* Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Liste der Betreiber, für die Sie Leistungen erbringen, erforderlich ist. Diese hängen Sie bitte dem unterschriebenen Vertrag an. 
-
+### Schritt 1
+- Wie viele Testzentren werden von Ihnen betrieben bzw. über Ihre Software abgewickelt? 
+- Wie viele Tests erfolgen pro Tag über die von Ihnen betreuten Testzentren?
+- Ist Ihr Testzentrum / Sind Ihre Testzentren offiziell beim örtlichen Gesundheitsamt registriert? (nur relevant bei Bürgertests)
+- Haben Sie bereits eine Software-Lösung für das Testmanagement im Einsatz?
+- Wer ist der Ansprechpartner für die Anbindung?
  
+### Schritt 2
+
+Bitte nennen Sie uns Ihren Wunschvertrag entsprechend der drei nachfolgenden Auswahlmöglichkeiten:
+
+1. Vertrag: Sie sind selbst Betreiber eines oder mehrerer Testzentren und wünschen eine Anbindung über eine Schnittstelle an die Corona Warn App
+2. Vertrag: Sie sind Anbieter für Testmanagement-Software für einen Betreiber von Teststellen und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden
+3. Vertrag: Sie sind ein Anbieter für Testmanagement-Software für mehrere Betreiber und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden.\*
+
+\* Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Liste der Betreiber, für die Sie Leistungen erbringen, erforderlich ist. Diese hängen Sie bitte dem unterschriebenen Vertrag an. Weitere Informationen erhalten Sie zur Vertragsunterzeichnung.
+ 
+Die Verträge erhalten Sie auf Anfrage beim Postfach registrierung.labore.pandemietest@t-systems.com
+
+**Aufgrund der hohen Anzahl an Anfragen kann es bei der Beantwortung aktuell zu zeitlichen Verzögerungen kommen**
