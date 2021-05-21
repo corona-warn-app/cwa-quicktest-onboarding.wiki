@@ -18,7 +18,8 @@ Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit i
 
 Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona Warn App.
 
-Eine Anleitung zur Nutzung des Schnelltestportals finden Sie auf youtube
+Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube
+
 [![Anleitung](https://img.youtube.com/vi/30tSEasfTvA/0.jpg)](https://www.youtube.com/watch?v=30tSEasfTvA)
 # Onboarding-Prozess
 
