@@ -10,7 +10,7 @@
     * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
     * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
     * [Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?](#wie-wird-im-corona-schnelltestzentrum-die-identität-des-getesteten-nachgewiesen)
-    * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
+    * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](#welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
 - [Technische Fragen](#technische-fragen)
   - [Allgemein](#allgemein)
     * [Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren?](#welche-schnittstellen-sind-seitens-der-software-betreiber-zu-implementieren)
