@@ -9,6 +9,8 @@
 - [CWA Schnelltestportal](#cwa-schnelltestportal)
     * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
     * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
+    * [Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?](#wie-wird-im-corona-schnelltestzentrum-die-identität-des-getesteten-nachgewiesen)
+    * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
 - [Technische Fragen](#technische-fragen)
   - [Allgemein](#allgemein)
     * [Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren?](#welche-schnittstellen-sind-seitens-der-software-betreiber-zu-implementieren)
@@ -61,6 +63,18 @@ Für die Nutzung des Schnelltestportals sind je nach Testaufkommen eine oder meh
 ### CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen? 
 
 Auch Schnelltests mit Probanden, die die Corona Warn App nicht nutzen, können über das CWA Schnelltestportal abgewickelt werden. In diesem Fall kann ein Testnachweis ausgedruckt und dem Probanden ausgehändigt werden. In einer späteren Version ist auch der Versand des Testnachweises per E-Mail vorgesehen. 
+
+### Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?
+
+Grundsätzlich sollte der Personalausweis des Probanden zum Nachweis der Identität herangezogen werden. Vorübergehend kann auch der Führerschein als Identitätsnachweis verwendet werden. Sollte es in Zukunft eine Erweiterung der Funktionalität geben, die es erlaubt ein _Digital Green Certificate_ (DGC) in der Corona-Warn-App anzuzeigen, dann ist nur noch ein Personalausweis als eindeutiger Identifikationsnachweis erlaubt.
+
+### Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?
+
+Grundsätzlich gibt es zwei Datenschutzhinweise für die Testzentren, die sich mit dem CWA Schnelltestportal an die Corona-Warn-App anbinden: 
+1. Datenschutzhinweis zur Verarbeitung der dort erfassten Daten in der Teststelle (muss immer ausgehändigt werden)
+2. Datenschutzhinweis zur Übermittlung der Daten an die Corona-Warn-App (wird nur ausgehändigt, wenn der Getestete der Übermittlung seines Testergebnisses an die Corona-Warn-App zustimmt)
+
+Die Datenschutzhinweise werden dem Testzentrum mit den Vertragsunterlagen zur Verfügung gestellt. Diese sind dann im Testzentrum vor Ort dem Probanden in ausgedruckter Form auszuhändigen.
 
 ## Technische Fragen
 
