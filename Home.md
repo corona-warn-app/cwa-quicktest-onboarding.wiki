@@ -1,5 +1,6 @@
 #### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: registrierung.labore.pandemietest@t-systems.com
 
+
 Sehr geehrte Interessenten, 
 
 vielen Dank, dass Sie mit der Anbindung Ihres Schnelltestzentrums an die Corona-Warn-App mithelfen, Infektionsketten noch schneller und effizienter zu durchbrechen. Damit leisten Sie einen weiteren wichtigen Beitrag zur Bekämpfung der Pandemie und Rückkehr zu mehr Normalität. 
