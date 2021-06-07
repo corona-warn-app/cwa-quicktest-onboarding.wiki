@@ -1,3 +1,7 @@
+#### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: registrierung.labore.pandemietest@t-systems.com
+
+
+
 - [**Vorbereitung**](#vorbereitung)
 - [**Onboarding-Prozess**](#onboarding-prozess)
   * [Vertragsabschluss](#vertragsabschluss)
