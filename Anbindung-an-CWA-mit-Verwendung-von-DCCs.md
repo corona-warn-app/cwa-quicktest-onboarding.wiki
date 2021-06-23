@@ -303,6 +303,21 @@ DCC in einem HCERT-Container bildet ein DCC-Payload:
 }
 ```
 
+### Hashwertberechnung für den DCC-Hash
+
+
+```
+[
+"Signature1",
+h'a10126',
+h'',
+h'>>HIER CBOR PAYLOAD HEX EINFÜGEN<<'
+]
+```
+
+CBOR Array aus dieser Struktur erzeugen. Die ersten drei Werte dürfen nicht geändert werden. An der vierten Stelle muss das CBOR Objekt des DCC-Payloads als Byte-String eingefügt werden. (DCC-Payload JSON_Struktur z.B. auf cbor.me einfügen und Byte-String ohne Kommentare entnehmen)
+
+Aus diesem CBOR Objekt (mit eingefügtem DCC-Payload als CBOR) muss der sha256 Hash berechnet werden.
 
 ### Upload der DCC Komponenten
 Verschlüsselte CBOR (encryptedDcc), DEK (dataEncryptionKey) sowie der DCC-Hash werden mit einer POST-Request an den folgenden Endpunkt übermittelt:
