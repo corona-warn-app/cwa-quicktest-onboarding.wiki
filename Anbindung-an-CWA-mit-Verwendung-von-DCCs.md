@@ -223,38 +223,7 @@ http://xoev.de/latinchars/1_1/latinchars.pdf
 
 Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus. Vor der Transformation sollen die Eingaben validiert werden, sodass die Eingaben aus anderen Alphabeten, wie Kyrrilisch oder Griechisch mit einer Fehlermeldung abgewiesen werden.
 
-### HCERT-Container
-
-Das JSON-Objekt zu dem Schnelltest wird in einen Electronic Health Certificate Container (HCERT) integriert.
-
-Aktuelle Beschreibung des Containers finden Sie unter:
-https://github.com/ehn-digital-green-development/hcert-spec/blob/main/hcert_spec.md
-
-Bildung eines HCERT-Containers unterstützen wir durch eine Java-Bibliothek. Diese finden Sie unter:
-https://github.com/eu-digital-green-certificates/dgc-lib/
-
-Die Beispiele in dieser Anleitung sind für die Bibliothek erstellt.
-
-HCERT-Container besteht aus folgenden Komponenten:
-
-* Protected Header (Enthält AlgId: { 1: -7 } )
-* Unprotected Header (Enthält KeyId: { 4: h’111111111111’} )
-* Payload (DCC)
-* DCC-Signatur
-
-Struktur eines DCC-Payloads beinhaltet einen Envelope in folgender Form:
-
-``` 
-{
-  1: "DE",
-  4: 1622541600,
-  6: 1622714400,
-  -260: {
-	   1: { [JSON DCC] }
-        }
-}
-```
-
+### DCC Datenstruktur
 JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
 
 Das JSON-Objekt mit den Testdaten ist als Child-Element vom Element 1 eingefügt.
@@ -410,6 +379,38 @@ DCC Implementierung in Swift
 https://github.com/ehn-digital-green-development/hcert-swift
 
 ## Anhang
+
+### HCERT-Container
+
+Das JSON-Objekt zu dem Schnelltest wird in einen Electronic Health Certificate Container (HCERT) integriert.
+
+Aktuelle Beschreibung des Containers finden Sie unter:
+https://github.com/ehn-digital-green-development/hcert-spec/blob/main/hcert_spec.md
+
+Bildung eines HCERT-Containers unterstützen wir durch eine Java-Bibliothek. Diese finden Sie unter:
+https://github.com/eu-digital-green-certificates/dgc-lib/
+
+Die Beispiele in dieser Anleitung sind für die Bibliothek erstellt.
+
+HCERT-Container besteht aus folgenden Komponenten:
+
+* Protected Header (Enthält AlgId: { 1: -7 } )
+* Unprotected Header (Enthält KeyId: { 4: h’111111111111’} )
+* Payload (DCC)
+* DCC-Signatur
+
+Struktur eines DCC-Payloads beinhaltet einen Envelope in folgender Form:
+
+``` 
+{
+  1: "DE",
+  4: 1622541600,
+  6: 1622714400,
+  -260: {
+	   1: { [JSON DCC] }
+        }
+}
+```
 
 ### Programmatische Erzeugung von DCC mit dgc-lib
 
