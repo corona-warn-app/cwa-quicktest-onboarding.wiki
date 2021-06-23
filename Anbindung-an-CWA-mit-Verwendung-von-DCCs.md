@@ -303,51 +303,6 @@ DCC in einem HCERT-Container bildet ein DCC-Payload:
 }
 ```
 
-### Programmatische Erzeugung von DCC mit dgc-lib
-
-Die Bibliothek dgc-lib implementiert die für DCC benötigten Schritte, wie HCERT-Container, CBOR, COSE, Hashing und Signatur. Dieses Code-Beispiel zeigt eine Implementierung, die encryptedDcc, dataEncryptionKey sowie den DCC-Hash erzeugt.
-
-```
-// Prepare your public key received into publicKeyString after polling
-byte[] publicKeyBytes = Base64.decodeBase64(publicKeyString.getBytes());
-KeyFactory keyFactory = KeyFactory.getInstance("RSA");
-PublicKey publicKey = keyFactory.generatePublic(new X509EncodedKeySpec(publicKeyBytes));
-
-// Assign your JSON-Object here
-String dccJson = "";
-
-// ID for algorithm ECDSA w/ SHA-256
-int algId = -7;                             !!!!!!fehlt das oben im beispiel?
-
-// Set the country (Germany)
-String countryCode = "DE";
-
-// Calculate certificate creation and validity times 
-ZonedDateTime now = ZonedDateTime.now();
-ZonedDateTime expiration = now.plus(Duration.of(2, ChronoUnit.DAYS));
-long issuedAt = now.toInstant().getEpochSecond();
-long expirationSec = expiration.toInstant().getEpochSecond();
-
-// Create helper object for DCC initializing
-DgcInitData dccInitData = new DgcInitData();
-dccInitData.setExpriation(expirationSec);
-dccInitData.setIssuedAt(issuedAt);
-dccInitData.setIssuerCode(countryCode);
-dccInitData.setKeyId(null);
-dccInitData.setAlgId(algId);
-
-// Create DCC with JSON object (only JSON, no HCERT-container), initial data and publicKey
-DgcData dccData = dgcCryptedPublisher.createDgc(dccInitData, dccJson, publicKey);
-
-// Get strings for final API call
-// dccHash should be set as hex string
-// You can use org.bouncycastle.util.encoders.Hex
-String dccHash = Hex.toHexString(dgcData.getHash());
-String dccEncrypted = Base64.getEncoder().encodeToString(dccData.getdataEncrypted());
-String dataEncryptionKey = Base64.getEncoder().encodeToString(dccData.getDek());
-// Save dccData for creating QR code after getting response from server
-byte[] dccData = dccData.getDccData();
-```
 
 ### Upload der DCC Komponenten
 Verschlüsselte CBOR (encryptedDcc), DEK (dataEncryptionKey) sowie der DCC-Hash werden mit einer POST-Request an den folgenden Endpunkt übermittelt:
@@ -432,6 +387,53 @@ DCC Implementierung in Swift
 https://github.com/ehn-digital-green-development/hcert-swift
 
 ## Anhang
+
+### Programmatische Erzeugung von DCC mit dgc-lib
+
+Die Bibliothek dgc-lib implementiert die für DCC benötigten Schritte, wie HCERT-Container, CBOR, COSE, Hashing und Signatur. Dieses Code-Beispiel zeigt eine Implementierung, die encryptedDcc, dataEncryptionKey sowie den DCC-Hash erzeugt.
+
+```
+// Prepare your public key received into publicKeyString after polling
+byte[] publicKeyBytes = Base64.decodeBase64(publicKeyString.getBytes());
+KeyFactory keyFactory = KeyFactory.getInstance("RSA");
+PublicKey publicKey = keyFactory.generatePublic(new X509EncodedKeySpec(publicKeyBytes));
+
+// Assign your JSON-Object here
+String dccJson = "";
+
+// ID for algorithm ECDSA w/ SHA-256
+int algId = -7;                             !!!!!!fehlt das oben im beispiel?
+
+// Set the country (Germany)
+String countryCode = "DE";
+
+// Calculate certificate creation and validity times 
+ZonedDateTime now = ZonedDateTime.now();
+ZonedDateTime expiration = now.plus(Duration.of(2, ChronoUnit.DAYS));
+long issuedAt = now.toInstant().getEpochSecond();
+long expirationSec = expiration.toInstant().getEpochSecond();
+
+// Create helper object for DCC initializing
+DgcInitData dccInitData = new DgcInitData();
+dccInitData.setExpriation(expirationSec);
+dccInitData.setIssuedAt(issuedAt);
+dccInitData.setIssuerCode(countryCode);
+dccInitData.setKeyId(null);
+dccInitData.setAlgId(algId);
+
+// Create DCC with JSON object (only JSON, no HCERT-container), initial data and publicKey
+DgcData dccData = dgcCryptedPublisher.createDgc(dccInitData, dccJson, publicKey);
+
+// Get strings for final API call
+// dccHash should be set as hex string
+// You can use org.bouncycastle.util.encoders.Hex
+String dccHash = Hex.toHexString(dgcData.getHash());
+String dccEncrypted = Base64.getEncoder().encodeToString(dccData.getdataEncrypted());
+String dataEncryptionKey = Base64.getEncoder().encodeToString(dccData.getDek());
+// Save dccData for creating QR code after getting response from server
+byte[] dccData = dccData.getDccData();
+```
+
 
 ### ICAO conversion
 
