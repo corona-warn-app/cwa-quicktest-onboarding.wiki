@@ -473,6 +473,20 @@ Quellen:
 [2] LATEINISCHE ZEICHEN IN UNICODE, Version 1.1.1 vom 27. 01. 2012 https://www.personenstandsrecht.de/SharedDocs/downloads/Webs/PERS/Themen/Vorhaben/Zeichensatz/zeichensatz.pdf?__blob=publicationFile&v=1
 
 
+## Implementierungshinweise
+
+### NodeJS
+Bei der Verwendung von NodeJS kann es notwendig sein folgende Änderung zu übernehmen:
+
+Anstatt
+
+``const hash = crypto.createHash("sha256", secret).digest("hex");``
+
+muss der Code wie folgt umgeschrieben und die shajs-bibliothek genutzt werden: 
+
+``const hash = new shajs.sha256().update(secret).digest("hex");``
+
+
 
 ## Glossar
 
