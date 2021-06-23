@@ -3,11 +3,11 @@
 Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Schritten zusammen:
 1. Aktivierung von DCC im QR-Code
 2. Testergebnis liegt vor:
-   * Testergebnis wird am CWA-Backend (Quicktest-Result-Proxy) gesetzt
-   * Periodische Abfragen am DCC-Server für Public-Keys 
-   * Nach Erhalt von Public-Keys zu gegebenen Test-IDs wird das DCC-Payload erstellt, dabei auch verschlüsselt und mit Hash versehen
-   * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden
-   * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response
+   * Testergebnis wird am CWA-Backend (Quicktest-Result-Proxy) gesetzt (1)
+   * Periodische Abfragen am DCC-Server für Public-Keys (5)
+   * Nach Erhalt von Public-Keys zu gegebenen Test-IDs wird das DCC-Payload erstellt, dabei auch verschlüsselt und mit Hash versehen (6)
+   * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden (7)
+   * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response (9)
 
 ![](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/DCC_Creation_Flow.png)
 
