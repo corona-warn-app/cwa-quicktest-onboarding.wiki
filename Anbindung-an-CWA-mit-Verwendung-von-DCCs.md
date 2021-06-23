@@ -237,7 +237,7 @@ HCERT-Container besteht aus folgenden Komponenten:
 * Payload (DCC)
 * DCC-Signatur
 
-Struktur eines DCC-Payloads beinhaltet ein Envelope in folgender Form:
+Struktur eines DCC-Payloads beinhaltet einen Envelope in folgender Form:
 
 ``` 
 {
@@ -250,7 +250,7 @@ Struktur eines DCC-Payloads beinhaltet ein Envelope in folgender Form:
 }
 ```
 
-JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt.
+JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
 
 Das JSON-Objekt mit den Testdaten ist als Child-Element vom Element 1 eingefügt.
 Die Belegung der Attribute des Envelopes:
