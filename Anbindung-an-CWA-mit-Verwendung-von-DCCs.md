@@ -3,11 +3,11 @@
 Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Schritten zusammen:
 1. Aktivierung von DCC im QR-Code
 2. Testergebnis liegt vor:
-   * Testergebnis wird am CWA-Backend (DCC-Server) gesetzt
+   * Testergebnis wird am CWA-Backend (Quicktest-Result-Proxy) gesetzt
    * Periodische Abfragen am DCC-Server für Public-Keys 
    * Nach Erhalt von Public-Keys zu gegebenen Test-IDs wird das DCC-Payload erstellt, dabei auch verschlüsselt und mit Hash versehen
    * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden
-   * Erhalt einer gültigen DCC-Signatur zum Test per Response
+   * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response
 
 ## Einwilligung für DCC
 
