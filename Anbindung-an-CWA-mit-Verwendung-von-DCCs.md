@@ -48,9 +48,9 @@ Daraus ergibt sich der SHA256-Hash-Wert:
 
 Dieser wird ins JSON-Objekt eingetragen.
 
-## Backend-Integration
+### Backend-Integration
 
-### Übertragung des Testergebnisses
+#### Übertragung des Testergebnisses
 
 Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf übermittelt.
 
