@@ -226,8 +226,7 @@ Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang 
 ### DCC Datenstruktur
 
 
-Das JSON-Objekt mit den Testdaten ist als Child-Element vom Element 1 eingefügt.
-Die Belegung der Attribute des Envelopes:
+Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebettet werden. Dieser ist ein CBOR-Objekt und hat die folgenden Attribute.
 
 |HCERT Attribut|	|Wert / Beipsiel|
 | --- | --- | --- |
@@ -237,7 +236,7 @@ Die Belegung der Attribute des Envelopes:
 |-260|	Oberelement für Health Certificate	| |
 |1|	Child-Element von Health Certificate, EU Digital Green Certificate (DCC)| |	
 
-DCC in einem HCERT-Container bildet ein DCC-Payload:
+Dieser HCERT-Container bildet den DCC-Payload:
 
 ```
 {
