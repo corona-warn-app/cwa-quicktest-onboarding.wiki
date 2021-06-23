@@ -207,7 +207,7 @@ https://ec.europa.eu/health/sites/default/files/ehealth/docs/covid-certificate_j
 <sup>*</sup> Namen in maschinenlesbarer Form entsprechen der von der ICAO herausgegebenen Spezifikation Doc 9303 part 3.
 https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
  
-<sup>**</sup> DCCI erhalten Sie zusammen mit dem Public-Key beim Polling
+<sup>**</sup> DCCI erhalten Sie zusammen mit dem Public-Key beim Polling (siehe Abschnitt **Ermittlung von Public-Keys für vorhandene Testergebnisse**)
 
 <sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://github.com/ehn-dcc-development/ehn-dcc-valuesets/blob/main/test-manf.json
 
