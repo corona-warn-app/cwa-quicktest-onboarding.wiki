@@ -9,6 +9,8 @@ Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Sc
    * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden
    * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response
 
+
+
 ## Einwilligung für DCC
 
 Ein Nutzer der CWA kann DCC innerhalb der App aktivieren. Danach erstellt die jeweilige CWA-Instanz einen Public-Key, mit dem DCC-Daten im Backend des Teststellenbetreibers verschlüsselt werden.
