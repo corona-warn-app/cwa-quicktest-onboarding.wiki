@@ -147,17 +147,17 @@ Anhand von diesem Wert erkennen Sie den passenden Public-Key vom DCC-Server.
 
 Die Daten aus der Response zusammen mit den Personendaten / Schnelltestdaten sowie der Daten zu Ihren Schnellteststellen bilden die Basis für Erstellung von DCC-Payloads. DCCI wird im JSON-Objekt des DCC-Payloads eingetragen.
 
-## DCC Daten Generierung
+### DCC Daten Generierung
 
 Im nächsten Schritt sollen die erhaltenen Daten anhand des Public-Keys kryptografisch verarbeitet und vom National Issuer (IBM) signiert werden. Damit kommen Sie zu fertigen DCCs.
 
-### Point-of-Care-ID
+#### Point-of-Care-ID
 
 Die Point-of-Care-ID können Sie frei wählen. Wir empfehlen ein menschenlesbares Präfix, gefolgt von einer hexadezimalen ID, z.B. noq9f86d081884c7d65…822cd15d6c15b0f00a08. Sie können in der ID nur Buchstaben und Zahlen verwenden. Maximale Länge der Point-of-Care-ID beträgt 64 Zeichen. Jeder Partner kann mehrere Point-of-Care-IDs verwenden. 
 
 Zu beachten ist, dass das Polling nach DCC-Requests mit der korrekten Point-of-Care-ID durchgeführt wird.
 
-### JSON-Objekt
+#### JSON-Objekt
 
 Zu einem Schnelltest erstellen Sie zuerst ein JSON-Objekt, 
 Das JSON-Schema zum DCC finden Sie unter
@@ -216,14 +216,14 @@ https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
 
 <sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://github.com/ehn-dcc-development/ehn-dcc-valuesets/blob/main/test-manf.json
 
-### Erzeugung der Namen in maschinenlesbarer Form
+#### Erzeugung der Namen in maschinenlesbarer Form
 
 Persönliche Daten in einem DCC können nur im Zeichensatz „Lateinische Zeichen im Unicode“ vorkommen. Eine formale Definition finden sie unter:
 http://xoev.de/latinchars/1_1/latinchars.pdf
 
 Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus. Vor der Transformation sollen die Eingaben validiert werden, sodass die Eingaben aus anderen Alphabeten, wie Kyrrilisch oder Griechisch mit einer Fehlermeldung abgewiesen werden.
 
-### DCC Datenstruktur
+#### DCC Datenstruktur
 
 
 Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebettet werden. Dieser ist ein CBOR-Objekt und hat die folgenden Attribute.
@@ -273,7 +273,7 @@ Dieser HCERT-Container bildet den DCC-Payload:
 
 JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
 
-### Hashwertberechnung für den DCC-Hash
+#### Hashwertberechnung für den DCC-Hash
 
 
 ```
@@ -289,7 +289,7 @@ CBOR Array aus dieser Struktur erzeugen. Die ersten drei Werte dürfen nicht ge�
 
 Aus diesem CBOR Objekt (mit eingefügtem DCC-Payload als CBOR) muss der sha256 Hash berechnet werden. --> DCC-Hash(in hexadezimaler Codierung)
 
-### Verschlüsselung des DCCs
+#### Verschlüsselung des DCCs
 
 1. Erzeugung eines 32 Byte Schlüssels zur AES-Verschlüsselung (kryptografisch sicher mit entsprechender krypto-Bibliothek)
 2. Verschlüsselung des CBOR vom DCC-Payload mittels AES256 (AES/CBC/PKCS5Padding; IV={0,...,0}) --> encryptedDcc
