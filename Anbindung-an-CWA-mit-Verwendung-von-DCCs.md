@@ -9,6 +9,7 @@ Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Sc
    * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden
    * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response
 
+![](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/DCC_Creation_Flow.png)
 
 
 ## Einwilligung für DCC
