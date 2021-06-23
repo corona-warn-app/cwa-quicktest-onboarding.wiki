@@ -214,7 +214,7 @@ https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
  
 <sup>**</sup> DCCI erhalten Sie zusammen mit dem Public-Key beim Polling (siehe Abschnitt **Ermittlung von Public-Keys für vorhandene Testergebnisse**)
 
-<sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://github.com/ehn-dcc-development/ehn-dcc-valuesets/blob/main/test-manf.json
+<sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf
 
 #### Erzeugung der Namen in maschinenlesbarer Form
 
