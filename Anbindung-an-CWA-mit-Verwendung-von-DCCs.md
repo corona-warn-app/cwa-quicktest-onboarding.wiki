@@ -224,7 +224,7 @@ http://xoev.de/latinchars/1_1/latinchars.pdf
 Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus. Vor der Transformation sollen die Eingaben validiert werden, sodass die Eingaben aus anderen Alphabeten, wie Kyrrilisch oder Griechisch mit einer Fehlermeldung abgewiesen werden.
 
 ### DCC Datenstruktur
-JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
+
 
 Das JSON-Objekt mit den Testdaten ist als Child-Element vom Element 1 eingefügt.
 Die Belegung der Attribute des Envelopes:
@@ -271,6 +271,8 @@ DCC in einem HCERT-Container bildet ein DCC-Payload:
   }
 }
 ```
+
+JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
 
 ### Hashwertberechnung für den DCC-Hash
 
