@@ -6,7 +6,7 @@ Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Sc
    * Testergebnis wird am CWA-Backend (Quicktest-Result-Proxy) gesetzt (1) https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-an-CWA-mit-Verwendung-von-DCCs#%C3%9Cbertragung-des-testergebnisses
    * Periodische Abfragen am DCC-Server für Public-Keys (5) Ermittlung von Public-Keys für vorhandene Testergebnisse
    * Nach Erhalt von Public-Keys zu gegebenen Test-IDs wird das DCC-Payload erstellt, dabei auch verschlüsselt und mit Hash versehen (6) DCC Daten Generierung
-   * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden (7)
+   * Request aus Test-ID / DCC Payload / DEK / DCC-Payload-Hash zu jedem Test an den DCC-Server senden (7) Upload der DCC Komponenten
    * Erhalt eines signierten DCC-COSE-Obekts (ohne DCC-Payload) zum Test per Response (9)
 
 ![](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/DCC_Creation_Flow.png)
@@ -349,6 +349,7 @@ String dataEncryptionKey = Base64.getEncoder().encodeToString(dccData.getDek());
 byte[] dccData = dccData.getDccData();
 ```
 
+### Upload der DCC Komponenten
 Verschlüsselte CBOR (encryptedDcc), DEK (dataEncryptionKey) sowie der DCC-Hash werden mit einer POST-Request an den folgenden Endpunkt übermittelt:
 
 ```
