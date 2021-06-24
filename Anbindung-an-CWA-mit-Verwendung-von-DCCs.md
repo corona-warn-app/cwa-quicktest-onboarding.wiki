@@ -14,6 +14,9 @@ Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Sc
 ## Beispielimplementierung
 Hier ist eine Beispielimplementierung in Python zu finden: https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/testcenter_simulator
 
+## Open-API-Beschreibung
+
+Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in der Datei [quicktest-openapi-dcc.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi-dcc.json)
 
 ## Einwilligung für DCC
 
