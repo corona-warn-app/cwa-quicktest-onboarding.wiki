@@ -314,9 +314,9 @@ Pro Schnelltest wird ein Aufruf ausgeführt. Die Request setzt sich aus den folg
 
 ```
 {
-  "dccHash": "string",
-  "encryptedDcc": "string",
-  "dataEncryptionKey": "string"
+  "dccHash": "string", #HexValue
+  "encryptedDcc": "string", #Base64
+  "dataEncryptionKey": "string" #Base64
 }
 ```
 
