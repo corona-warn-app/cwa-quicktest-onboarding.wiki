@@ -433,7 +433,7 @@ PublicKey publicKey = keyFactory.generatePublic(new X509EncodedKeySpec(publicKey
 String dccJson = "";
 
 // ID for algorithm ECDSA w/ SHA-256
-int algId = -7;                             !!!!!!fehlt das oben im beispiel?
+int algId = -7;                            
 
 // Set the country (Germany)
 String countryCode = "DE";
