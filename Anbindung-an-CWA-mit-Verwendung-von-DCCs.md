@@ -468,6 +468,8 @@ byte[] dccData = dccData.getDccData();
 
 ## ICAO conversion
 
+Dies stellt ein nicht vollständiges Beispiel dar, wie eine ICAO Konvertierung durchgeführt werden kann. Zur vollständigen Konformität zur Spezifikation  müssen die in [1] genannten Zeichen korrekt konvertiert werden.
+
 ```
 0. First name and last name are handled separately (the following steps are done for first name and last name individually)
 1. Make sure that the name is in String.Latin format (Latin chars in Unicode) via Regex ^[\u0020-\u0233\u1E02-\u1EF9]+$ (cf. [2], p. 5ff.) -- the charset is actually smaller, but step 7 takes care of that
