@@ -1,4 +1,4 @@
-## Anbindung an CWA mit Verwendung von DCCs
+# Anbindung an CWA mit Verwendung von DCCs
 
 Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Schritten zusammen:
 1. Aktivierung von DCC im QR-Code
@@ -22,7 +22,7 @@ Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in
 
 Ein Nutzer der CWA kann DCC innerhalb der App aktivieren. Danach erstellt die jeweilige CWA-Instanz einen Public-Key, mit dem DCC-Daten im Backend des Teststellenbetreibers verschlüsselt werden.
 
-### DCC-Unterstützung 
+## DCC-Unterstützung 
 
 Das Attribut **dgc** signalisiert der CWA, dass Ihr Backend DCCs erstellen kann. Das Attribut ist nicht für Speicherung der Einwilligung zur Verarbeitung der persönlichen Daten gedacht.   
 Das Attribut **dgc** ist Boolean. Der Wert **true** bedeutet, dass ein DCC erstellt werden kann. Der Wert **false** oder kein Attribut **dgc** bedeutet, dass DCC nicht erstellt werden kann.
@@ -54,9 +54,9 @@ Daraus ergibt sich der SHA256-Hash-Wert:
 
 Dieser wird ins JSON-Objekt eingetragen.
 
-### Backend-Integration
+# Backend-Integration
 
-#### Upload des Testergebnisses
+## Upload des Testergebnisses
 
 Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf übermittelt.
 
@@ -106,7 +106,7 @@ oder mit Datum und Uhrzeit des Tests:
 } 
 ```
 
-### Ermittlung von Public-Keys für vorhandene Testergebnisse
+## Ermittlung von Public-Keys für vorhandene Testergebnisse
 
 Für die Ausführung der kryptografischen Operationen für DCC ermitteln Sie zu jeder Test-ID (CWA-Hash) einen Public-Key sowie eine DCCI indem Sie in Ihrer Software einen periodischen Prozess laufen lassen. Dieser Prozess setzt ein GET-Request am DCC-Server (CWA-Backend) im 10 Sekundentakt. Der Endpunkt lautet:
 
@@ -153,17 +153,17 @@ Anhand von diesem Wert erkennen Sie den passenden Public-Key vom DCC-Server.
 
 Die Daten aus der Response zusammen mit den Personendaten / Schnelltestdaten sowie der Daten zu Ihren Schnellteststellen bilden die Basis für Erstellung von DCC-Payloads. DCCI wird im JSON-Objekt des DCC-Payloads eingetragen.
 
-### DCC Daten Generierung
+## DCC Daten Generierung
 
 Im nächsten Schritt sollen die erhaltenen Daten anhand des Public-Keys kryptografisch verarbeitet und vom National Issuer (IBM) signiert werden. Damit kommen Sie zu fertigen DCCs.
 
-#### Point-of-Care-ID
+### Point-of-Care-ID
 
 Die Point-of-Care-ID können Sie frei wählen. Wir empfehlen ein menschenlesbares Präfix, gefolgt von einer hexadezimalen ID, z.B. noq9f86d081884c7d65…822cd15d6c15b0f00a08. Sie können in der ID nur Buchstaben und Zahlen verwenden. Maximale Länge der Point-of-Care-ID beträgt 64 Zeichen. Jeder Partner kann mehrere Point-of-Care-IDs verwenden. 
 
 Zu beachten ist, dass das Polling nach DCC-Requests mit der korrekten Point-of-Care-ID durchgeführt wird.
 
-#### JSON-Objekt
+### JSON-Objekt
 
 Zu einem Schnelltest erstellen Sie zuerst ein JSON-Objekt, 
 Das JSON-Schema zum DCC finden Sie unter
@@ -222,14 +222,14 @@ https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
 
 <sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf
 
-#### Erzeugung der Namen in maschinenlesbarer Form
+### Erzeugung der Namen in maschinenlesbarer Form
 
 Persönliche Daten in einem DCC können nur im Zeichensatz „Lateinische Zeichen im Unicode“ vorkommen. Eine formale Definition finden sie unter:
 http://xoev.de/latinchars/1_1/latinchars.pdf
 
 Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus. Vor der Transformation sollen die Eingaben validiert werden, sodass die Eingaben aus anderen Alphabeten, wie Kyrrilisch oder Griechisch mit einer Fehlermeldung abgewiesen werden.
 
-#### DCC Datenstruktur
+### DCC Datenstruktur
 
 
 Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebettet werden. Dieser ist ein CBOR-Objekt und hat die folgenden Attribute.
@@ -279,7 +279,7 @@ Dieser HCERT-Container bildet den DCC-Payload:
 
 JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine gültigen JSON Objekte. Beim Codieren in CBOR muss zwingend darauf geachtet werden, dass es sich bei den Keys (1,4,6,-260) nicht um Strings handelt. Zu Debugging-Zwecken empfiehlt sich http://cbor.me/
 
-#### Hashwertberechnung für den DCC-Hash
+### Hashwertberechnung für den DCC-Hash
 
 
 ```
@@ -295,7 +295,7 @@ CBOR Array aus dieser Struktur erzeugen. Die ersten drei Werte dürfen nicht ge�
 
 Aus diesem CBOR Objekt (mit eingefügtem DCC-Payload als CBOR) muss der sha256 Hash berechnet werden. --> DCC-Hash(in hexadezimaler Codierung)
 
-#### Verschlüsselung des DCCs
+### Verschlüsselung des DCCs
 
 1. Erzeugung eines 32 Byte Schlüssels zur AES-Verschlüsselung (kryptografisch sicher mit entsprechender krypto-Bibliothek)
 2. Verschlüsselung des CBOR vom DCC-Payload mittels AES256 (AES/CBC/PKCS5Padding; IV={0,...,0}) --> encryptedDcc
@@ -303,7 +303,7 @@ Aus diesem CBOR Objekt (mit eingefügtem DCC-Payload als CBOR) muss der sha256 H
 4. Diese beiden erhaltenen Werte jeweils Base64 Kodieren
 
 
-### Upload der DCC Komponenten
+## Upload der DCC Komponenten
 Verschlüsselte CBOR (encryptedDcc), DEK (dataEncryptionKey) sowie der DCC-Hash [in hexadezimaler Codierung] werden mit einer POST-Request an den folgenden Endpunkt übermittelt:
 
 ```
@@ -352,7 +352,7 @@ String dccQrCode = dccGenerator.coseToQrCode(dccCose);
 ```
 
  
-## Weitere Links
+# Weitere Links
 
 Testseite für Generierung der DCCs
 https://github.pathcheck.org/eu.dgc.html
@@ -385,9 +385,9 @@ https://github.com/ehn-digital-green-development/hcert-kotlin
 DCC Implementierung in Swift
 https://github.com/ehn-digital-green-development/hcert-swift
 
-## Anhang
+# Anhang
 
-### HCERT-Container
+## HCERT-Container
 
 Das JSON-Objekt zu dem Schnelltest wird in einen Electronic Health Certificate Container (HCERT) integriert.
 
@@ -419,7 +419,7 @@ Struktur eines DCC-Payloads beinhaltet einen Envelope in folgender Form:
 }
 ```
 
-### Programmatische Erzeugung von DCC mit dgc-lib
+## Programmatische Erzeugung von DCC mit dgc-lib
 
 Die Bibliothek dgc-lib implementiert die für DCC benötigten Schritte, wie HCERT-Container, CBOR, COSE, Hashing und Signatur. Dieses Code-Beispiel zeigt eine Implementierung, die encryptedDcc, dataEncryptionKey sowie den DCC-Hash erzeugt.
 
@@ -466,7 +466,7 @@ byte[] dccData = dccData.getDccData();
 ```
 
 
-### ICAO conversion
+## ICAO conversion
 
 ```
 0. First name and last name are handled separately (the following steps are done for first name and last name individually)
@@ -516,9 +516,9 @@ Quellen:
 [2] LATEINISCHE ZEICHEN IN UNICODE, Version 1.1.1 vom 27. 01. 2012 https://www.personenstandsrecht.de/SharedDocs/downloads/Webs/PERS/Themen/Vorhaben/Zeichensatz/zeichensatz.pdf?__blob=publicationFile&v=1
 
 
-## Implementierungshinweise
+# Implementierungshinweise
 
-### NodeJS
+## NodeJS
 Bei der Verwendung von NodeJS kann es notwendig sein folgende Änderung zu übernehmen:
 
 Anstatt
@@ -531,7 +531,7 @@ muss der Code wie folgt umgeschrieben und die shajs-bibliothek genutzt werden:
 
 
 
-## Glossar
+# Glossar
 
 * DGC: Digital Green Certificate
 * DCC: Digital COVID Certificate
