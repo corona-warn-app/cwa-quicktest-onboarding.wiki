@@ -74,6 +74,7 @@ Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf ü
 <sup>**</sup>sc ist optional
 
 <sup>***</sup>Die Point-of-Care-ID können Sie selbst generieren. Diese ID können Sie in der Konfiguration Ihrer Software speichern und neben dem Zugriff auf Test-Result-Server bei der Erstellung von DCC-Payloads verwenden. Das Attribut labId ist außerhalb des Arrays mit den Testergebnissen. **Bitte bachten:** wählen Sie eine möglichst zufällige Point-of-Care-ID, da diese an Ihr Zertifikat zur Authentifizierung gebunden wird. Versuchen Sie eine Point-of-Care-ID zu verwenden, die bereits ein anderer Partner genutzt hat, so schlägt der Upload fehl. Sie können mit diesem Aufruf prüfen, ob Ihnen eine konkrete LabID zugewisen ist: https://github.com/corona-warn-app/cwa-dcc-server/blob/56540210a6775d11cd16d23787ffdd7fe051f69b/api-docs.json#L277
+Weiterhin sind pro Partner/Zertifikat maximal 10.000 unterschiedliche LabIDs erlaubt. Sollten Sie versuchen eine größere Anzahl zu nutzen, so liefert das Backend einen 403 Fehler.
 
 Beispiel: 
 
