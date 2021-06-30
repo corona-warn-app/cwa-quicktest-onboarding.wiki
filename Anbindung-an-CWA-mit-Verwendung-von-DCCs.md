@@ -228,7 +228,7 @@ https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
 Persönliche Daten in einem DCC können nur im Zeichensatz „Lateinische Zeichen im Unicode“ vorkommen. Eine formale Definition finden sie unter:
 http://xoev.de/latinchars/1_1/latinchars.pdf
 
-Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus. Vor der Transformation sollen die Eingaben validiert werden, sodass die Eingaben aus anderen Alphabeten, wie Kyrrilisch oder Griechisch mit einer Fehlermeldung abgewiesen werden.
+Für eine Transformation des Namens eines Probanden empfehlen wir den im Anhang ICAO conversion beschriebenen Algorithmus.
 
 ### DCC Datenstruktur
 
