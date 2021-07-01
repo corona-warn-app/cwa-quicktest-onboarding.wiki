@@ -159,6 +159,7 @@ Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Te
 |---|----------------------------------------------------|
 | **id** | SHA256-Hashwert aus dem JSON-Objekt des QR-Codes |
 | **result** | Testergebnis: Wertebereich 6 bis 8 |
+|**sc**| Zeitpunkt der Testauswertung in unix epoch format UTC |
 
 Wertetabelle für Testergebnisse:
 
@@ -178,6 +179,7 @@ Oder als JSON-Objekt:
             {
                 "id": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960",
                 "result": 6
+                "sc" : 1625125748
             }
         ]
     }
