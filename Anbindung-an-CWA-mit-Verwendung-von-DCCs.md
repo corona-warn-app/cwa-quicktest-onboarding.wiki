@@ -60,7 +60,7 @@ Dieser wird ins JSON-Objekt eingetragen.
 
 Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf übermittelt.
 
-``[Base-URL des DCC-Servers]/api/v1/quicktest/results``  
+``[Base-URL des Test-Result-Servers]/api/v1/quicktest/results``  
  
 | Attribut | Beschreibung |
 | --- | --- |
