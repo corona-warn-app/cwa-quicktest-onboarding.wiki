@@ -238,8 +238,8 @@ Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebett
 |HCERT Attribut|	|Wert / Beipsiel|
 | --- | --- | --- |
 |1|	Land des Zertifikats |	DE|
-|4|	Ausstellungsdatum als Zeitstempel	| 1622541600|
-|6|	Ablaufdatum als Zeitstempel|	1622714400, Ausstellungsdatum + 2 Tage|
+|4|	Ablaufdatum als Zeitstempel|	1622714400, Ausstellungsdatum + 2 Tage|
+|6|	Ausstellungsdatum als Zeitstempel	| 1622541600|
 |-260|	Oberelement für Health Certificate	| |
 |1|	Child-Element von Health Certificate, EU Digital Green Certificate (DCC)| |	
 
@@ -248,8 +248,8 @@ Dieser HCERT-Container bildet den DCC-Payload:
 ```
 {
   1: "DE",
-  4: 1622541600,
-  6: 1622714400,
+  4: 1622714400,
+  6: 1622541600,
   -260: {
 	1: {	  
 	  "t": [
