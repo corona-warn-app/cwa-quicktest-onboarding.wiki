@@ -125,10 +125,6 @@ Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
 
 Für den Zugriff auf DCC-Server benutzen Sie das gleiche Clientzertifikat, mit dem Sie auf den Testergebnis-Server zugreifen. Nachdem Ihre Vertragsunterlagen für die Nutzung von Digital COVID Certificates bearbeitet wurden, wird Ihr Zugang zum DCC-Server freigeschaltet.
 
-### Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren? 
-
-Zwei Schnittstellen sollen implementiert werden:
-
 ## Während der Testphase
 
 ### Warum kann ich einen QR-Code nicht mehrmals scannen?
