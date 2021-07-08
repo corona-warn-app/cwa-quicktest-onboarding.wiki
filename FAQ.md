@@ -20,6 +20,8 @@
     * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
+  - [Digital COVID Certificates](#digital-covid-certificates)
+    * [Welche Authentifizierung erfordert der DCC-Server?](#welche-authentifizierung-erfordert-der-dcc-server)
   - [Während der Testphase](#während-der-testphase)
     * [Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser--app-store--google-play)
     * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
@@ -116,6 +118,16 @@ Bevor Ihr System an die produktive Umgebung der CWA-App angeschlossen wird, kön
 ### Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner? 
 
 Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
+
+## Digital COVID Certificates
+
+### Welche Authentifizierung erfordert der DCC-Server? 
+
+Für den Zugriff auf DCC-Server benutzen Sie das gleiche Clientzertifikat, mit dem Sie auf den Testergebnis-Server zugreifen. Nachdem Ihre Vertragsunterlagen für die Nutzung von Digital COVID Certificates bearbeitet wurden, wird Ihr Zugang zum DCC-Server freigeschaltet.
+
+### Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren? 
+
+Zwei Schnittstellen sollen implementiert werden:
 
 ## Während der Testphase
 
