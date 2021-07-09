@@ -20,6 +20,7 @@
     * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
+    * [Wie lauten die korrekten Base-URLs ​des Test-Result-Servers und des DCC-Servers?](#wie-lauten-die-korrekten-base-urls-​des-test-result-servers-und-des-dcc-Servers)
   - [Digital COVID Certificates](#digital-covid-certificates)
     * [Welche Authentifizierung erfordert der DCC-Server?](#welche-authentifizierung-erfordert-der-dcc-server)
   - [Während der Testphase](#während-der-testphase)
@@ -118,6 +119,25 @@ Bevor Ihr System an die produktive Umgebung der CWA-App angeschlossen wird, kön
 ### Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner? 
 
 Nutzen Sie dafür die E-Mail-Adresse cwa-schnelltest-onboarding@t-systems.com
+
+### Wie lauten die korrekten Base-URLs des Test-Result-Servers und des DCC-Servers? 
+
+[Base-URL des Test-Result-Servers]
+
+Die WRU (Wirk-Referenz-Umgebung) Variante für den Test-Result-Server lautet https://quicktest-result-cff4f7147260.coronawarn.app 
+
+Nach Qualifizierung ihrer Anbindung und Freigabe steht Ihnen dann https://quicktest-result.coronawarn.app für den Produktivbetrieb zur Verfügung. 
+
+Falls sie bereits die Schnelltestversion ohne DCC implementiert und qualifiziert haben, sind sie bereits für die WRU und ggf. auch schon für die Produktion des Test-Result-Servers freigeschaltet.
+
+[Base-URL des DCC-Servers]
+
+Die WRU-Variante für den DCC-Service lautet: https://dcc-proxy-cff4f7147260.coronawarn.app
+
+Nach Qualifizierung ihrer Anbindung und Freigabe steht Ihnen dann https://dcc-proxy.coronawarn.app für den Produktivbetrieb zur Verfügung.
+
+Bitte nutzen Sie für den Verbindungsaufbau jeweils das Zertifikat, das für die jeweilige Umgebung (WRU oder Produktion) vorgesehen ist.  
+Die Nutzung eines Zertifikats für die falsche Umgebung kann u.U. zu einer Sperrung des Zertifikats führen.
 
 ## Digital COVID Certificates
 
