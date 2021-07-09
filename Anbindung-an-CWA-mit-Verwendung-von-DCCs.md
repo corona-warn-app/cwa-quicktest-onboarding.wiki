@@ -61,6 +61,8 @@ Dieser wird ins JSON-Objekt eingetragen.
 Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf übermittelt.
 
 ``[Base-URL des Test-Result-Servers]/api/v1/quicktest/results``  
+
+(Bitte beachten Sie die Hinweise zur [Base-URL](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers))
  
 | Attribut | Beschreibung |
 | --- | --- |
@@ -112,6 +114,8 @@ oder mit Datum und Uhrzeit des Tests:
 Für die Ausführung der kryptografischen Operationen für DCC ermitteln Sie zu jeder Test-ID (CWA-Hash) einen Public-Key sowie eine DCCI indem Sie in Ihrer Software einen periodischen Prozess laufen lassen. Dieser Prozess setzt ein GET-Request am DCC-Server (CWA-Backend) im 10 Sekundentakt. Der Endpunkt lautet:
 
 ```[Base-URL des DCC-Servers]/version/v1/publicKey/search/{labId}```
+
+(Bitte beachten Sie die Hinweise zur [Base-URL](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers))
 
 In der URL des Requests ersetzen die den Platzhalter durch Ihre gewählte labid (Point-of-Care-ID).
 
