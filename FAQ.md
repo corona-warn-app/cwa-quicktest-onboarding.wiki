@@ -23,6 +23,7 @@
     * [Wie lauten die korrekten Base-URLs des Test-Result-Servers und des DCC-Servers?](#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers)
   - [Digital COVID Certificates](#digital-covid-certificates)
     * [Welche Authentifizierung erfordert der DCC-Server?](#welche-authentifizierung-erfordert-der-dcc-server)
+    * [Wie kann ich ausgestellte Zertifikate verifizieren?](#wie-kann-ich-ausgestellte-zertifikate-verifizieren)
   - [Während der Testphase](#während-der-testphase)
     * [Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play](#warum-führt-ein-app-link-nicht-zur-cwa-sondern-zum-browser--app-store--google-play)
     * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
@@ -144,6 +145,10 @@ Die Nutzung eines Zertifikats für die falsche Umgebung kann u.U. zu einer Sperr
 ### Welche Authentifizierung erfordert der DCC-Server? 
 
 Für den Zugriff auf DCC-Server benutzen Sie das gleiche Clientzertifikat, mit dem Sie auf den Testergebnis-Server zugreifen. Nachdem Ihre Vertragsunterlagen für die Nutzung von Digital COVID Certificates bearbeitet wurden, wird Ihr Zugang zum DCC-Server freigeschaltet.
+
+### Wie kann ich ausgestellte Zertifikate verifizieren?
+
+Hinweise zu den verfügbaren Verifizierungs-Apps für Android und iOS finden sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-an-CWA-mit-Verwendung-von-DCCs#verifizierung-der-ausgestellten-zertifikate).  
 
 ## Während der Testphase
 
