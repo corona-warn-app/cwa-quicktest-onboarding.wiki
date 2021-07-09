@@ -20,7 +20,7 @@
     * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
-    * [Wie lauten die korrekten Base-URLs ​des Test-Result-Servers und des DCC-Servers?](wie-lauten-die-korrekten-base-urls-​des-test-result-servers-und-des-dcc-servers)
+    * [Wie lauten die korrekten Base-URLs ​des Test-Result-Servers und des DCC-Servers?](#wie-lauten-die-korrekten-base-urls-​des-test-result-servers-und-des-dcc-servers)
   - [Digital COVID Certificates](#digital-covid-certificates)
     * [Welche Authentifizierung erfordert der DCC-Server?](#welche-authentifizierung-erfordert-der-dcc-server)
   - [Während der Testphase](#während-der-testphase)
