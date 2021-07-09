@@ -1,3 +1,12 @@
+# Vorbereitung
+
+Sie können zusätzlich zu jedem personalisierten negativen Schnelltestnachweis in der CWA ein Digital COVID Certificate (DCC) erstellen. Damit wird ein negativer Testnachweis 48 Stunden EU-weit gültig und mit Verifizierungs-Apps überprüfbar. 
+
+- Schreiben Sie uns per E-Mail an, falls Sie die bestehende Anbindung um DCCs erweitern wollen.
+- Für den Zugang zum DCC-Server benötigen keine neue Clientzertifikate zu erstellen. 
+- Sobald die Anbindung Ihrerseits implementiert und in der WRU-Umgebung getestet ist, vereinbaren Sie einen Abnahmetermin mit uns. 
+- Nach dem Abnahmetest wird Ihr Zugang zum DCC-Server in der Produktionsumgebung freigeschaltet.
+
 # Anbindung an CWA mit Verwendung von DCCs
 
 Der Schematischer Ablauf für Erstellung von DCC setzt sich aus den folgenden Schritten zusammen:
