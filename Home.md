@@ -17,4 +17,4 @@ Für Partner, die bereits eine eigene Softwarelösung entwickelt haben oder eine
 
 Voraussetzung für eine Anbindung Ihrer Schnelltests an die Corona-Warn-App ist, dass der **Test unter Aufsicht** durchgeführt wird. Es dürfen also keine Ergebnisse von sog. Laientests übermittelt werden. Darüber hinaus ist sicherzustellen, dass Ihr Testzentrum **beim örtlichen Gesundheitsamt offiziell registriert ist** und die damit verbundenen Voraussetzungen erfüllt. 
 
- 
+<img width="1200" alt="210713_Information_Schnelltestbetreiber" src="https://user-images.githubusercontent.com/65922025/125458624-1f2479e9-2ffd-48bb-a0c9-1e7321f2f237.png">
