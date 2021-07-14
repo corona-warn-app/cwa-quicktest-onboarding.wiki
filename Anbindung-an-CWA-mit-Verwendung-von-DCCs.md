@@ -74,7 +74,7 @@ Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf ü
 (Bitte beachten Sie die Hinweise zur [Base-URL](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers))
 
  
-Bitte beachten Sie bei allen Codierungen (JSON, CBOR, etc.) auf die korrekte Schreibweise der Attribute (Case Sensitivity). Fehler darin werden nicht explizit abgefangen und Übertragungen ggf. nur verworfen und nicht verarbeitet.  
+Bitte beachten Sie bei allen Codierungen (JSON, HCERT, etc.) auf die korrekte Schreibweise der Attribute (Case Sensitivity). Fehler darin werden nicht explizit abgefangen und Übertragungen ggf. nur verworfen und nicht verarbeitet.  
 
 | Attribut | Beschreibung |
 | --- | --- |
