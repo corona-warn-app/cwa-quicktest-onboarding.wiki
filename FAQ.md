@@ -11,6 +11,13 @@
     * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
     * [Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?](#wie-wird-im-corona-schnelltestzentrum-die-identität-des-getesteten-nachgewiesen)
     * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](#welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
+- [CWA Teststellensuche](#cwa-teststellensuche)
+    * [Wie kann ich meine Teststellen in der Teststellensuche listen lassen?](#wie-kann-ich-meine-teststellen-in-der-teststellensuche-listen-lassen)
+    * [Sonderzeichen werden nicht korrekt dargestellt](#sonderzeichen-werden-nicht-korrekt-dargestellt)
+    * [Ich bekomme den Fehler, dass meine URL nicht korrekt ist](#ich-bekomme-den-fehler-dass-meine-url-nicht-korrekt-ist)
+    * [Mein Eintritts- oder Austrittsdatum wird nicht erkennt](#mein-eintritts--oder-austrittsdatum-wird-nicht-erkennt)
+    * [Können einzelne Teststellen direkt im Self-Service Portal bearbeitet werden?](#knnen-einzelne-teststellen-direkt-im-self-service-portal-bearbeitet-werden)
+    * [Gibt es eine API?](#gibt-es-eine-api)
 - [Technische Fragen](#technische-fragen)
   - [Allgemein](#allgemein)
     * [Welche Schnittstellen sind seitens der Software-Betreiber zu implementieren?](#welche-schnittstellen-sind-seitens-der-software-betreiber-zu-implementieren)
@@ -79,6 +86,29 @@ Grundsätzlich gibt es zwei Datenschutzhinweise für die Testzentren, die sich m
 2. Datenschutzhinweis zur Übermittlung der Daten an die Corona-Warn-App (wird nur ausgehändigt, wenn der Getestete der Übermittlung seines Testergebnisses an die Corona-Warn-App zustimmt)
 
 Die Datenschutzhinweise werden dem Testzentrum mit den Vertragsunterlagen zur Verfügung gestellt. Diese sind dann im Testzentrum vor Ort dem Probanden in ausgedruckter Form auszuhändigen.
+
+## CWA Teststellensuche
+### Wie kann ich meine Teststellen in der Teststellensuche listen lassen?
+Die Pflege der Daten erfolgt durch die Partner selbst. 
+Bitte registrieren Sie sich per E-Mail mit dem Betreff "_MAP REQUEST &lt;Ihr Text&gt;_" am Postfach: [cwa-schnelltest-onboarding@t-systems.com](mailto:cwa-schnelltest-onboarding@t-systems.com)
+
+
+### Sonderzeichen werden nicht korrekt dargestellt.
+Stellen Sie sicher, dass Sie die CSV als UTF-8 CSV Datei gespeichert haben. 
+Die Bezeichnung in Excel für Windows ist `CSV UTF-8 (durch Trennzeichen getrennt) (*.csv)`.
+
+### Ich bekomme den Fehler, dass meine URL nicht korrekt ist.
+Stellen Sie sicher, dass die URL mit **http://** oder **https://** beginnt.
+
+### Mein Eintritts- oder Austrittsdatum wird nicht erkennt.
+Stellen Sie sicher, dass das Datum im Format `19.07.2021` vorliegt.
+
+### Können einzelne Teststellen direkt im Self-Service Portal bearbeitet werden?
+Das ist aktuell nicht möglich, wird jedoch in Kürze möglich sein.
+
+### Gibt es eine API?
+Eine API, um die Schnelltestsuche in bestehende Systeme zu integrieren, wird in Kürze veröffentlicht.
+
 
 ## Technische Fragen
 

@@ -5,4 +5,5 @@
 ### [Vertragsabschluss](Vertragsabschluss)
 ### [Abnahmetest](Checkliste-Abnahmetest)
 ## [Nutzung des CWA-Schnelltest-Portals](CWA-Schnelltest-Portal)
+## [Nutzung der CWA-Schnelltestsuche](CWA-Schnelltest-Suche)
 ## [FAQ](FAQ)
