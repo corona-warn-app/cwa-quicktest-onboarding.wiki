@@ -108,9 +108,9 @@ Zunächst erstellen Sie einen Link für die Übergabe des JSON-Objekts an die Co
 
 Zuerst muss das JSON-Objekt in base64url-Form umgewandelt und nach dem Hashtag-Zeichen platziert werden.
 
-Input für das Base64 Encoding:
+Input für das Base64 Encoding (Leerzeichen beachten!):
 
-{ "fn": "Erika", "ln": "Mustermann", "dob": "1990-12-23", "timestamp": 1618386548, "testid": "52cddd8e-ff32-4478-af64-cb867cea1db5", "salt": "759F8FF3554F0E1BBF6EFF8DE298D9E9", "hash": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960" }
+```{ "fn": "Erika", "ln": "Mustermann", "dob": "1990-12-23", "timestamp": 1618386548, "testid": "52cddd8e-ff32-4478-af64-cb867cea1db5", "salt": "759F8FF3554F0E1BBF6EFF8DE298D9E9", "hash": "67a50cba5952bf4f6c7eca896c0030516ab2f228f157237712e52d66489d9960" }```
 
 Aufbau des Links:
 
