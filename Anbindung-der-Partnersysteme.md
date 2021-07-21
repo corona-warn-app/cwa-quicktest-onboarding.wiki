@@ -10,6 +10,7 @@
   * [Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-für-corona-warn-app)
     + [Variante mit persönlichen Daten](#variante-mit-persönlichen-daten)
     + [Variante ohne persönliche Daten](#variante-ohne-persönliche-daten)
+    + [Beispielimplementierung in php](#beispielimplementierung-in-php)
   * [Backend-Integration](#backend-integration)
 - [**Datenschutzhinweise**](#datenschutzhinweise)
 - [**Ende zu Ende Test mit App**](#ende-zu-ende-test-mit-app)
@@ -124,7 +125,6 @@ Anschließend erstellen Sie einen QR-Code aus dieser URL. Die base64url-kodierte
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-1.png|alt=qrcode_eins]]
 
-Eine Beispielimplementierung in php ist hier zu finden: [quicktest_upload.php](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/src/quicktest_upload.php)
 
 ### Variante ohne persönliche Daten
 
@@ -157,6 +157,10 @@ Link für Corona-Warn-App:
 Erstellen sie aus dieser URL einen QR-Code für die Corona-Warn-App:
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-2.png|alt=qrcode_zwei]]
+
+### Beispielimplementierung in php
+
+Eine Beispielimplementierung in php ist hier zu finden: [quicktest_upload.php](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/src/quicktest_upload.php)
 
 ## Backend-Integration
 
