@@ -124,6 +124,8 @@ Anschließend erstellen Sie einen QR-Code aus dieser URL. Die base64url-kodierte
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/images/qr-code-1.png|alt=qrcode_eins]]
 
+Eine Beispielimplementierung in php ist hier zu finden: [quicktest_upload.php](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/src/quicktest_upload.php)
+
 ### Variante ohne persönliche Daten
 
 Für die Erzeugung des SHA256-Hashwerts nutzen Sie folgende Zeichenkette:
