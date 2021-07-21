@@ -11,7 +11,7 @@
 Das Self-Service Portal ermöglicht es Testanbietern, ihre Teststationen zu in der CWA-Schnellteststellensuche
 zu veröffentlichen und deren Daten zu pflegen. 
 
-Für eventuell aufkommente Fragen, schauen sie im [FAQ](FAQ) nach.
+Für eventuell aufkommente Fragen, schauen sie bitte im [FAQ](FAQ) nach.
 
 ## Registrierung
 Die Pflege der Daten erfolgt durch die Partner selbst.
