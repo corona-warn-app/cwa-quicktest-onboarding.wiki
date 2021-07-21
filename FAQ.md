@@ -100,7 +100,7 @@ Die Bezeichnung in Excel für Windows ist `CSV UTF-8 (durch Trennzeichen getrenn
 ### Ich bekomme den Fehler, dass meine URL nicht korrekt ist.
 Stellen Sie sicher, dass die URL mit **http://** oder **https://** beginnt.
 
-### Mein Eintritts- oder Austrittsdatum wird nicht erkennt.
+### Mein Eintritts- oder Austrittsdatum wird nicht erkannt.
 Stellen Sie sicher, dass das Datum im Format `19.07.2021` vorliegt.
 
 ### Können einzelne Teststellen direkt im Self-Service Portal bearbeitet werden?
