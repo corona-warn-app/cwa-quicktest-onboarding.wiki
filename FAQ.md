@@ -1,7 +1,7 @@
 # FAQ Integration Schnelltests unter Aufsicht in die Corona-Warn-App
 
 - [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
-    * [Welche Test sind laut TestV erstattungsfähig?](#welche-test-sind-laut-testv-erstattungsfhig?)
+    * [Welche Test sind laut TestV erstattungsfähig?](#welche-test-sind-laut-testv-erstattungsfähig)
     * [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
     * [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
     * [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
