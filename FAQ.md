@@ -2,6 +2,7 @@
 
 - [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
     * [Welche Test sind laut TestV erstattungsfähig?](#welche-test-sind-laut-testv-erstattungsfähig)
+    * [Was ist die Common RAT List der EU?](#was-ist-die-common-rat-list-der-eu)
     * [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
     * [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
     * [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
@@ -40,11 +41,11 @@
 
 ### Welche Test sind laut TestV erstattungsfähig?
 
-Antigen-Schnelltests die in der Marktübersicht des BfArM verzeichnet sind, die über die TestV abrechenbar. Nicht alle diese Tests sind in der Common RAT List der EU enthalten. Es muss also im Detail geprüft werden, welche Antigen Schnelltest laut TestV abrechenbar sind und zudem auf der Common RAT List enthalten sind. Nur diese können sowohl abgerechnet, als auch für das EU weit gültige DCC verwendet werden.
+Antigen-Schnelltests die in der [Martkübersicht des BfArM](https://antigentest.bfarm.de/ords/f?p=110:100:12561716695722:::::&tz=2:00) verzeichnet sind, die über die TestV abrechenbar. Nicht alle diese Tests sind in der Common RAT List der EU enthalten. Es muss also im Detail geprüft werden, welche Antigen Schnelltest laut TestV abrechenbar sind und zudem auf der Common RAT List enthalten sind. Nur diese können sowohl abgerechnet, als auch für das EU weit gültige DCC verwendet werden.
 
 ### Was ist die Common RAT List der EU?
 
-Die Common RAT List der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig.
+Die [Common RAT List](https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf)der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig.
 
 ### Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden? 
 
