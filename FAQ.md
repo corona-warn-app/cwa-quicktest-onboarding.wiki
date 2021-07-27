@@ -1,6 +1,7 @@
 # FAQ Integration Schnelltests unter Aufsicht in die Corona-Warn-App
 
 - [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
+    * [Welche Test sind laut TestV erstattungsfähig?](#welche-test-sind-laut-testv-erstattungsfhig?)
     * [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
     * [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
     * [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
@@ -36,6 +37,14 @@
     * [Wohin wende ich mich bei weiteren technischen Problemen während der Testphase?](#wohin-wende-ich-mich-bei-weiteren-technischen-problemen-während-der-testphase)
 
 ## Allgemeine Fragen zur Integration 
+
+### Welche Test sind laut TestV erstattungsfähig?
+
+Antigen-Schnelltests die in der Marktübersicht des BfArM verzeichnet sind, die über die TestV abrechenbar. Nicht alle diese Tests sind in der Common RAT List der EU enthalten. Es muss also im Detail geprüft werden, welche Antigen Schnelltest laut TestV abrechenbar sind und zudem auf der Common RAT List enthalten sind. Nur diese können sowohl abgerechnet, als auch für das EU weit gültige DCC verwendet werden.
+
+### Was ist die Common RAT List der EU?
+
+Die Common RAT List der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig.
 
 ### Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden? 
 
