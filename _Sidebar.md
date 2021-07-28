@@ -7,3 +7,4 @@
 ## [Nutzung des CWA-Schnelltest-Portals](CWA-Schnelltest-Portal)
 ## [Nutzung der CWA-Schnelltestsuche](CWA-Schnelltest-Suche)
 ## [FAQ](FAQ)
+## [Häufige Fehler](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/H%C3%A4ufige-Fehler)
