@@ -1,10 +1,10 @@
-# Häufige Fehler und mögliche Lösungen
+## Häufige Fehler und mögliche Lösungen
 
-## Die Verbindung zur Produktivumgebung schlägt fehl.
+### Die Verbindung zur Produktivumgebung schlägt fehl.
 
 Das Whitelisting für die Zertifikate wird täglich um 12 Uhr und um 16:30 Uhr durchgeführt. Es kann vorkommen, dass das Zertifikat vor dem Whitelisting verschickt wird. Dies führt zu 403 Fehlern. Bitte warten Sie den nächsten Whitelisting Zeitpunkt ab.
 
-## Der QR Code für die Registrierung eines Tests kann nicht mit der Corona Warn App gescant werden.
+### Der QR Code für die Registrierung eines Tests kann nicht mit der Corona Warn App gescant werden.
 
 Die im QR Code enthaltene URL muss unabhängig von der Umgebung (WRU/PRD) die folgende Form haben: `https://s.coronawarn.app?v=1#[base64url-coded JSON-Object]`
 Der [Implementierungsleitfaden](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-der-Partnersysteme-ohne-DCC#variante-mit-pers%C3%B6nlichen-daten) ist zu beachten.
