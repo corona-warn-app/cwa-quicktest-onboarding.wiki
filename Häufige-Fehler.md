@@ -13,4 +13,4 @@ Insbesondere ist die Hashwertberechnung des SHA256 zu beachten. Der Hash wird ü
 
 ### Zeitangaben in der CWA App sind nicht korrekt.
 
-Alle Timestamps müssen als UNIX Epoche Time Stamp in Sekunden angegeben werden. Die Angabe eines Timestamps in Millisekunden führt zu falschen Zeitpunkten in der APP.
+Alle Timestamps müssen im Unix Epoch Format UTC in Sekunden angegeben werden. Die Angabe eines Timestamps in Millisekunden führt zu falschen Zeitpunkten in der APP.
