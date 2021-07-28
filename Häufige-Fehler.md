@@ -7,7 +7,7 @@ Das Whitelisting für die Zertifikate wird täglich um 12 Uhr und um 16:30 Uhr d
 ### Der QR Code für die Registrierung eines Tests kann nicht mit der Corona Warn App gescant werden.
 
 Die im QR Code enthaltene URL muss unabhängig von der Umgebung (WRU/PRD) die folgende Form haben: `https://s.coronawarn.app?v=1#[base64url-coded JSON-Object]`
-Der [Implementierungsleitfaden](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-der-Partnersysteme-ohne-DCC#variante-mit-pers%C3%B6nlichen-daten) ist zu beachten. Insbesondere ist die Hashwertberechnung des SHA256 zu prüfen. Dieser wird über die mittels # separierten Werte `[dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]` für personalisierte bzw. `[timestamp]#[salt]` für nicht personalisierte Tests gebildet.
+Der [Implementierungsleitfaden](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-der-Partnersysteme-ohne-DCC#variante-mit-pers%C3%B6nlichen-daten) ist zu beachten. Insbesondere ist die Hashwertberechnung des SHA256 zu beachten. Der Hash wird über die mittels # separierten Werte `[dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]` für personalisierte bzw. `[timestamp]#[salt]` für nicht personalisierte Tests gebildet.
 
 ### Zeitangaben in der CWA App sind nicht korrekt.
 
