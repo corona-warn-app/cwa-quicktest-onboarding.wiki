@@ -8,3 +8,7 @@ Das Whitelisting für die Zertifikate wird täglich um 12 Uhr und um 16:30 Uhr d
 
 Die im QR Code enthaltene URL muss unabhängig von der Umgebung (WRU/PRD) die folgende Form haben: `https://s.coronawarn.app?v=1#[base64url-coded JSON-Object]`
 Der [Implementierungsleitfaden](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-der-Partnersysteme-ohne-DCC#variante-mit-pers%C3%B6nlichen-daten) ist zu beachten.
+
+### Zeitangaben in der CWA App sind nicht korrekt.
+
+Alle Timestamps müssen als UNIX Epoche Time Stamp in Sekunden angegeben werden. Die Angabe eines Timestamps in Millisekunden führt zu falschen Zeitpunkten in der APP.
