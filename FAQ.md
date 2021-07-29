@@ -192,7 +192,7 @@ Wir planen die CWA so zu erweitern, dass ein QR-code in der gleichen Instanz der
 
 ### Warum führt ein App-Link nicht zur CWA, sondern zum Browser / App-Store / Google Play
 
-Wenn Sie neben der Übertragung per QR-Code auch ein App-Link nutzen, kann es vorkommen, dass der Proband beim Klick auf einen App-Link nicht zur CWA kommt, sondern aud die Seite https://s.coronawarn.app oder zum App-Store oder Google Play.
+Wenn Sie neben der Übertragung per QR-Code auch ein App-Link nutzen, kann es vorkommen, dass der Proband beim Klick auf einen App-Link nicht zur CWA kommt, sondern auf die Seite https://s.coronawarn.app oder zum App-Store bzw. Google Play.
 Der Grund für diese Weiterleitung ist eine Sicherheits-relevante Einstellung bei einigen mobilen Webbrowser.
 Die Einstellung heißt in Firefox _Links in Apps öffnen_ oder im Samsung-Webbrowser _Links in anderen Apps öffnen_.
 
