@@ -4,7 +4,7 @@
 
 Das Whitelisting für die Zertifikate wird täglich um 12 Uhr und um 16:30 Uhr durchgeführt. Es kann vorkommen, dass das Zertifikat vor dem Whitelisting verschickt wird. Dies führt zu 403 Fehlern. Bitte warten Sie den nächsten Whitelisting Zeitpunkt ab.
 
-Das Server Zertifikat der Produktivumgebung nutzt als CA "TeleSec Business CA 1". Diese muss ggf. manuell zu den Trusted CAs auf dem System des Partners hinzugefügt werden. Andernfalls kann es zu Fehlermeldungen beim Versuch eine Verbindung zur PRD Umgebung kommen. Z.B.: `SSL_connect returned=1 errno=0 state=error: certificate verify failed (unable to get local issuer certificate)`
+Das Server Zertifikat der Produktivumgebung nutzt als CA "TeleSec Business CA 1". Diese muss ggf. manuell zu den Trusted CAs auf dem System des Partners hinzugefügt werden. Andernfalls kann es zu Verbindungsabbrüchen kommen, wenn die Verbindung zur PRD Umgebung aufgebaut wird. Z.B.: `SSL_connect returned=1 errno=0 state=error: certificate verify failed (unable to get local issuer certificate)`
 
 ### Der QR Code für die Registrierung eines Tests kann nicht mit der Corona Warn App gescant werden.
 
