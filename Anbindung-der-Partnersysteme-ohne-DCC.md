@@ -180,7 +180,9 @@ Wertetabelle für Testergebnisse:
 | **7** | positiv |
 | **8** | ungültig |
 
-Der Status **ungültig** kann auf **positiv/negativ** geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat. 
+Der Status **ungültig** kann auf **positiv / negativ** geändert werden, falls der Schnelltest nach einer unklaren Statusanzeige einen eindeutigen Wert geliefert hat.
+Die [quicktest-openapi.json](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/quicktest-openapi.json) erlaubt den Wert 5 für den Status **pending**. Dieser Wert soll aktuell nicht genutzt werden.
+
 Der Server nimmt Testergebnisse als JSON-Array entgegen. Damit können Sie mehrere vorliegende Testergebnisse in einem REST-Aufruf setzen.
 Oder als JSON-Objekt:
 
