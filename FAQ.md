@@ -26,7 +26,6 @@
     * [Welche Daten müssen über die Schnittstellen übertragen werden?](#welche-daten-müssen-über-die-schnittstellen-übertragen-werden)
     * [Wie ist die Backend API aufgebaut?](#wie-ist-die-backend-api-aufgebaut)
     * [Wie erfolgt der Zugang zu der Backend API und wie kommen wir an die Zugangsdaten?](#wie-erfolgt-der-zugang-zu-der-backend-api-und-wie-kommen-wir-an-die-zugangsdaten)
-    * [Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?](#wie-ist-der-qr-code-aufgebaut-und-wird-die-cwa-guid-erzeugt)
     * [Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen?](#gibt-es-eine-testumgebung-um-die-backend-schnittstelle-zu-testen)
     * [Gibt es für evtl. Rückfragen zur Schnittstelle einen technischen Ansprechpartner?](#gibt-es-für-evtl-rückfragen-zur-schnittstelle-einen-technischen-ansprechpartner)
     * [Wie lauten die korrekten Base-URLs des Test-Result-Servers und des DCC-Servers?](#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers)
@@ -146,12 +145,6 @@ Eine formelle Schnittstellenbeschreibung gemäß der Open API-Spezifikation kön
 Eine Anleitung dazu finden Sie auf dieser Seite:
 
 [Beantragung Zugang](Anbindung-der-Partnersysteme#beantragung-zugang)
-
-### Wie ist der QR-Code aufgebaut und wird die CWA GUID erzeugt?
-
-Eine Anleitung dazu finden Sie auf dieser Seite:
-
-[Erstellung von QR-Codes für Corona-Warn-App](Anbindung-der-Partnersysteme#erstellung-von-qr-codes-für-corona-warn-app)
 
 ### Gibt es eine Testumgebung, um die Backend-Schnittstelle zu testen? 
 
