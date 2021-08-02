@@ -164,7 +164,7 @@ Eine Beispielimplementierung in php ist hier zu finden: [quicktest_upload.php](h
 
 ## Backend-Integration
 
-Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Test an den Test-Result-Server per POST-Aufruf übermitteln. Ein solches Ergebnis setzt sich aus zwei Attributen zusammen:
+Nachdem ein Schnelltest erstellt wurde, können Sie das Testergebnis für den Test an den Test-Result-Server per POST-Aufruf übermitteln. Ein solches Ergebnis setzt sich aus folgenden Attributen zusammen:
 
 | Name | Wert |
 |---|----------------------------------------------------|
