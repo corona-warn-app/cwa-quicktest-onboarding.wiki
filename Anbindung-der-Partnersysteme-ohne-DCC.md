@@ -73,7 +73,7 @@ Für die Weitergabe der Daten zu einem Schnelltest an die Corona-Warn-App müsse
 | **salt** | Generierte 128-Bit Zufallszahl in Hexadezimal-Darstellung, nur mit Großbuchstaben und fester Breite von 32 Stellen** |
 | **hash** | SHA256-Hashwert für alle anderen Attribute des Objekts*** |
 
-\* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. Die maximale Länge des Attributs beträgt 35 Zeichen.
+\* Für das Attribut **testid** empfehlen wir eine UUID Typ 4 generierte Zeichenkette. Sie können stattdessen Ihre eigene Bezeichnung verwenden, die Sie als Zeichenkette in JSON behandeln. Diese ID dient der Identifikation eines Testvorgangs und nicht des Antigen-Test-Herstellers. Die maximale Länge des Attributs beträgt 36 Zeichen.
 
 \** Das Attribut **salt** muss durch einen kryptografisch sicheren Zufallsgenerator erzeugt werden (dafür gibt es in jeder Programmiersprache Bibliotheken). Dieser Wert muss bei jedem Testvorgang neu generiert werden.
 
