@@ -44,7 +44,7 @@ Antigen-Schnelltests die in der [Martkübersicht des BfArM](https://antigentest.
 
 ### Was ist die Common RAT List der EU?
 
-Die [Common RAT List](https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf)der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig.
+Die [Common RAT List](https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf)der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig. Sie können die aktuelle Version der RAT Liste programmatisch abrufen. [Weitere Informationen.](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Nutzung-des-RAT-List-Distribution-Services)
 
 ### Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden? 
 
