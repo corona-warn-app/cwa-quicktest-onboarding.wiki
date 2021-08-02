@@ -24,7 +24,7 @@ Ein geänderter Hashwert bedeutet, dass sich das jeweilige Valueset geändert ha
 
 `https://distribution.dcc-rules.de/valuesets/29cec19f2db21541308423da55c3223cdf8fbb7ce4eaa0dde97e17961239b738`
 
-Liefert eine Liste mit gültigen RATs in der From:
+Liefert eine Liste mit gültigen RATs in folgender Form:
 
 ```
 {
