@@ -1,3 +1,26 @@
+- [**Vorbereitung**](#vorbereitung)
+- [**Anbindung an CWA mit Verwendung von DCCs**](#anbindung-an-cwa-mit-verwendung-von-dccs)
+  * [Beispielimplementierung](#beispielimplementierung)
+  * [Abruf aktuell gültiger EU RATs](abruf-aktuell-gültiger-eu-rats)
+  * [Übersicht zum Daten- und Kommunikationsmodell](#Übersicht-zum-daten--und-kommunikationsmodell)
+  * [Open-API-Beschreibung](#open-api-beschreibung)
+  * [Einwilligung für DCC](#einwilligung-für-dcc)
+  * [DCC-Unterstützung](#dcc-unterstützung)
+- [**Backend-Integration**](#backend-integration)
+  * [Upload des Testergebnisses](#upload-des-testergebnisses)
+  * [Ermittlung von Public-Keys für vorhandene Testergebnisse](#ermittlung-von-public-keys-für-vorhandene-testergebnisse)
+  * [DCC Daten Generierung](#dcc-daten-generierung)
+    + [Point-of-Care-ID](#point-of-care-id)
+    + [JSON-Objekt](#json-objekt)
+    + [Erzeugung der Namen in maschinenlesbarer Form](#erzeugung-der-namen-in-maschinenlesbarer-form)
+    + [DCC Datenstruktur](#dcc-datenstruktur)
+    + [Hashwertberechnung für den DCC-Hash](#hashwertberechnung-für-den-dcc-hash)
+    + [Verschlüsselung des DCCs](#verschlüsselung-des-dccs)
+  * [Upload der DCC Komponenten](#upload-der-dcc-komponenten)
+  * [Verifizierung der ausgestellten Zertifikate](#verifizierung-der-ausgestellten-zertifikate)
+- [**Weitere Links**](#weitere-links)
+- [**Anhang**](#anhang)
+
 # Vorbereitung
 
 Sie können zusätzlich zu jedem personalisierten negativen Schnelltestnachweis in der CWA ein Digital COVID Certificate (DCC) erstellen. Damit wird ein negativer Testnachweis 48 Stunden EU-weit gültig und mit Verifizierungs-Apps überprüfbar. 
