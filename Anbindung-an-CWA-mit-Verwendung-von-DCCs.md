@@ -20,6 +20,8 @@
   * [Verifizierung der ausgestellten Zertifikate](#verifizierung-der-ausgestellten-zertifikate)
 - [**Weitere Links**](#weitere-links)
 - [**Anhang**](#anhang)
+- [**Implementierungshinweise**](#implementierungshinweise)
+- [**Glossar**](#glossar)
 
 # Vorbereitung
 
