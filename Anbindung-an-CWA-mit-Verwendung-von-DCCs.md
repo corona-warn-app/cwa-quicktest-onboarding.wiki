@@ -2,7 +2,7 @@
 - [**Anbindung an CWA mit Verwendung von DCCs**](#anbindung-an-cwa-mit-verwendung-von-dccs)
   * [Beispielimplementierung](#beispielimplementierung)
   * [Abruf aktuell gültiger EU RATs](#abruf-aktuell-gültiger-eu-rats)
-  * [Übersicht zum Daten- und Kommunikationsmodell](#übersicht-zum-daten--und-kommunikationsmodell)
+  * [Übersicht zum Daten- und Kommunikationsmodell](#Übersicht-zum-daten--und-kommunikationsmodell)
   * [Open-API-Beschreibung](#open-api-beschreibung)
   * [Einwilligung für DCC](#einwilligung-für-dcc)
   * [DCC-Unterstützung](#dcc-unterstützung)
