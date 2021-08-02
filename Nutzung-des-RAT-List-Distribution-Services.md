@@ -14,11 +14,35 @@ Wichtig und zu beachten ist, dass sich bei einer Änderung der RAT Liste (covid-
 ## Automatisierter Abruf von Valuesets
 
 Für einen automatisierten Abruf der neuesten Daten muss folgender Workflow umgesetzt werden:
-1. Aufruf von https://distribution.dcc-rules.de/
+1. Aufruf von `https://distribution.dcc-rules.de/`
 2. den aktuellen Hashwert zum gewünschten Valueset aus der Response von Schritt 1 ermitteln
-3. das gewünschte Valueset unter https://distribution.dcc-rules.de/valuesets/{Hash} abrufen
+3. das gewünschte Valueset unter `https://distribution.dcc-rules.de/valuesets/{Hash}` abrufen
 
 Ein geänderter Hashwert bedeutet, dass sich das jeweilige Valueset geändert hat. Die abgerufenen Daten können sie mittels Sha256 Hash über die in der Server-Antwort enthaltenen Daten überprüfen. Dieser Hashwert muss mit dem vom Server in Schritt 1 gelieferten Wert übereinstimmen.
+
+## Beispielaufruf
+
+`https://distribution.dcc-rules.de/valuesets/29cec19f2db21541308423da55c3223cdf8fbb7ce4eaa0dde97e17961239b738`
+
+Liefert eine Liste mit gültigen RATs in der From:
+
+```
+{
+  "valueSetId": "covid-19-lab-test-manufacturer-and-name",
+  "valueSetDate": "2021-08-02",
+  "valueSetValues": {
+    "308": {
+      "display": "PCL Inc, PCL COVID19 Ag Rapid FIA",
+      "lang": "en",
+      "active": true,
+      "system": "https://covid-19-diagnostics.jrc.ec.europa.eu/devices",
+      "version": "2021-05-11 00:00:00 CEST"
+    },
+...
+  }
+}
+```
+
 
 ## GitHub Repository zum dgca-businessrule-service
 
