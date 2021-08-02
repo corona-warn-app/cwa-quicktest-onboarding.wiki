@@ -1,4 +1,5 @@
 #### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: registrierung.labore.pandemietest@t-systems.com
+#### Für technische Fragen nutzen Sie die E-Mail-Adresse: cwa-schnelltest-onboarding@t-systems.com
 
 
 Sehr geehrte Interessenten, 
