@@ -7,7 +7,7 @@ Der Endpunkt für den Service lautet: https://distribution.dcc-rules.de/
 
 Hier ist die [OpenAPI Dokumentation](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/api/dcc-rules-openAPI.json) zu finden.
 
-Unter dem Pfad https://distribution.dcc-rules.de/valuesets sind alle abrufbaren Valuesets und deren Hashwerte (SH256 über den kompletten content[Server Response]) zu finden. Die RAT Liste hat die ID `covid-19-lab-test-manufacturer-and-name`. Zum Abruf der Liste muss der im vorherigen Schritt gelieferte  Hashwert an den Endpunkt in folgender Weise übergeben werden: https://distribution.dcc-rules.de/valuesets/{Hash}
+Unter dem Pfad https://distribution.dcc-rules.de/valuesets sind alle abrufbaren Valuesets und deren Hashwerte (SH256 über den kompletten content[Server Response]) zu finden. Die RAT Liste hat die ID `covid-19-lab-test-manufacturer-and-name`. Zum Abruf der Liste muss der im vorherigen Schritt gelieferte  Hashwert an den Endpunkt in folgender Weise übergeben werden: `https://distribution.dcc-rules.de/valuesets/[Hash]`
 
 Wichtig und zu beachten ist, dass sich bei einer Änderung der RAT Liste (covid-19-lab-test-manufacturer-and-name) auch der Hashwert und somit die URL für den Abruf der aktuellen Daten ändert.
 
