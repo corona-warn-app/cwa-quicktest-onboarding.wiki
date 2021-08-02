@@ -56,7 +56,7 @@ PHP: https://gist.github.com/hmontazeri/2b565e3495b0fa6ed5083a900e146884
 Der Abruf aktuell gültiger EU RATs ist hier dokumentiert: [Nutzung des-RAT List Distribution-Services](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Nutzung-des-RAT-List-Distribution-Services)
 
 
-## Übersicht zum Daten- und Kommunikationsmodell
+## Übersicht zum Daten und Kommunikationsmodell
 Hier ist eine schematische Übersicht zu den zu erstellenden Datenobjekten und der Kommunikation mit den Schnittstellen zur Erstellung von DCCs zu finden:  [DCC_Data_Model_and_Communications.pdf](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/DCC_Data_Model_and_Communications.pdf).
 
 ## Open-API-Beschreibung
