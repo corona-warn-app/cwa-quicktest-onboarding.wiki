@@ -31,7 +31,7 @@ Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube
 
 ## Vertragsabschluss
 
-Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die notwendigen Formulare für den Vertragsabschluss sind in aktuell noch in Erstellung und können in Kürze angefragt werden. 
+Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die hierfür erforderlichen Unterlagen erhalten Sie auf Anfrage beim Postfach registrierung.labore.pandemietest@t-systems.com von unserem Onboarding Team. 
 
 ## Nutzerverwaltung
 
