@@ -3,14 +3,14 @@
 - [Allgemeine Fragen zur Integration](#allgemeine-fragen-zur-integration)
     * [Welche Test sind laut TestV erstattungsfähig?](#welche-test-sind-laut-testv-erstattungsfähig)
     * [Was ist die Common RAT List der EU?](#was-ist-die-common-rat-list-der-eu)
-    * [Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
+    * [Welche Voraussetzungen sind zu erfüllen, um an die Corona-Warn-App angebunden zu werden?](#welche-voraussetzungen-sind-zu-erfüllen-um-an-die-corona-warn-app-angebunden-zu-werden)
     * [Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden?](#ab-wann-können-ergebnisse-aus-den-schnelltestzentren-in-die-corona-warn-app-übertragen-werden)
-    * [Welche Schnelltestergebnisse werden die Corona Warn App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
+    * [Welche Schnelltestergebnisse werden die Corona-Warn-App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
     * [Wo finde ich Kommunikationsmaterialien wie z.B. Logos, die ich verwenden kann?](#wo-finde-ich-kommunikationsmaterialien-wie-zb-logos-die-ich-verwenden-kann)
-    * [Fallen für die Betreiber Kosten für die Anbindung an die Corona Warn App an?](#fallen-für-die-betreiber-kosten-für-die-anbindung-an-die-corona-warn-app-an)
+    * [Fallen für die Betreiber Kosten für die Anbindung an die Corona-Warn-App an?](#fallen-für-die-betreiber-kosten-für-die-anbindung-an-die-corona-warn-app-an)
 - [CWA Schnelltestportal](#cwa-schnelltestportal)
-    * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
-    * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
+    * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona-Warn-App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
+    * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona-Warn-App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
     * [Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?](#wie-wird-im-corona-schnelltestzentrum-die-identität-des-getesteten-nachgewiesen)
     * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](#welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
 - [CWA Teststellensuche](#cwa-teststellensuche)
@@ -46,13 +46,13 @@ Antigen-Schnelltests die in der [Martkübersicht des BfArM](https://antigentest.
 
 Die [Common RAT List](https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf)der EU ist die Grundlage für das EU DCC und unterscheidet sich von der Marktübersicht des BfArM. Nicht alle auf der Common RAT List gelisteten Tests sind somit erstattungsfähig. Sie können die aktuelle Version der RAT Liste programmatisch abrufen. [Weitere Informationen.](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Nutzung-des-RAT-List-Distribution-Services)
 
-### Welche Voraussetzungen sind zu erfüllen, um an die Corona Warn App angebunden zu werden? 
+### Welche Voraussetzungen sind zu erfüllen, um an die Corona-Warn-App angebunden zu werden? 
 
-Um an die Corona Warn App angebunden zu werden, muss Ihr Schnelltestzentrum folgende Voraussetzungen erfüllen 
+Um an die Corona-Warn-App angebunden zu werden, muss Ihr Schnelltestzentrum folgende Voraussetzungen erfüllen 
 
 * Registrierung des Testzentrums beim zuständigen Gesundheitsamt und Erfüllung der dort geltenden Voraussetzungen für den Betrieb eines Testzentrums 
 
-* Durchführung von Schnelltests unter Aufsicht:  Der Abstrich und die Auswertung müssen gemäß den Regeln des zuständigen Gesundheitsamts geschulten Mitarbeiter des Testzentrums durchgeführt werden. Selbsttests unter Aufsicht können noch aktuellem Stand nicht in die Corona Warn App übernommen werden.  
+* Durchführung von Schnelltests unter Aufsicht:  Der Abstrich und die Auswertung müssen gemäß den Regeln des zuständigen Gesundheitsamts geschulten Mitarbeiter des Testzentrums durchgeführt werden. Selbsttests unter Aufsicht können noch aktuellem Stand nicht in die Corona-Warn-App übernommen werden.  
 
 * Unterzeichnung des Anbindungs-Vertrags mit der T-Systems. Der Vertrag wird dem Betreiber des Testzentrum im Vorfeld zur Prüfung und Unterschrift zugesendet. 
 
@@ -60,29 +60,29 @@ Um an die Corona Warn App angebunden zu werden, muss Ihr Schnelltestzentrum folg
 
 ### Ab wann können Ergebnisse aus den Schnelltestzentren in die Corona-Warn-App übertragen werden? 
 
-Die Ergebnisse können von den angeschlossenen Testzentren voraussichtlich ab Ende April übertragen werden. Dann wird das entsprechende Update der Corona Warn App in den App-Stores von Android und Apple zur Verfügung stehen.  
+Die Ergebnisse können von den angeschlossenen Testzentren voraussichtlich ab Ende April übertragen werden. Dann wird das entsprechende Update der Corona-Warn-App in den App-Stores von Android und Apple zur Verfügung stehen.  
 
-### Welche Schnelltestergebnisse werden die Corona Warn App übertragen?	 
-In die Corona Warn App sollen sowohl positive als auch negative Ergebnisse von Schnelltests übertragen werden. Positive Ergebnisse sollen eine noch schnellere Warnung und Unterbrechung von Kontaktketten ermöglichen. Negative Testergebnisse sollen auf Wunsch auch personalisiert (Name, Vorname, Geburtsdatum) und Testdatum in der App zur Verfügung gestellt werden.  
-Auch ungültige Testergebnisse werden an die Corona Warn App übertragen. 
+### Welche Schnelltestergebnisse werden die Corona-Warn-App übertragen?	 
+In die Corona-Warn-App sollen sowohl positive als auch negative Ergebnisse von Schnelltests übertragen werden. Positive Ergebnisse sollen eine noch schnellere Warnung und Unterbrechung von Kontaktketten ermöglichen. Negative Testergebnisse sollen auf Wunsch auch personalisiert (Name, Vorname, Geburtsdatum) und Testdatum in der App zur Verfügung gestellt werden.  
+Auch ungültige Testergebnisse werden an die Corona-Warn-App übertragen. 
 
 ### Wo finde ich Kommunikationsmaterialien wie z.B. Logos, die ich verwenden kann?  
 
 Finden Sie im [Baukasten der Unterstützer (Logos, Kampagnenkoffer, Infografiken)](https://styleguide.bundesregierung.de/sg-de/basiselemente/programmmarken/corona-warn-app-baukasten/corona-warn-app-der-baukasten-fuer-unterstuetzerinnen-und-unterstuetzer-1756534) 
 
-### Fallen für die Betreiber Kosten für die Anbindung an die Corona Warn App an?
+### Fallen für die Betreiber Kosten für die Anbindung an die Corona-Warn-App an?
 
-Für die Anbindung an die Corona Warn App über das CWA Schnelltestportal oder Schnittstelle für Partner entstehen keine Kosten. Die Beschaffung der erforderlichen IT-Ausstattung (Endgeräte, Drucker etc.) liegt in der Verantwortung der Teststellen-Betreiber und dafür entstehende Kosten werden nicht  übernommen. 
+Für die Anbindung an die Corona-Warn-App über das CWA Schnelltestportal oder Schnittstelle für Partner entstehen keine Kosten. Die Beschaffung der erforderlichen IT-Ausstattung (Endgeräte, Drucker etc.) liegt in der Verantwortung der Teststellen-Betreiber und dafür entstehende Kosten werden nicht  übernommen. 
 
 ## CWA Schnelltestportal 
 
-### Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona Warn App erforderlich? 
+### Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona-Warn-App erforderlich? 
 
 Für die Nutzung des Schnelltestportals sind je nach Testaufkommen eine oder mehrere PC, Notebook, Tablets oder Smartphones mit Internetzugang vor Ort erforderlich. 
 
-### CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona Warn App nutzen? 
+### CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona-Warn-App nutzen? 
 
-Auch Schnelltests mit Probanden, die die Corona Warn App nicht nutzen, können über das CWA Schnelltestportal abgewickelt werden. In diesem Fall kann ein Testnachweis ausgedruckt und dem Probanden ausgehändigt werden. In einer späteren Version ist auch der Versand des Testnachweises per E-Mail vorgesehen. 
+Auch Schnelltests mit Probanden, die die Corona-Warn-App nicht nutzen, können über das CWA Schnelltestportal abgewickelt werden. In diesem Fall kann ein Testnachweis ausgedruckt und dem Probanden ausgehändigt werden. In einer späteren Version ist auch der Versand des Testnachweises per E-Mail vorgesehen. 
 
 ### Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?
 
@@ -203,7 +203,7 @@ Es gibt mehrere möglich Lösungen für das Problem, die Sie den Probanden empfe
 
 - Benutzen Sie Google Chrome
 - Aktivieren Sie die Einstellung _Links in Apps öffnen_
-- Benutzen Sie langen Druck auf CWA-Link und wählen Sie in dem danach erscheinenden Pop-Up-Menü _Corona Warn App_ oder _Link in externer App öffnen_
+- Benutzen Sie langen Druck auf CWA-Link und wählen Sie in dem danach erscheinenden Pop-Up-Menü _Corona-Warn-App_ oder _Link in externer App öffnen_
 
 ![](https://raw.githubusercontent.com/corona-warn-app/cwa-quicktest-onboarding/master/docs/images/faq_open_link.png)
 

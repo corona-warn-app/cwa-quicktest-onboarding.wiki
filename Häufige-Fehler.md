@@ -6,7 +6,7 @@ Das Whitelisting für die Zertifikate wird täglich um 12 Uhr und um 16:30 Uhr d
 
 Das Server Zertifikat der Produktivumgebung nutzt als CA "TeleSec Business CA 1". Diese muss ggf. manuell zu den Trusted CAs auf dem System des Partners hinzugefügt werden. Andernfalls kann es zu Verbindungsabbrüchen kommen, wenn die Verbindung zur PRD Umgebung aufgebaut wird. Z.B.: `SSL_connect returned=1 errno=0 state=error: certificate verify failed (unable to get local issuer certificate)`
 
-### Der QR Code für die Registrierung eines Tests kann nicht mit der Corona Warn App gescant werden.
+### Der QR Code für die Registrierung eines Tests kann nicht mit der Corona-Warn-App gescant werden.
 
 Die im QR Code enthaltene URL muss unabhängig von der Umgebung (WRU/PRD) die folgende Form haben: `https://s.coronawarn.app?v=1#[base64url-coded JSON-Object]`
 Der [Implementierungsleitfaden](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Anbindung-der-Partnersysteme-ohne-DCC#variante-mit-pers%C3%B6nlichen-daten) ist zu beachten. 

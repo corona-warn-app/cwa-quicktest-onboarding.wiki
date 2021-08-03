@@ -1,4 +1,4 @@
-**Voraussetzung für die Anbindung an die Corona Warn App ist ein unterschriebener Vertrag.**
+**Voraussetzung für die Anbindung an die Corona-Warn-App ist ein unterschriebener Vertrag.**
 
 Zur Vertragsabwicklung werden folgende Informationen benötigt:
 
@@ -13,9 +13,9 @@ Zur Vertragsabwicklung werden folgende Informationen benötigt:
 
 Bitte nennen Sie uns Ihren Wunschvertrag entsprechend der drei nachfolgenden Auswahlmöglichkeiten:
 
-1. Vertrag: Sie sind selbst Betreiber eines oder mehrerer Testzentren und wünschen eine Anbindung über eine Schnittstelle an die Corona Warn App
-2. Vertrag: Sie sind Anbieter für Testmanagement-Software für einen Betreiber von Teststellen und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden
-3. Vertrag: Sie sind ein Anbieter für Testmanagement-Software für mehrere Betreiber und wollen Ihre Software über eine Schnittstelle an die Corona Warn App anbinden.\*
+1. Vertrag: Sie sind selbst Betreiber eines oder mehrerer Testzentren und wünschen eine Anbindung über eine Schnittstelle an die Corona-Warn-App
+2. Vertrag: Sie sind Anbieter für Testmanagement-Software für einen Betreiber von Teststellen und wollen Ihre Software über eine Schnittstelle an die Corona-Warn-App anbinden
+3. Vertrag: Sie sind ein Anbieter für Testmanagement-Software für mehrere Betreiber und wollen Ihre Software über eine Schnittstelle an die Corona-Warn-App anbinden.\*
 
 \* Bitte beachten Sie, dass bei diesem Vertrag zusätzlich eine Liste der Betreiber, für die Sie Leistungen erbringen, erforderlich ist. Diese hängen Sie bitte dem unterschriebenen Vertrag an. Weitere Informationen erhalten Sie zur Vertragsunterzeichnung.
  
