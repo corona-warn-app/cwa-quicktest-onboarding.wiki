@@ -569,7 +569,8 @@ Dies stellt ein nicht vollständiges Beispiel dar, wie eine ICAO Konvertierung d
      \u1E8C                     --> X
      \u00DD, \u0176, \u0178, \u0232, \u1E8E, \u1EF2-\u1EF8 --> Y 
      \u0179-\u017D, \u01B7, \u01EE, \u1E90, \u1E92 --> Z
-6. Remove all remaining characters that are not A-Z or '<' (cf. [1], p. 20)
+6. Replace arabic numerals 1-9 with roman numerals I-IV if present. Arabic zero is not valid input. 
+7. Remove all remaining characters that are not A-Z or '<' (cf. [1], p. 20)
 ```
 
 Quellen: 
