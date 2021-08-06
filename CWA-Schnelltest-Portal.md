@@ -22,7 +22,7 @@ Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit i
 
 Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona-Warn-App.
 
-Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube
+Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube. Klicken Sie dafür auf das eingefügte Bild.
 
 [![Anleitung](https://img.youtube.com/vi/30tSEasfTvA/0.jpg)](https://www.youtube.com/watch?v=Na-AmKvyQOY)
 # Onboarding-Prozess
@@ -41,7 +41,7 @@ Ein Handbuch zur Benutzerverwaltung finden Sie [hier](https://github.com/corona-
 
 ## Testzugang 
 
-Zu Schulungs- und Testzwecken vor einem Go Live kann Ihnen ein Zugang zu einer Testumgebung zur Verfügung gestellt werden. Hier haben Sie dann die Möglichkeit, den Prozess Ende zu Ende, u.a. für Schulungszwecke, zu testen 
+Zu Schulungs- und Testzwecken vor einem Go Live wird Ihnen ein Zugang zu einer Testumgebung zur Verfügung gestellt werden. Hier haben Sie dann die Möglichkeit, den Prozess Ende zu Ende, u.a. für Schulungszwecke, zu testen. Um die Testphase erfolgreich zu absolvieren und Zugang zum Produktivsystem zu erlangen, erfassen Sie bitte mindestens zwei fiktive Testergebnisse. 
 
 **Wichtiger Hinweis:** In der Testumgebung dürfen keine realen personenbezogenen Daten und Gesundheitsdaten benutzt werden. Ende zu Ende Tests mit einer Beta-Version der Corona-Warn-App sind aktuell nur unter iOS möglich. 
 
