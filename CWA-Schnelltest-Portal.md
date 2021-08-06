@@ -33,9 +33,11 @@ Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube
 
 Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die hierfür erforderlichen Unterlagen erhalten Sie auf Anfrage beim Postfach registrierung.labore.pandemietest@t-systems.com von unserem Onboarding Team. 
 
-## Nutzerverwaltung
+## Benutzerverwaltung
 
-Liegt ein unterschriebener Vertrag vor, wird Ihr Testzentrum von T-Systems als Mandant in der CWA Schnelltestportal Nutzerverwaltung eingerichtet. Ein von Ihnen zu bestimmender Administrator (Super User) erhält Zugang zur Nutzerverwaltung (ebenfalls webbasiert) und kann dann Teststellen und Nutzer einrichten. 
+Liegt ein unterschriebener Vertrag vor, wird Ihr Testzentrum von T-Systems als Mandant in der CWA Schnelltestportal Nutzerverwaltung eingerichtet. Ein von Ihnen zu bestimmender Administrator (Super User) erhält Zugang zur Benutzerverwaltung (ebenfalls webbasiert) und kann dann Teststellen und Nutzer einrichten. 
+
+Ein Handbuch zur Benutzerverwaltung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/20210805_Benutzerhandbuch_CWA-Schnelltestportal_Benutzerverwaltung.pdf).
 
 ## Testzugang 
 
