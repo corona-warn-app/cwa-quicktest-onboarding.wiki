@@ -28,7 +28,6 @@ Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube. 
 # Onboarding-Prozess
 
 ![Onboarding](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/Onboardingprozess.png)
-![onboarding](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/onboarding_schnelltestportal.png)
 
 ## Vertragsabschluss
 
