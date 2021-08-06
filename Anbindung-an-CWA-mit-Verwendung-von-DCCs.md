@@ -51,7 +51,7 @@ Beispielimplementierung in:
 
 Python: https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/testcenter_simulator
 
-PHP: https://gist.github.com/hmontazeri/2b565e3495b0fa6ed5083a900e146884
+PHP: https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/dcc_simulator_php
 
 ## Abruf aktuell gültiger EU RATs
 
