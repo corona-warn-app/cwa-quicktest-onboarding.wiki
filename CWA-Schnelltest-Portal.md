@@ -39,6 +39,8 @@ Liegt ein unterschriebener Vertrag vor, wird Ihr Testzentrum von T-Systems als M
 
 Ein Handbuch zur Benutzerverwaltung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/20210805_Benutzerhandbuch_CWA-Schnelltestportal_Benutzerverwaltung.pdf).
 
+Ein Erklärvideo zur Benutzerverwaltung finden Sie [hier.](https://www.youtube.com/watch?v=wAwPuVZBF3U)
+
 ## Testzugang 
 
 Zu Schulungs- und Testzwecken vor einem Go Live wird Ihnen ein Zugang zu einer Testumgebung zur Verfügung gestellt werden. Hier haben Sie dann die Möglichkeit, den Prozess Ende zu Ende, u.a. für Schulungszwecke, zu testen. Um die Testphase erfolgreich zu absolvieren und Zugang zum Produktivsystem zu erlangen, erfassen Sie bitte mindestens zwei fiktive Testergebnisse. 
