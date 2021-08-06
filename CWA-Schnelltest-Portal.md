@@ -24,7 +24,7 @@ Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Proband
 
 Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube
 
-[![Anleitung](https://img.youtube.com/vi/30tSEasfTvA/0.jpg)](https://www.youtube.com/watch?v=cBfnMIt9S1U)
+[![Anleitung](https://img.youtube.com/vi/30tSEasfTvA/0.jpg)](https://www.youtube.com/watch?v=Na-AmKvyQOY)
 # Onboarding-Prozess
 
 ![onboarding](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/onboarding_schnelltestportal.png)
