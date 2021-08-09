@@ -22,7 +22,7 @@ Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit i
 
 Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona-Warn-App.
 
-**Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube. Klicken Sie dafür auf das eingefügte Bild.
+**Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube. Klicken Sie dafür auf das eingefügte Bild.**
 
 [![Anleitung](https://img.youtube.com/vi/30tSEasfTvA/0.jpg)](https://www.youtube.com/watch?v=Na-AmKvyQOY)
 # Onboarding-Prozess
@@ -37,7 +37,7 @@ Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die hierfür e
 
 Liegt ein unterschriebener Vertrag vor, wird Ihr Testzentrum von T-Systems als Mandant in der CWA Schnelltestportal Nutzerverwaltung eingerichtet. Ein von Ihnen zu bestimmender Administrator (Super User) erhält Zugang zur Benutzerverwaltung (ebenfalls webbasiert) und kann dann Teststellen und Nutzer einrichten. 
 
-**Ein Handbuch zur Benutzerverwaltung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/20210805_Benutzerhandbuch_CWA-Schnelltestportal_Benutzerverwaltung.pdf).
+**Ein Handbuch zur Benutzerverwaltung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/blob/master/docs/20210805_Benutzerhandbuch_CWA-Schnelltestportal_Benutzerverwaltung.pdf).**
 
 **Ein Erklärvideo zur Benutzerverwaltung finden Sie [hier.](https://www.youtube.com/watch?v=wAwPuVZBF3U)**
 
