@@ -96,6 +96,9 @@ Grundsätzlich gibt es zwei Datenschutzhinweise für die Testzentren, die sich m
 
 Die Datenschutzhinweise werden dem Testzentrum mit den Vertragsunterlagen zur Verfügung gestellt. Diese sind dann im Testzentrum vor Ort dem Probanden in ausgedruckter Form auszuhändigen.
 
+### Weitere Fragen beantworten wir im Dokument „Häufig gestellte Fragen – FAQs“
+[Hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/FAQs_CWA_Schnelltestportal.pdf) haben wir für Sie alle Fragen beantwortet, welche in den letzten Wochen innerhalb der Informationsveranstaltungen und über die Hotline an uns herangetragen wurden.
+
 ## CWA Teststellensuche
 ### Wie kann ich meine Teststellen in der Teststellensuche listen lassen?
 Die Pflege der Daten erfolgt durch die Partner selbst. 
