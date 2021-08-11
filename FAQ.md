@@ -8,6 +8,7 @@
     * [Welche Schnelltestergebnisse werden die Corona-Warn-App übertragen?](#welche-schnelltestergebnisse-werden-die-corona-warn-app-übertragen)
     * [Wo finde ich Kommunikationsmaterialien wie z.B. Logos, die ich verwenden kann?](#wo-finde-ich-kommunikationsmaterialien-wie-zb-logos-die-ich-verwenden-kann)
     * [Fallen für die Betreiber Kosten für die Anbindung an die Corona-Warn-App an?](#fallen-für-die-betreiber-kosten-für-die-anbindung-an-die-corona-warn-app-an)
+    * [Können auch Labore für PCR-Tests angebunden werden?](#können-auch-labore-für-pcr-tests-angebunden-werden)
 - [CWA Schnelltestportal](#cwa-schnelltestportal)
     * [Welche IT-Ausstattung ist vor Ort zur Anbindung an die Corona-Warn-App erforderlich?](#welche-it-ausstattung-ist-vor-ort-zur-anbindung-an-die-corona-warn-app-erforderlich)
     * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona-Warn-App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
@@ -73,6 +74,11 @@ Finden Sie im [Baukasten der Unterstützer (Logos, Kampagnenkoffer, Infografiken
 ### Fallen für die Betreiber Kosten für die Anbindung an die Corona-Warn-App an?
 
 Für die Anbindung an die Corona-Warn-App über das CWA Schnelltestportal oder Schnittstelle für Partner entstehen keine Kosten. Die Beschaffung der erforderlichen IT-Ausstattung (Endgeräte, Drucker etc.) liegt in der Verantwortung der Teststellen-Betreiber und dafür entstehende Kosten werden nicht  übernommen. 
+
+### Können auch Labore für PCR-Tests angebunden werden?
+
+Labore, die an Laborinformationssystem (LIS) bereits angebunden sind, können ihre PCR-Tests als DCCs an CWA übertragen. Bitte melden Sie sich dafür bei unserem Partner _BS software development GmbH_  unter cwa-update-rollout@bs-sd.de
+
 
 ## CWA Schnelltestportal 
 
