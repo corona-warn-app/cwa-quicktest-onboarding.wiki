@@ -8,6 +8,7 @@
   * [Benutzerverwaltung](#Benutzerverwaltung)
   * [Testzugang](#testzugang)
   * [Go Live](#go-live)
+- [**FAQ**](#FAQ)
 # Einführung
 
 Das CWA Schnelltestportal ermöglicht eine einfache Anbindung Ihrer Schnelltests in die Corona-Warn-App, wenn Sie noch keine Software für das Testmanagement im Einsatz haben. 
@@ -52,3 +53,9 @@ Zu Schulungs- und Testzwecken vor einem Go Live wird Ihnen ein Zugang zu einer T
 ## Go Live
 
 Nach einem erfolgreichen Ende-zu-Ende-Test auf dem Testsystem werden Ihnen die Zugangsdaten für Produktivumgebung zur Verfügung gestellt. Hierzu erhalten Sie auch ein Handbuch für die Schulung Ihrer Mitarbeiter. 
+
+# FAQ
+
+[Hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/FAQs_CWA_Schnelltestportal.pdf) haben wir für Sie alle Fragen beantwortet, die in den letzten Wochen innerhalb der Informationsveranstaltungen und über die Hotline an uns herangetragen wurden.
+
+Außerdem finden Sie weitere FAQ gesammelt [hier.](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#cwa-schnelltestportal)
