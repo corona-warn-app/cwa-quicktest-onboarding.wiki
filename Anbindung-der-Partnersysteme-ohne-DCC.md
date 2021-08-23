@@ -205,6 +205,21 @@ Damit die Testergebnisse Ihrer Probanden an die Corona-Warn-App übertragen werd
 
 Dabei sind sowohl für die pseudonymisierten als auch die personalisierte Übermittlung eine Einwilligung zu integrieren. Bitte beachten Sie dabei, dass die Einwilligungstexte 1:1 so übernommen werden müssen wie der Anlage 3 ([Anlage 3 herunterladen](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Anlage-3-Datenschutz-Hinweis-Schnittstelle.pdf)) beschrieben.
 
+Der Datenschutzhinweis des RKIs  muss jedem Probanden zur Verfügung gestellt werden.
+Wie das im Einzelnen geschieht, obliegt Ihrer Verantwortung. Bitte beachten Sie auch, dass Sie für die rechtlich korrekte Bereitstellung der Einwilligungserklärung und Datenschutzerklärung, insbesondere in Testzentren vor Ort, verantwortlich sind.
+
+Es ist wichtig jedem Probanden klar verständlich zu machen, dass er personifizierte, anonymisierte oder keine Daten an seine Corona-Warn-App übertragen kann, d.h. dass der Proband die freie Auswahl in seiner Entscheidung haben muss. Um mit der freien Wahl entscheiden zu können, muss der Benutzer alle drei Optionen und alle Einwilligungstexten gleichzeitig sehen, keiner der Optionen darf vorausgewählt werden.
+Hier muss der Text des RKI im Wortlaut übernommen werden. Dieser befindet sich auf Seite 2 der Anlage 3 ([Anlage 3 herunterladen](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Anlage-3-Datenschutz-Hinweis-Schnittstelle.pdf)).
+
+Bei der Anmeldung vor Ort sollen die Anforderungen in Papierform umgesetzt werden, die Einwilligungserklärung soll vom Probanden untergeschrieben und im Testzentrum archiviert werden.
+Auch hier gilt wieder, das die Auskunftspflicht beim Betreiber liegt. 
+
+Für den Fall einer Terminbuchung über ein Online-Buchungsportal, müssen die unter 2.a und 2.b beschriebenen Inhalte in den Formularen dargestellt werden.
+In diesem Fall kann man den letzten Satz in beiden Einwilligungstexten anpassen.
+Ein Beispiel dazu.
+
+[[https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/dataprotection.png|alt=datenschutz]]
+
 # Ende zu Ende Test mit App
 
 **Wichtiger Hinweis:**
