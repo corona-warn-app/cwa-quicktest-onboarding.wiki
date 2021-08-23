@@ -214,9 +214,9 @@ Hier muss der Text des RKI im Wortlaut übernommen werden. Dieser befindet sich 
 Bei der Anmeldung vor Ort sollen die Anforderungen in Papierform umgesetzt werden, die Einwilligungserklärung soll vom Probanden untergeschrieben und im Testzentrum archiviert werden.
 Auch hier gilt wieder, das die Auskunftspflicht beim Betreiber liegt. 
 
-Für den Fall einer Terminbuchung über ein Online-Buchungsportal, müssen die unter 2.a und 2.b beschriebenen Inhalte in den Formularen dargestellt werden.
+Für den Fall einer Terminbuchung über ein Online-Buchungsportal, müssen die oben beschriebenen Inhalte in den Formularen dargestellt werden.
 In diesem Fall kann man den letzten Satz in beiden Einwilligungstexten anpassen.
-Ein Beispiel dazu.
+Ein Beispiel dazu:
 
 [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/dataprotection.png|alt=datenschutz]]
 
