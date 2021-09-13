@@ -259,7 +259,7 @@ https://ec.europa.eu/health/sites/default/files/ehealth/docs/covid-certificate_j
 |gnt | Vorname, maschinenlesbare Form | ERIKA
 |dob | Geburtsdatum | 1990-12-23
 |ci | DCCI<sup>**</sup> | URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218
-|sc | Datum / Uhrzeit des Tests | 2021-06-01T12:00:00Z
+|sc | Zeitpunkt der Probenentnahme | 2021-06-01T12:00:00Z
 |tr | Testergebnis |260415000 (für negativ) 260373001 (für positiv)|
 |tc | Teststelle | FTA TestZentrum |
 |ma | Test Identifier<sup>***</sup> | 1468 |
@@ -292,8 +292,8 @@ Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebett
 |HCERT Attribut|	|Wert / Beipsiel|
 | --- | --- | --- |
 |1|	Land des Zertifikats |	DE|
-|4|	Ablaufdatum als Zeitstempel|	1622714400, Ausstellungsdatum + 2 Tage|
-|6|	Ausstellungsdatum als Zeitstempel	| 1622541600|
+|4|	Ablaufdatum als Zeitstempel|	1622714400, Zeitpunkt der Probenentnahme + 2 Tage|
+|6|	Ausstellungsdatum des Zertifikats als Zeitstempel	| 1622541600|
 |-260|	Oberelement für Health Certificate	| |
 |1|	Child-Element von Health Certificate, EU Digital Green Certificate (DCC)| |	
 
