@@ -292,10 +292,12 @@ Die im vorigen Kapitel genannte Struktur muss in einen HCERT Container eingebett
 |HCERT Attribut|	|Wert / Beipsiel|
 | --- | --- | --- |
 |1|	Land des Zertifikats |	DE|
-|4|	Ablaufdatum als Zeitstempel|	1622714400, Zeitpunkt der Probenentnahme + 2 Tage|
+|4|	Ablaufdatum als Zeitstempel|	1622714400, Zeitpunkt der Probenentnahme + 2 Tage * |
 |6|	Ausstellungsdatum des Zertifikats als Zeitstempel	| 1622541600|
 |-260|	Oberelement für Health Certificate	| |
 |1|	Child-Element von Health Certificate, EU Digital Green Certificate (DCC)| |	
+
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) * Beachten Sie bitte, dass die Gültigkeit des Zertifikats 48 Stunden nach der Probenentnahme endet. Die Ausstellungszeit des Zertifikats darf nicht für die Berechnung des Ablaufdatums benutzt werden.
 
 Dieser HCERT-Container bildet den DCC-Payload:
 
