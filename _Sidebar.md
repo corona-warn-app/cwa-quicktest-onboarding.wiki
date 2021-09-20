@@ -1,5 +1,4 @@
 ## [Startseite](Home)
-## [Informationen für Schnelltestpartner](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Informationen-f%C3%BCr-Schnelltestpartner)
 ## [Anbindung der Partnersysteme mit DCC](Anbindung-an-CWA-mit-Verwendung-von-DCCs)
 ## [Anbindung der Partnersysteme ohne DCC](Anbindung-der-Partnersysteme-ohne-DCC)
 ### [Vertragsabschluss](Vertragsabschluss)
