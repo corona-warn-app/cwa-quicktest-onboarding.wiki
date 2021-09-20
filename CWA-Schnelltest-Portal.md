@@ -1,7 +1,3 @@
-#### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: registrierung.labore.pandemietest@t-systems.com
-
-
-
 - [**Einführung**](#einführung)
 - [**Onboarding-Prozess**](#onboarding-prozess)
   * [Vertragsabschluss](#vertragsabschluss)
@@ -34,7 +30,12 @@ Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Proband
 
 ## Vertragsabschluss
 
-Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die hierfür erforderlichen Unterlagen erhalten Sie auf Anfrage beim Postfach registrierung.labore.pandemietest@t-systems.com von unserem Onboarding Team. 
+Der erste Schritt ist die Unterzeichnung eines Nutzungsvertrages. Die hierfür erforderlichen Unterlagen erhalten Sie Für Schnelltest-Partner, die noch keine eigene Softwarelösung für die Testabwicklung im Einsatz haben, bieten wir ein CWA-Schnelltestportal mit grundlegenden Funktionalitäten an, um Ihre Schnelltestergebnisse an die Corona-Warn-App übermitteln zu können.
+Bitte registrieren Sie sich unter nachfolgendem Link:
+
+https://registrierung.schnelltestportal.de/
+
+Hier finden Sie unser Portal mit dem Registrierungsformular. Eine weitere Registrierung per Email ist nicht notwendig. Alle Anfragen über unser Registrierungsportal werden systematisch und chronologisch abgearbeitet.
 
 ## Benutzerverwaltung
 
