@@ -121,7 +121,8 @@ noreply@iam.schnelltestportal.de
 Sollte diese E-Mail tatsächlich in Ihrem Spam- oder Junk-Mail-Ordner gelandet sein, markieren Sie diese E-Mail bitte mit der rechten Maustaste als __vertraulich / kein Spam__.   
 
 Sollte Ihre IT von einem zentralen Dienstleister administriert werden, bitten wir Sie Spamfilter, Firewalls und ggfs. Blacklisting zu überprüfen und sicherzustellen, dass E-Mails von den genannten Absendern nicht geblockt werden. Dies gilt auch, wenn es keinen MX-Eintrag für die Dömane gibt und die E-Mail einen längeren (Hyper-)Link enthält. 
-Sofern auch ein Whitelisting nicht zur Problemlösung führen, bitten wir Sie ein Ticket über die Hotline zu eröffnen.
+
+Sofern auch ein Whitelisting nicht zur Problemlösung führt, bitten wir Sie ein Ticket über die Hotline zu eröffnen.
 
 ### Weitere Fragen beantworten wir im Dokument „Häufig gestellte Fragen – FAQs“
 [Hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/FAQs_CWA_Schnelltestportal.pdf) haben wir für Sie alle Fragen beantwortet, welche in den letzten Wochen innerhalb der Informationsveranstaltungen und über die Hotline an uns herangetragen wurden.
