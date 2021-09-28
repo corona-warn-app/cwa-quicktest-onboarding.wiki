@@ -14,6 +14,7 @@
     * [CWA Schnelltestportal: Was passiert mit Probanden, die keine Corona-Warn-App nutzen?](#cwa-schnelltestportal-was-passiert-mit-probanden-die-keine-corona-warn-app-nutzen)
     * [Wie wird im Corona-Schnelltestzentrum die Identität des Getesteten nachgewiesen?](#wie-wird-im-corona-schnelltestzentrum-die-identität-des-getesteten-nachgewiesen)
     * [Welche Datenschutzhinweise müssen dem Getesteten bei der Nutzung des CWA Schnelltestportals ausgehändigt werden?](#welche-datenschutzhinweise-müssen-dem-getesteten-bei-der-nutzung-des-cwa-schnelltestportals-ausgehändigt-werden)
+    * [Was kann ich tun, wenn ich das Passwort neu gesetzt, aber keine E-Mail erhalten habe?](#was-kann-ich-tun-wenn-ich-das-passwort-neu-gesetzt-aber-keine-e-mail-erhalten-habe)
 - [CWA Teststellensuche](#cwa-teststellensuche)
     * [Wie kann ich meine Teststellen in der Teststellensuche listen lassen?](#wie-kann-ich-meine-teststellen-in-der-teststellensuche-listen-lassen)
     * [Sonderzeichen werden nicht korrekt dargestellt](#sonderzeichen-werden-nicht-korrekt-dargestellt)
@@ -101,6 +102,22 @@ Grundsätzlich gibt es zwei Datenschutzhinweise für die Testzentren, die sich m
 2. Datenschutzhinweis zur Übermittlung der Daten an die Corona-Warn-App (wird nur ausgehändigt, wenn der Getestete der Übermittlung seines Testergebnisses an die Corona-Warn-App zustimmt)
 
 Die Datenschutzhinweise werden dem Testzentrum mit den Vertragsunterlagen zur Verfügung gestellt. Diese sind dann im Testzentrum vor Ort dem Probanden in ausgedruckter Form auszuhändigen.
+
+### Was kann ich tun, wenn ich das Passwort neu gesetzt, aber keine E-Mail erhalten habe?
+
+Sie geben Ihre E-Mail-Adresse ein, klicken auf "Passwort neu setzen" und es kommt keine E-Mail im Postfach an.
+Dies kann verschiedene Ursachen haben:
+
+1. Wenn Sie bei der initialen Registrierung mehrere E-Mail-Adressen angegeben haben, ist es beim Anlegen eines Administrator-Accounts nur möglich ausschließlich eine E-Mail-Adresse zu nutzen. Bitte verifizieren Sie diese mit der Hotline +49 (620) 22 74 37 30. Nicht registrierte E-Mail-Adressen werden nicht berücksichtigt.
+ 
+2. Wenn Sie nach der Verifizierung der richtigen E-Mail-Adresse keine E-Mail zum Zurücksetzen Ihres Passworts erhalten haben, schauen Sie bitte auch in Ihrem Spam- und Junk-Mail-Ordner nach.
+
+Die E-Mail-Adresse wird von den folgenden Absendern versendet:
+  
+noreply@iam-cff4f7147260.schnelltestportal.de
+noreply@iam.schnelltestportal.de
+
+Sollte diese E-Mail tatsächlich in Ihrem Spam- oder Junk-Mail-Ordner gelandet sein, markieren Sie diese E-Mail bitte mit der rechten Maustaste als __vertraulich / kein Spam__.   
 
 ### Weitere Fragen beantworten wir im Dokument „Häufig gestellte Fragen – FAQs“
 [Hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/FAQs_CWA_Schnelltestportal.pdf) haben wir für Sie alle Fragen beantwortet, welche in den letzten Wochen innerhalb der Informationsveranstaltungen und über die Hotline an uns herangetragen wurden.
