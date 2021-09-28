@@ -115,6 +115,7 @@ Dies kann verschiedene Ursachen haben:
 Die E-Mail-Adresse wird von den folgenden Absendern versendet:
   
 noreply@iam-cff4f7147260.schnelltestportal.de
+
 noreply@iam.schnelltestportal.de
 
 Sollte diese E-Mail tatsächlich in Ihrem Spam- oder Junk-Mail-Ordner gelandet sein, markieren Sie diese E-Mail bitte mit der rechten Maustaste als __vertraulich / kein Spam__.   
