@@ -232,4 +232,5 @@ Sie erhalten den Zugang zu einer Testversion der Corona-Warn-App über iOS-App T
 
 # Abnahmetest und​ Freischaltung
 
-Sobald Ihre eigenen Ende zu Ende Tests erfolgreich sind, kontaktieren Sie uns für einen Abnahmetest-Termin über cwa-schnelltest-onboarding@t-systems.com. Nach einem erfolgreichen Abnahmetest erhalten Sie den Zugang zum Produktivsystem. Eine Checkliste zum Abnahmetest finden sie auf [dieser Seite](Checkliste-Abnahmetest).
+Sobald Ihre eigenen Ende-zu-Ende-Tests erfolgreich durchgeführt wurden, kontaktieren Sie den Ansprechpartner, der sie schon jetzt betreut. Sollten Sie noch keinen direkten Ansprechpartner kennen, dann informieren Sie uns über ihren gewünschten Abnahmetest über das Postfach cwa-onboarding-schnittstelle@t-systems.com. Nach einem erfolgreichen Abnahmetest erhalten Sie den Zugang zum Produktivsystem. Eine Checkliste zum Abnahmetest finden sie auf [dieser Seite](Checkliste-Abnahmetest).
+
