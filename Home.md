@@ -33,4 +33,6 @@ Bitte teilen Sie und folgende Informationen bei Anfrage mit:
 * Sind Ihre Teststellen bei Gesundheitsamt registriert?
 * Wer sind die technische Ansprechpartner?
 
-#### Für technische Fragen nutzen Sie die E-Mail-Adresse: cwa-schnelltest-onboarding@t-systems.com
+#### Für technische Fragen nutzen Sie die E-Mail-Adresse: cwa-onboarding-schnittstelle@t-systems.com oder, falls Sie schon einen Ansprechpartner haben, dann kontaktieren sie diesen.
+
+
