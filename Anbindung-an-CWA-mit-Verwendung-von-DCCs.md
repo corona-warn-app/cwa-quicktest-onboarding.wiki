@@ -411,7 +411,7 @@ String dccQrCode = dccGenerator.coseToQrCode(dccCose);
 ## Verifizierung der ausgestellten Zertifikate
 Ein korrekt ausgestelltes Schnelltestzertifikat kann verifiziert werden.
  
-Im Rahmen der Referenzumgebung (WRU) kann eine Verifizierung mittels der "Verifier-App" durchgeführt werden. Diese App können Sie über die Seite https://github.com/eu-digital-green-certificates/dgca-verifier-app-android/releases beziehen. Bitte laden Sie die aktuellste "ACC"-Variante der App als .apk-Datei auf ihr Android-Gerät, da diese mit der Referenzumgebung verknüpft ist. Bitte beachten sie, dass sie ggf. in Android Einstellungen vornehmen müssen, um eine Installation von fremden Quellen zuzulassen. 
+Im Rahmen der Referenzumgebung (WRU) kann eine Verifizierung durch Mitarbeiter beim Abnahmetest durchgeführt werden.
 
 Im Rahmen der Produktivumgebung kann eine Verifizierung mittel der "CovPassCheck-App" durchgeführt werden. Diese ist für Android und iOS unter https://digitaler-impfnachweis-app.de/covpasscheck-app/ und den jeweiligen Store verfügbar.   
  
