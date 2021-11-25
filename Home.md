@@ -16,15 +16,25 @@ Bitte registrieren Sie sich unter nachfolgendem Link:
 https://registrierung.schnelltestportal.de/
  
 Hier finden Sie unser Portal mit dem Registrierungsformular.
-Eine weitere Registrierung per Email ist nicht notwendig. Alle Anfragen über unser Registrierungsportal werden systematisch und chronologisch abgearbeitet. 
+Eine weitere Registrierung per E-Mail ist nicht notwendig. Alle Anfragen über unser Registrierungsportal werden systematisch und chronologisch abgearbeitet. 
+
+Innerhalb eines Werktages erhalten Sie einen Vertrag zur Nutzung des Schnelltestportals, den Sie unterschrieben und unter Angabe Ihrer Partner-ID an cwa-schnelltest-onboarding@t-systems.com senden.
+
+Nach Registrierung des Vertragseingangs erhalten Sie Zugang zum (Demo-)Testsystem. 
+
+Zur Freischaltung auf das Produtkivsystem müssen zwei Voraussetzungen erfüllt werden:
+> 1. Erstellung von zwei fiktiven Testergebnisse im Demo-Testsystem
+> 2. Freigabe durch den Teststellenkoordinator Ihres Bundeslandes. Hier sind wir im regelmäßigen Austausch mit den verantwortlichen Stellen.
+
+Nach Erfüllung der beiden Voraussetzungen erhalten Sie Zugriff zum Produktivsystem und werden per Mail hierüber informiert.
+
 
 ### Option 2: CWA Schnittstellen-Lösung
 
 Für Partner, die bereits eine eigene Softwarelösung entwickelt haben oder eine Softwarelösung Dritter einsetzen, bieten wir eine Schnittstelle für die [Anbindung der Partnersysteme](Anbindung-der-Partnersysteme-ohne-DCC) an die Corona-Warn-App an. 
 Voraussetzung für eine Anbindung Ihrer Schnelltests an die Corona-Warn-App ist, dass der **Test unter Aufsicht** durchgeführt wird. Es dürfen also keine Ergebnisse von sog. Laientests übermittelt werden. Darüber hinaus ist sicherzustellen, dass Ihr Testzentrum **beim örtlichen Gesundheitsamt offiziell registriert ist** und die damit verbundenen Voraussetzungen erfüllt. 
 
-Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: 
-cwa-schnelltest-onboarding@t-systems.com
+Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse cwa-onboarding-schnittstelle@t-systems.com und verwenden die Schlagworte „Neuregistrierung Schnittstelle“ im Betreff Ihrer Mail.
  
 Bitte teilen Sie und folgende Informationen bei Anfrage mit:
 
@@ -34,5 +44,3 @@ Bitte teilen Sie und folgende Informationen bei Anfrage mit:
 * Wer sind die technische Ansprechpartner?
 
 #### Für technische Fragen nutzen Sie die E-Mail-Adresse: cwa-onboarding-schnittstelle@t-systems.com oder, falls Sie schon einen Ansprechpartner haben, dann kontaktieren sie diesen.
-
-
