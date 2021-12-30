@@ -307,29 +307,30 @@ Dieser HCERT-Container bildet den DCC-Payload:
   4: 1622714400,
   6: 1622541600,
   -260: {
-	1: {	  
-	  "t": [
-		{
-		 "ci": "URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218",
-		 "co": "DE",
-		 "is": "Robert Koch-Institut",
-		 "tg": "840539006",
-		 "tt": "FTA Test Type",
-   		 "sc": "2021-06-01T12:00:00Z",
-		 "tr": "260415000",
-		 "tc": "FTA TestZentrum",
-                 "ma": "1468"
-		}
-	  ],
-      "dob": "1990-12-23",
-	  "nam": {
-		"fn": "Mustermann",
-		"fnt": "MUSTERMANN",
-		"gn": "Erika",
-		"gnt": "ERIKA"		
-	  },
+       1: {	  
+         "t": [
+           {
+             "ci": "URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218",
+             "co": "DE",
+             "is": "Robert Koch-Institut",
+             "tg": "840539006",
+             "tt": "FTA Test Type",
+             "sc": "2021-06-01T12:00:00Z",
+             "tr": "260415000",
+             "tc": "FTA TestZentrum",
+             "ma": "1468"             
+           }
+         ],
+       "dob": "1990-12-23",
+       "nam":
+         {
+           "fn": "Mustermann",
+           "fnt": "MUSTERMANN",
+           "gn": "Erika",
+           "gnt": "ERIKA"
+         },
       "ver": "1.3.0"
-	}
+       }
   }
 }
 ```
@@ -401,10 +402,18 @@ Nach Dekodierung des Attributs partialDcc aus der Base64-Form haben Sie ein COSE
 
 In dem COSE-Objekt ist an der Stelle des Payloads lediglich ein Platzhalter (Dritte Header-Zeile in dem COSE Array, beginnt in dem Beispiel mit 674867).
 
-Der Wert des Headers muss mit dem Payload aus der Struktur zum Berechnen des Hashes des DCC ersetzt werden. Der Payload ist in der Variable **dccData **gespeichert. Lediglich dieser Wert muss ersetzt werden. Speichern Sie das Ergebnis als byte[] Array (dccCose), mit dem Sie einen QR-Code erstellen können:
+Der Wert des Headers muss mit dem Payload aus der Struktur zum Berechnen des Hashes des DCC ersetzt werden. Der Payload ist in der Variable **dccData** enthalten. Lediglich dieser Wert muss ersetzt werden. Speichern Sie das Ergebnis als byte[] Array (dccCose), mit dem Sie einen QR-Code erstellen können:
 
 ```
-DgcGenerator dccGenerator = new DgcGenerator();     
+DgcGenerator dccGenerator = new DgcGenerator();
+
+byte[] base64DecodedPartialDcc = Base64.decode(dccTestResponse.getPartialDcc());
+CBORObject cborPartialDcc = CBORObject.DecodeFromBytes(base64DecodedPartialDcc);
+
+cborPartialDcc.RemoveAt(2);
+cborPartialDcc.Insert(2, CBORObject.FromObject(cborStoredDccData.get(2)));
+byte[] dccCose = cborPartialDcc.EncodeToBytes();
+
 String dccQrCode = dccGenerator.coseToQrCode(dccCose);
 ```
 
