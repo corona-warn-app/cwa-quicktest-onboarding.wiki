@@ -25,11 +25,11 @@
 
 # Vorbereitung
 
-Sie können zusätzlich zu jedem personalisierten negativen Schnelltestnachweis in der CWA ein Digital COVID Certificate (DCC) erstellen. Damit wird ein negativer Testnachweis 48 Stunden EU-weit gültig und mit Verifizierungs-Apps überprüfbar. 
+Sie können zusätzlich zu jedem personalisierten negativen Schnelltestnachweis in der CWA ein Digital COVID Certificate (DCC) erstellen. Damit wird ein negativer Testnachweis 48 Stunden EU-weit gültig und mit Verifizierungs-Apps überprüfbar.
 
 - Schreiben Sie uns per E-Mail an, falls Sie die bestehende Anbindung um DCCs erweitern wollen.
-- Falls Sie bereits ein Clientzertifikat für den Zugang zum Test-Ergebnis-Server erhalten haben, können Sie dieses für den DCC-Server benutzen. 
-- Sobald die Anbindung Ihrerseits implementiert und in der WRU-Umgebung getestet ist, vereinbaren Sie einen Abnahmetermin mit uns. 
+- Falls Sie bereits ein Clientzertifikat für den Zugang zum Test-Ergebnis-Server erhalten haben, können Sie dieses für den DCC-Server benutzen.
+- Sobald die Anbindung Ihrerseits implementiert und in der WRU-Umgebung getestet ist, vereinbaren Sie einen Abnahmetermin mit uns.
 - Nach dem Abnahmetest wird Ihr Zugang zum DCC-Server in der Produktionsumgebung freigeschaltet.
 
 # Anbindung an CWA mit Verwendung von DCCs
@@ -69,7 +69,7 @@ Die aktuelle Open-API-Beschreibung des Test-Result-Servers finden Sie separat in
 
 Ein Nutzer der CWA kann DCC innerhalb der App aktivieren. Danach erstellt die jeweilige CWA-Instanz einen Public-Key, mit dem DCC-Daten im Backend des Teststellenbetreibers verschlüsselt werden.
 
-## DCC-Unterstützung 
+## DCC-Unterstützung
 
 Das Attribut **dgc** signalisiert der CWA, dass Ihr Backend DCCs erstellen kann. Das Attribut ist nicht für Speicherung der Einwilligung zur Verarbeitung der persönlichen Daten gedacht.   
 Das Attribut **dgc** ist Boolean. Der Wert **true** bedeutet, dass ein DCC erstellt werden kann. Der Wert **false** oder kein Attribut **dgc** bedeutet, dass DCC nicht erstellt werden kann.
@@ -87,7 +87,7 @@ Es kommt zusätzlich in das JSON-Objekt, wird allerdings nicht bei der Berechnun
     "hash": "a5df5308a159909e9f1e436e7fc9748d12bd8a251278b3c4a7f99b71da2bd9e8"
 }
 ```
-Für die Erzeugung des SHA256-Hashwerts nutzen Sie eine Zeichenkette, die nach dem folgenden Muster aufgebaut ist (hier gibt es keine Veränderungen zur ursprünglichen Anleitung): 
+Für die Erzeugung des SHA256-Hashwerts nutzen Sie eine Zeichenkette, die nach dem folgenden Muster aufgebaut ist (hier gibt es keine Veränderungen zur ursprünglichen Anleitung):
 
 ```[dob]#[fn]#[ln]#[timestamp]#[testid]#[salt]```
 
@@ -111,7 +111,7 @@ Das Testergebnis für den Test wird an den Test-Result-Server per POST-Aufruf ü
 
 (Bitte beachten Sie die Hinweise zur [Base-URL](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers))
 
- 
+
 Bitte beachten Sie bei allen Codierungen (JSON, HCERT, etc.) auf die korrekte Schreibweise der Attribute (Case Sensitivity). Fehler darin werden nicht explizit abgefangen und Übertragungen ggf. nur verworfen und nicht verarbeitet.  
 
 | Attribut | Beschreibung |
@@ -125,10 +125,10 @@ Bitte beachten Sie bei allen Codierungen (JSON, HCERT, etc.) auf die korrekte Sc
 
 <sup>**</sup>der Parameter sc ist optional
 
-<sup>***</sup>Die Point-of-Care-ID können Sie selbst generieren. Diese ID können Sie in der Konfiguration Ihrer Software speichern und neben dem Zugriff auf Test-Result-Server bei der Erstellung von DCC-Payloads verwenden. Das Attribut labId ist außerhalb des Arrays mit den Testergebnissen. **Bitte bachten:** wählen Sie eine möglichst zufällige Point-of-Care-ID, da diese an Ihr Zertifikat zur Authentifizierung gebunden wird. Versuchen Sie eine Point-of-Care-ID zu verwenden, die bereits ein anderer Partner genutzt hat, so schlägt der Upload fehl. Sie können mit diesem Aufruf prüfen, ob Ihnen eine konkrete LabID zugewisen ist: [link](https://github.com/corona-warn-app/cwa-dcc-server/blob/56540210a6775d11cd16d23787ffdd7fe051f69b/api-docs.json#L277)
+<sup>***</sup>Die Point-of-Care-ID können Sie selbst generieren. Diese ID können Sie in der Konfiguration Ihrer Software speichern und neben dem Zugriff auf Test-Result-Server bei der Erstellung von DCC-Payloads verwenden. Das Attribut labId ist außerhalb des Arrays mit den Testergebnissen. **Bitte beachten:** wählen Sie eine möglichst zufällige Point-of-Care-ID, da diese an Ihr Zertifikat zur Authentifizierung gebunden wird. Versuchen Sie eine Point-of-Care-ID zu verwenden, die bereits ein anderer Partner genutzt hat, so schlägt der Upload fehl. Sie können mit diesem Aufruf prüfen, ob Ihnen eine konkrete LabID zugewiesen ist: [link](https://github.com/corona-warn-app/cwa-dcc-server/blob/56540210a6775d11cd16d23787ffdd7fe051f69b/api-docs.json#L277)
 Weiterhin sind pro Partner/Zertifikat maximal 10.000 unterschiedliche LabIDs erlaubt. Sollten Sie versuchen eine größere Anzahl zu nutzen, so liefert das Backend einen 403 Fehler.
 
-Beispiel: 
+Beispiel:
 
 ```
 {
@@ -140,12 +140,12 @@ Beispiel:
         }
     ],
     "labId": "mylab01234"
-} 
+}
 ```
 
 oder mit Datum und Uhrzeit des Tests:
 
-``` 
+```
 {
     "testResults":
     [
@@ -156,7 +156,7 @@ oder mit Datum und Uhrzeit des Tests:
         }
     ],
     "labId": "mylab01234"
-} 
+}
 ```
 
 ## Ermittlung von Public-Keys für vorhandene Testergebnisse
@@ -178,7 +178,7 @@ Der DCC-Server liefert als Response alle zu dem Zeitpunkt bekannte Public-Keys s
     "dcci": "URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218",
     "publicKey": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC…"
   }
-] 
+]
 ```
 
 | Attribut | Beschreibung |
@@ -214,40 +214,40 @@ Im nächsten Schritt sollen die erhaltenen Daten anhand des Public-Keys kryptogr
 
 ### Point-of-Care-ID
 
-Die Point-of-Care-ID können Sie frei wählen. Wir empfehlen ein menschenlesbares Präfix, gefolgt von einer hexadezimalen ID, z.B. noq9f86d081884c7d65…822cd15d6c15b0f00a08. Sie können in der ID nur Buchstaben und Zahlen verwenden. Maximale Länge der Point-of-Care-ID beträgt 64 Zeichen. Jeder Partner kann mehrere Point-of-Care-IDs verwenden. 
+Die Point-of-Care-ID können Sie frei wählen. Wir empfehlen ein menschenlesbares Präfix, gefolgt von einer hexadezimalen ID, z.B. noq9f86d081884c7d65…822cd15d6c15b0f00a08. Sie können in der ID nur Buchstaben und Zahlen verwenden. Maximale Länge der Point-of-Care-ID beträgt 64 Zeichen. Jeder Partner kann mehrere Point-of-Care-IDs verwenden.
 
 Zu beachten ist, dass das Polling nach DCC-Requests mit der korrekten Point-of-Care-ID durchgeführt wird.
 
 ### JSON-Objekt
 
-Zu einem Schnelltest erstellen Sie zuerst ein JSON-Objekt, 
+Zu einem Schnelltest erstellen Sie zuerst ein JSON-Objekt,
 Das JSON-Schema zum DCC finden Sie unter
-https://github.com/ehn-dcc-development/ehn-dcc-schema und 
+https://github.com/ehn-dcc-development/ehn-dcc-schema und
 https://ec.europa.eu/health/sites/default/files/ehealth/docs/covid-certificate_json_specification_en.pdf
 
 ```
-{	  
-	  "t": [
-		{
-		 "ci": "URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218",
-		 "co": "DE",
-		 "is": "Robert Koch-Institut",
-		 "tg": "840539006",
-		 "tt": "LP217198-3",
-   		 "sc": "2021-06-01T12:00:00Z",
-		 "tr": "260415000",
-		 "tc": "FTA TestZentrum",
-		 "ma": "1468"
-		}
-	  ],
-      "dob": "1990-12-23",
-	  "nam": {
-		"fn": "Mustermann",
-		"fnt": "MUSTERMANN",
-		"gn": "Erika",
-		"gnt": "ERIKA"		
-	  },
-      "ver": "1.3.0"
+{
+  "t": [
+    {
+      "ci": "URN:UVCI:V1:DE:DMN3L94E7PBDYYLAPNNSS5T218",
+      "co": "DE",
+      "is": "Robert Koch-Institut",
+      "tg": "840539006",
+      "tt": "LP217198-3",
+      "sc": "2021-06-01T12:00:00Z",
+      "tr": "260415000",
+      "tc": "FTA TestZentrum",
+      "ma": "1468"
+    }
+  ],
+  "dob": "1990-12-23",
+  "nam": {
+    "fn": "Mustermann",
+    "fnt": "MUSTERMANN",
+    "gn": "Erika",
+    "gnt": "ERIKA"
+  },
+  "ver": "1.3.0"
 }
 ```
 
@@ -272,7 +272,7 @@ https://ec.europa.eu/health/sites/default/files/ehealth/docs/covid-certificate_j
 
 <sup>*</sup> Namen in maschinenlesbarer Form entsprechen der von der ICAO herausgegebenen Spezifikation Doc 9303 part 3.
 https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
- 
+
 <sup>**</sup> DCCI erhalten Sie zusammen mit dem Public-Key beim Polling (siehe Abschnitt **Ermittlung von Public-Keys für vorhandene Testergebnisse**)
 
 <sup>***</sup> Muss alle 24h auf aktuell zugelassene Tests geprüft werden. Eine Liste mit Tests, die in der EU zugelassen sind ist hier zu finden: https://ec.europa.eu/health/sites/default/files/preparedness_response/docs/covid-19_rat_common-list_en.pdf
@@ -341,10 +341,10 @@ JSON wird hier nur zur Darstellung der Daten verwendet. Es handelt sich um keine
 
 ```
 [
-"Signature1",
-h'a10126',
-h'',
-h'>>HIER CBOR PAYLOAD HEX EINFÜGEN<<'
+  "Signature1",
+  h'a10126',
+  h'',
+  h'>>HIER CBOR PAYLOAD HEX EINFÜGEN<<'
 ]
 ```
 
@@ -367,7 +367,7 @@ Verschlüsselte CBOR (encryptedDcc), DEK (dataEncryptionKey) sowie der DCC-Hash 
 [Base-URL des DCC-Servers]/version/v1/test/{testId}/dcc
 ```
 
-Pro Schnelltest wird ein Aufruf ausgeführt. Die Request setzt sich aus den folgenden Attributen zusammen: 
+Pro Schnelltest wird ein Aufruf ausgeführt. Die Request setzt sich aus den folgenden Attributen zusammen:
 
 ```
 {
@@ -471,13 +471,13 @@ HCERT-Container besteht aus folgenden Komponenten:
 
 Struktur eines DCC-Payloads beinhaltet einen Envelope in folgender Form:
 
-``` 
+```
 {
-  1: "DE",
-  4: 1622541600,
-  6: 1622714400,
+     1: "DE",
+     4: 1622541600,
+     6: 1622714400,
   -260: {
-	   1: { [JSON DCC] }
+        1: { [JSON DCC] }
         }
 }
 ```
@@ -501,7 +501,7 @@ int algId = -7;
 // Set the country (Germany)
 String countryCode = "DE";
 
-// Calculate certificate creation and validity times 
+// Calculate certificate creation and validity times
 ZonedDateTime now = ZonedDateTime.now();
 ZonedDateTime expiration = now.plus(Duration.of(2, ChronoUnit.DAYS));
 long issuedAt = now.toInstant().getEpochSecond();
@@ -516,6 +516,7 @@ dccInitData.setKeyId(null);
 dccInitData.setAlgId(algId);
 
 // Create DCC with JSON object (only JSON, no HCERT-container), initial data and publicKey
+DgcCryptedPublisher dgcCryptedPublisher = new DgcCryptedPublisher();
 DgcData dccData = dgcCryptedPublisher.createDgc(dccInitData, dccJson, publicKey);
 
 // Get strings for final API call
@@ -541,7 +542,7 @@ Dies stellt ein nicht vollständiges Beispiel dar, wie eine ICAO Konvertierung d
 4. Replace multiple occurrences of '<' by a single '<' (e.g., 'HANS<<PETER' --> 'HANS<PETER') (cf. [1], p. 18)
 5. Replace diacritical characters: (cf. [1], p. 30ff.; [2], p. 5ff.)
      \u00C0-\u00C3, \u0100-\u0104, \u01CD, \u01DE, \u01FA, \u1EA0-\u1EB6 --> A
-     \u00C4, \u00C6, \u01FC     --> AE 
+     \u00C4, \u00C6, \u01FC     --> AE
      \u00C5                     --> AA
      \u1E02                     --> B
      \u00C7, \u0106-\u010C      --> C
@@ -569,13 +570,13 @@ Dies stellt ein nicht vollständiges Beispiel dar, wie eine ICAO Konvertierung d
      \u00DC                     --> UE
      \u0174, \u1E80-\u1E84      --> W
      \u1E8C                     --> X
-     \u00DD, \u0176, \u0178, \u0232, \u1E8E, \u1EF2-\u1EF8 --> Y 
+     \u00DD, \u0176, \u0178, \u0232, \u1E8E, \u1EF2-\u1EF8 --> Y
      \u0179-\u017D, \u01B7, \u01EE, \u1E90, \u1E92 --> Z
-6. Replace arabic numerals 1-9 with roman numerals I-IV if present. Arabic zero is not valid input. 
+6. Replace arabic numerals 1-9 with roman numerals I-IV if present. Arabic zero is not valid input.
 7. Remove all remaining characters that are not A-Z or '<' (cf. [1], p. 20)
 ```
 
-Quellen: 
+Quellen:
 
 [1] ICAO Doc 9303: Machine Readable Travel Documents Part 3: Specifications Common to all MRTDs, Seventh Edition, 2015 https://www.icao.int/publications/Documents/9303_p3_cons_en.pdf
 
@@ -591,7 +592,7 @@ Anstatt
 
 ``const hash = crypto.createHash("sha256", secret).digest("hex");``
 
-muss der Code wie folgt umgeschrieben und die shajs-bibliothek genutzt werden: 
+muss der Code wie folgt umgeschrieben und die shajs-bibliothek genutzt werden:
 
 ``const hash = new shajs.sha256().update(secret).digest("hex");``
 
