@@ -1,7 +1,9 @@
 # Nutzung des RAT List Distribution Services
 
-Über den hier genannten Dienst kann eine Liste mit gültigen EU RATs (Rapid Antigen Tests) für eine automatisierte Weiterverarbeitung bezogen werden. Diese Liste kann genutzt werden, um die Anforderungen an die Verwendung von aktuell freigegebenen Test Kits bei der Ausstellung von DCCs zu erfüllen.
+Über den hier genannten Dienst kann eine Liste mit gültigen EU RATs (Rapid Antigen Tests) für eine automatisierte Weiterverarbeitung bezogen werden. Diese Liste soll genutzt werden, um die Anforderungen an die Verwendung von aktuell freigegebenen Test Kits bei der Ausstellung von DCCs zu erfüllen.
 
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) * Bitte, implementieren Sie in Ihrem System eine regelmäßige, z.B. tägliche Prüfung auf neue Versionen der RAT-Liste. Nur zugelassene Test-Kits sollen verwendet werden, um valide Testergebnisse sowie DCCs zu erstellen.  
+ 
 ## Zugriff auf den Service
 Der Endpunkt für den Service lautet: `https://distribution.dcc-rules.de/`
 
