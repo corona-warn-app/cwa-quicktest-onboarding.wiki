@@ -22,9 +22,9 @@ Innerhalb eines Werktages erhalten Sie einen Vertrag zur Nutzung des Schnelltest
 
 Nach Registrierung des Vertragseingangs erhalten Sie Zugang zum (Demo-)Testsystem. 
 
-Zur Freischaltung auf das Produtkivsystem müssen zwei Voraussetzungen erfüllt werden:
+Zur Freischaltung auf das Produktivsystem müssen zwei Voraussetzungen erfüllt werden:
 > 1. Erstellung von zwei fiktiven Testergebnisse im Demo-Testsystem
-> 2. Freigabe durch den Teststellenkoordinator Ihres Bundeslandes. Hier sind wir im regelmäßigen Austausch mit den verantwortlichen Stellen.
+> 2. Freigabe durch behördliche Genehmigung Ihres Bundeslandes. Hier sind wir im regelmäßigen Austausch mit den verantwortlichen Stellen.
 
 Nach Erfüllung der beiden Voraussetzungen erhalten Sie Zugriff zum Produktivsystem und werden per Mail hierüber informiert.
 
