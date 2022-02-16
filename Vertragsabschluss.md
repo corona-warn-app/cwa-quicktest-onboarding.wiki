@@ -4,20 +4,24 @@ Zur Vertragsabwicklung werden folgende Informationen benötigt:
 
 ### Option 1: CWA-Portal
 
-Bitte registrieren Sie sich unter nachfolgendem Link:
+Diese Lösung ist für Betreiber von wenigen Teststellen mit einem Testvolumen bis ca. 100 Tests pro Tag geeignet.
+
+Für die Nutzung des Schnelltestportals registrieren Sie sich auf der folgenden Seite:
 
 https://registrierung.schnelltestportal.de/
  
 Hier finden Sie unser Portal mit dem Registrierungsformular.
 Eine weitere Registrierung per Email ist **nicht notwendig**. Alle Anfragen über unser Registrierungsportal werden systematisch und chronologisch abgearbeitet. 
 
-### Option 2: CWA Schnittstellen-Lösung (bestehende Software-Lösung vorhanden oder für Software-Betreiber)
+### Option 2: CWA Schnittstellen-Lösung
+
+Die Option eignet sich für Teststellen-Betreiber mit einer hohen Anzahl von Tests pro Tag, die bereits eine Software-Lösung haben und diese um eine Anbindung an die Corona-Warn-App erweitern wollen. Auch Software-Betreiber für Testzentren mit einem klaren Vertragsverhältnis zu Teststellen bzw. Betreiber von Teststellen können diese Option nutzen.
 
 Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: 
 
-cwa-schnelltest-onboarding@t-systems.com
- 
-Bitte folgende Informationen bei Anfrage mitgeben:
+cwa-onboarding-schnittstelle@t-systems.com (Bitte, die Adresse cwa-schnelltest-onboarding@t-systems.com ab 02.2022 nicht nutzen)
+
+Geben Sie bitte folgende Informationen bei Anfrage mit:
 
 #### Schritt 1
 
