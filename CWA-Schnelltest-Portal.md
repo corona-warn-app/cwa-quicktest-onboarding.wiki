@@ -19,7 +19,7 @@ Voraussetzung für die Nutzung des webbasierten Portals ist die Verfügbarkeit i
 
 Mit dem CWA Schnelltestportal können Sie grundsätzlich Tests für alle Probanden abwickeln, ob mit oder ohne Corona-Warn-App.
 
-**Ein Handbuch zur Patientendaten- und Testerfassung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Benutzerhandbuch_CWA_Schnelltestportal_Patientendaten%20und%20Testerfassung.pdf).**
+**Ein Handbuch zur Patientendaten- und Testerfassung finden Sie [hier](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/Benutzerhandbuch_CWA_Schnelltestportal_Patientendaten_und_Testerfassung.pdf).**
 
 **Eine Videoeinleitung zur Nutzung des Schnelltestportals finden Sie auf YouTube. Klicken Sie dafür auf das eingefügte Bild.**
 
