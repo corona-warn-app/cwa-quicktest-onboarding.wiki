@@ -1,4 +1,4 @@
-#### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: registrierung.labore.pandemietest@t-systems.com
+#### Bitte registrieren Sie sich unter nachfolgender E-Mail-Adresse: cwa-onboarding-schnittstelle@t-systems.com
 
 
 
