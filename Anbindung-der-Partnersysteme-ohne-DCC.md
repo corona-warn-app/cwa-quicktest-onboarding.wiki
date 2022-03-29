@@ -5,7 +5,7 @@
 - [**Vorbereitung**](#vorbereitung)
 - [**Onboarding-Prozess**](#onboarding-prozess)
   * [Vertragsabschluss](#vertragsabschluss)
-  * [Beantragung Zugang](#beantragung-zugang)
+  * [Zugang zur API](#zugang-zur-api)
 - [**Entwicklung QR-Code & Backend-Integration**](#entwicklung-qr-code--backend-integration)
   * [Erstellung von QR-Codes für Corona-Warn-App](#erstellung-von-qr-codes-für-corona-warn-app)
     + [Variante mit persönlichen Daten](#variante-mit-persönlichen-daten)
@@ -35,23 +35,9 @@ Weiterführende Informationen dazu entnehmen Sie bitte der [Präsentation](https
 
 Sie finden eine passende Vertragsvorlage auf der Seite [Vertragsabschluss](Vertragsabschluss). Dieser muss unterschrieben vorliegen, damit der Onboarding-Prozess fortgesetzt werden kann.
  
-## Beantragung Zugang
+## Zugang zur API
 
-**Nach dem Eingang des unterschiebenen Vertrags** können Sie einen Zugang zu dem Test-Result-Server beantragen. Beachten Sie, dass es aufgrund von der hohen Zahl an Anfragen zu zeitlichen Verzögerungen kommen kann.
-
-Der Test-Result-Server nutzt eine zertifikat-basierte Authentifizierung. Um einen Zugang zu dem Server zu beantragen, müssen Sie zwei Certificate Signing Requests erstellen, jeweils einen für die Test- und Produktivumgebung, und diese an uns übermitteln.
-
-Dabei gehen Sie wie folgt vor:
-
-* Laden Sie das Skript **create-client-csr.sh** unter [[https://github.com/corona-warn-app/cwa-quicktest-onboarding/tree/master/src/CSR_generator]] herunter.
-
-* Führen Sie das Skript mit einem Parameter aus. Als Parameter benutzen Sie den Namen Ihrer Organisation in Kurzfom. 
-
-    `./create-client-csr.sh [name]`
-
-* Nach der Ausführung entstehen zwei Keys sowie zwei Signing Requests (CSR). Senden Sie uns die beiden CSRs an cwa-schnelltest-onboarding@t-systems.com
-
-* Wir signieren die CSRs mit unserer CA und senden Ihnen die signierten Client-Zertifikate. Nun können Sie das WRU-Client-Zertifikat zusammen mit Ihrem WRU-Privatschlüssel für Aufrufe der API benutzen.
+**Nach dem Eingang des unterschiebenen Vertrags** erhalten Sie zusätzlich ein Formular mit unseren Nutzungsbedingungen für die API (Test-Result-Server). Der Test-Result-Server nutzt eine zertifikat-basierte Authentifizierung. Senden Sie uns das unterschriebene Formular zurück; danach wird Ihnen ein Zugangszertifikat für unsere Testumgebung (WRU) zugeschickt. 
 Der Zugang zur Produktivumgebung wird nach einem erfolgreichen Abnahmetest freigeschaltet.  
 
 # Entwicklung QR-Code & Backend-Integration
