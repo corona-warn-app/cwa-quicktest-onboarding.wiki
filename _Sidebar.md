@@ -1,4 +1,5 @@
 ## [Startseite](Home)
+## [Neu: Verlängerung des Zugangs](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Verlängerung-des-Zugangs)
 ## [Anbindung der Partnersysteme mit DCC](Anbindung-an-CWA-mit-Verwendung-von-DCCs)
 ## [Anbindung der Partnersysteme ohne DCC](Anbindung-der-Partnersysteme-ohne-DCC)
 ### [Vertragsabschluss](Vertragsabschluss)
@@ -8,4 +9,3 @@
 ## [Nutzung des RAT List Distribution Services](Nutzung-des-RAT-List-Distribution-Services)
 ## [FAQ](FAQ)
 ## [Häufige Fehler](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/H%C3%A4ufige-Fehler)
-## [Neu: Verlängerung des Zugangs](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/Verlängerung-des-Zugangs)
