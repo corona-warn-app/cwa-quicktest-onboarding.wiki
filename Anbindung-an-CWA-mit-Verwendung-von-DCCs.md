@@ -167,7 +167,7 @@ Für die Ausführung der kryptografischen Operationen für DCC ermitteln Sie zu 
 
 (Bitte beachten Sie die Hinweise zur [Base-URL](https://github.com/corona-warn-app/cwa-quicktest-onboarding/wiki/FAQ#wie-lauten-die-korrekten-base-urls-des-test-result-servers-und-des-dcc-servers))
 
-In der URL des Requests ersetzen die den Platzhalter durch Ihre gewählte labid (Point-of-Care-ID).
+In der URL des Requests ersetzen die den Platzhalter durch Ihre gewählte labid (Point-of-Care-ID). Die labid wird an ihr Zertifikat gebunden. Dies bedeutet, dass Sie eine neue labid verwenden müssen, wenn Sie ein neues Zertifikat ausgestellt bekommen.
 
 Der DCC-Server liefert als Response alle zu dem Zeitpunkt bekannte Public-Keys sowie DCCIs zurück in der Form:
 
