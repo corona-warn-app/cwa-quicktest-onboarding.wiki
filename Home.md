@@ -1,11 +1,22 @@
 Sehr geehrte Interessenten,
 
-vielen Dank, dass Sie mit der Anbindung Ihres Schnelltestzentrums an die Corona-Warn-App mithelfen, Infektionsketten noch schneller und effizienter zu durchbrechen. Damit leisten Sie einen weiteren wichtigen Beitrag zur Bekämpfung der Pandemie und Rückkehr zu mehr Normalität. 
+vielen Dank für Ihr Interesse zur Anbindung an die Corona-Warn-App.
 
-Damit sich unsere Partner jederzeit über die Anbindungsvarianten, den Onboarding-Prozess und die technischen Spezifikationen informieren können, haben wir die wichtigsten Informationen in GitHub zusammengestellt. 
+Durch die aktuelle Pandemieentwicklung sowie mit Inkrafttreten der neuen Testverordnung vom 31.03.2022 (veröffentlicht im Bundesanzeiger am 30.03.2021) ist es nicht mehr erforderlich, dass sich Teststellen verpflichtend an die Corona-Warn-App des Robert Koch-Instituts anbinden müssen. 
+
+Vor diesem Hintergrund bitten wir um Verständnis, dass **Anmeldungen zur API-Anbindung an die Corona-Warn-App nicht mehr möglich sind**.  
+Es werden nur noch die Interessenten fertig angebunden, die bereits vor dem 01.04.2022 einen Vertrag mit uns abgeschlossen haben.
+
+Mit freundlichen Grüßen 
+
+Corona-Warn-App Team   
+T-Systems International GmbH  
+
 
 ![CWA common overview](https://github.com/corona-warn-app/cwa-quicktest-onboarding/raw/master/docs/images/cwa-chart.png)
 Bei der Anbindung der Schnellteststellen an die Corona-Warn-App stehen grundsätzlich zwei Optionen zur Verfügung: Nutzung des CWA-Portals oder Schnittstelle für die Anbindung Ihrer bestehender Software-Lösung an die CWA.
+
+Damit sich unsere Partner jederzeit über die Anbindungsvarianten, den Onboarding-Prozess und die technischen Spezifikationen informieren können, haben wir die wichtigsten Informationen in GitHub zusammengestellt. 
 
 ### Option 1: CWA-Portal
 
