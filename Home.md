@@ -2,7 +2,7 @@ Sehr geehrte Interessenten,
 
 vielen Dank für Ihr Interesse zur Anbindung an die Corona-Warn-App.
 
-Durch die aktuelle Pandemieentwicklung sowie mit Inkrafttreten der neuen Testverordnung vom 31.03.2022 (veröffentlicht im Bundesanzeiger am 30.03.2021) ist es nicht mehr erforderlich, dass sich Teststellen verpflichtend an die Corona-Warn-App des Robert Koch-Instituts anbinden müssen. 
+Durch die aktuelle Pandemieentwicklung sowie mit Inkrafttreten der neuen Testverordnung vom 31.03.2022 (veröffentlicht im Bundesanzeiger am 30.03.2022) ist es nicht mehr erforderlich, dass sich Teststellen verpflichtend an die Corona-Warn-App des Robert Koch-Instituts anbinden müssen. 
 
 Vor diesem Hintergrund bitten wir um Verständnis, dass **Anmeldungen zur API-Anbindung an die Corona-Warn-App nicht mehr möglich sind**.  
 Es werden nur noch die Interessenten fertig angebunden, die bereits vor dem 01.04.2022 einen Vertrag mit uns abgeschlossen haben.
